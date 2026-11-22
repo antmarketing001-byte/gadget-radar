@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-21T08:53:00+08:00",
+ "updated": "2026-11-22T11:55:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -4073,15 +4073,16 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 1999,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网限时优惠价至 11 月 30 日，之后恢复 RM2,299（8+256GB）",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 1999,
      "price_old": 2299,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-22",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -4138,7 +4139,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.oppo.com/my/smartphones/series-reno/reno16-f/",
-    "https://nanoreview.net/en/phone/oppo-reno-16-f-5g"
+    "https://nanoreview.net/en/phone/oppo-reno-16-f-5g",
+    "https://www.oppo.com/my/product/oppo-reno16-f-5g.P.P1100968"
    ],
    "image": "img/phone/oppo-reno16-f-5g.png"
   },
@@ -4148,18 +4150,19 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Reno16 F 5G Eco Edition",
    "launch_my": "2026-07",
-   "price_myr": 1549,
+   "price_myr": 1699,
    "status": "在售",
    "image": "img/phone/oppo-reno16-f-5g-eco-edition.png",
-   "price_note": "",
+   "price_note": "OPPO 官网售价由 RM1,549 调至 RM1,699（限时优惠至 11 月 30 日），之后恢复 RM1,899（8+128GB）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1549,
+     "price_myr": 1699,
      "price_old": 1899,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-22",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -4216,7 +4219,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.oppo.com/my/smartphones/series-reno/reno16-f-eco-edition/",
-    "https://nanoreview.net/en/phone/oppo-reno-16-f-5g"
+    "https://nanoreview.net/en/phone/oppo-reno-16-f-5g",
+    "https://www.oppo.com/my/product/oppo-reno16-f-5g-eco-edition.P.P1100969"
    ]
   },
   {
@@ -19652,7 +19656,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-clip2-open-earbuds.png",
-   "price_note": "",
+   "price_note": "OPPO 官网 RM699（划线价 RM799）",
    "specs": {
     "driver": "11mm + 9mm, 20~40kHz",
     "codecs": "LHDC 5.0/AAC/SBC, Sound Tuning by Dynaudio, Hi-Res Audio",
@@ -19675,7 +19679,11 @@ window.RADAR_DATA = {
     "滑动调节音量"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.oppo.com/my/product/oppo-enco-clip2-open-earbuds.P.P1100809"
+   ],
+   "price_old": 799,
+   "price_date": "2026-11-22"
   },
   {
    "id": "redmi-buds-8-active",
@@ -26819,6 +26827,47 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-11-22-oppo-reno16-f-eco-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-22",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/product/oppo-reno16-f-5g-eco-edition.P.P1100969",
+   "title": "OPPO Reno16 F 5G 环保版官网售价调至 RM1,699",
+   "summary": "OPPO 大马官网 Reno16 F 5G Eco Edition（8+128GB）现价 RM1,699（原价 RM1,899），较早前的 RM1,549 上调 RM150；Reno16 F 5G 仍为 RM1,999，两款限时优惠均至 11 月 30 日。",
+   "device_ids": [
+    "oppo-reno16-f-5g-eco-edition",
+    "oppo-reno16-f-5g"
+   ]
+  },
+  {
+   "id": "2026-11-22-iphone-air-2-dummies",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-11-21",
+   "source": "PC Guide",
+   "url": "https://www.pcguide.com/news/iphone-air-2-dummy-model-reveals-dual-rear-cameras-and-an-even-thinner-design-than-the-original/",
+   "title": "iPhone Air 2 与 iPhone 18 模型机曝光：Air 2 改为双摄",
+   "summary": "网传铝制模型机显示 iPhone Air 2 保留横向镜头平台但改为两颗镜头（传闻新增 4,800 万像素超广角），iPhone 18 外观与上代几乎相同；两款预计 2027 年春季推出，厚度与电池容量未知。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-21-xperia-10-viii-hello-kitty-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-21",
+   "source": "Sony Store Malaysia",
+   "url": "https://store.sony.com.my/products/xperia10viii-sanrio",
+   "title": "Xperia 10 VIII Hello Kitty 版悄悄上架 Sony 大马官网，RM3,399",
+   "summary": "Sony 大马官网上架 Xperia 10 VIII Sanrio Hello Kitty 版，灰、薰衣草紫、白三色，售价 RM3,399（标准版 RM2,999）；未见官方发布消息。",
+   "device_ids": [
+    "sony-xperia-10-viii"
+   ]
+  },
+  {
    "id": "2026-11-21-samsung-black-friday-my",
    "region": "MY",
    "category": "phone",
@@ -26836,35 +26885,6 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-21-xperia-10-viii-hello-kitty-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "上市",
-   "date": "2026-11-21",
-   "source": "Sony Store Malaysia",
-   "url": "https://store.sony.com.my/products/xperia10viii-sanrio",
-   "title": "Xperia 10 VIII Hello Kitty 版悄悄上架 Sony 大马官网，RM3,399",
-   "summary": "Sony 大马官网上架 Xperia 10 VIII Sanrio Hello Kitty 版，灰、薰衣草紫、白三色，售价 RM3,399（标准版 RM2,999）；未见官方发布消息。",
-   "device_ids": [
-    "sony-xperia-10-viii"
-   ]
-  },
-  {
-   "id": "2026-11-20-huawei-nova-16s-on-sale-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "上市",
-   "date": "2026-11-20",
-   "source": "HUAWEI Malaysia",
-   "url": "https://consumer.huawei.com/my/offer/phones/nova16s-buy/",
-   "title": "华为 nova 16s 系列在马开卖，回扣后 RM1,999 起",
-   "summary": "nova 16s 12+256GB 原价 RM2,599、回扣后 RM1,999；nova 16s Pro 12+512GB 原价 RM3,299、回扣后 RM2,899，另送最高值 RM1,956 赠品。",
-   "device_ids": [
-    "huawei-nova-16s",
-    "huawei-nova-16s-pro"
-   ]
-  },
-  {
    "id": "2026-11-20-vivo-v80-preorder-my",
    "region": "MY",
    "category": "phone",
@@ -26879,17 +26899,58 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-20-honor-magic9-pro-max-deposit-my",
+   "id": "2026-11-20-sony-wf-1000xm6-price-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-11-20",
+   "source": "Sony Store Malaysia",
+   "url": "https://store.sony.com.my/products/wf-1000xm6",
+   "title": "Sony WF-1000XM6 官网降至 RM1,199",
+   "summary": "Sony Store Malaysia 现以 RM1,199 出售 WF-1000XM6，比原价 RM1,599 便宜 RM400，未注明优惠截止日期。",
+   "device_ids": [
+    "sony-wf-1000xm6"
+   ]
+  },
+  {
+   "id": "2026-11-20-realme-watch-s5-lazada-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2026-11-20",
+   "source": "realme Malaysia",
+   "url": "https://www.realme.com/my/realme-watch-s5",
+   "title": "realme Watch S5 悄悄开卖，官方 Lazada 店标价 RM499",
+   "summary": "大马官网的「Buy Now」已链接到 realme 官方 Lazada 店，标价 RM499，目前显示缺货；未见官方发布消息。",
+   "device_ids": [
+    "realme-watch-s5"
+   ]
+  },
+  {
+   "id": "2026-11-20-huawei-osta-sub-brand",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-11-20",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/409895/huawei-osta-o1-pro-wide-screen-revealed/",
+   "title": "华为新子品牌 OSTA 今日在中国亮相，首发宽屏 O1 Pro",
+   "summary": "余承东确认子品牌（中文名「星芒」）11 月 20 日发布；O1 Pro 为宽屏手机，最高 16GB+1TB，已在中国开放预订，暂无海外上市消息。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-20-huawei-nova-16s-on-sale-my",
    "region": "MY",
    "category": "phone",
    "kind": "上市",
    "date": "2026-11-20",
-   "source": "ProductNation",
-   "url": "https://productnation.co/my/32333/honor-magic9-pro-max-malaysia-rm300-deposit-early-bird-oe2E/",
-   "title": "荣耀 Magic9 Pro Max 开放 RM300 订金早鸟预订",
-   "summary": "订金预订开放至 11 月 23 日，赠品总值 RM5,006（含 VVIP Magic Care+）；手机将于 11 月 24 日发布，届时公布售价。",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/phones/nova16s-buy/",
+   "title": "华为 nova 16s 系列在马开卖，回扣后 RM1,999 起",
+   "summary": "nova 16s 12+256GB 原价 RM2,599、回扣后 RM1,999；nova 16s Pro 12+512GB 原价 RM3,299、回扣后 RM2,899，另送最高值 RM1,956 赠品。",
    "device_ids": [
-    "honor-magic9-pro-max"
+    "huawei-nova-16s",
+    "huawei-nova-16s-pro"
    ]
   },
   {
@@ -26909,43 +26970,49 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-20-sony-wf-1000xm6-price-my",
+   "id": "2026-11-20-honor-magic9-pro-max-deposit-my",
    "region": "MY",
-   "category": "earbuds",
-   "kind": "价格",
+   "category": "phone",
+   "kind": "上市",
    "date": "2026-11-20",
-   "source": "Sony Store Malaysia",
-   "url": "https://store.sony.com.my/products/wf-1000xm6",
-   "title": "Sony WF-1000XM6 官网降至 RM1,199",
-   "summary": "Sony Store Malaysia 现以 RM1,199 出售 WF-1000XM6，比原价 RM1,599 便宜 RM400，未注明优惠截止日期。",
+   "source": "ProductNation",
+   "url": "https://productnation.co/my/32333/honor-magic9-pro-max-malaysia-rm300-deposit-early-bird-oe2E/",
+   "title": "荣耀 Magic9 Pro Max 开放 RM300 订金早鸟预订",
+   "summary": "订金预订开放至 11 月 23 日，赠品总值 RM5,006（含 VVIP Magic Care+）；手机将于 11 月 24 日发布，届时公布售价。",
    "device_ids": [
-    "sony-wf-1000xm6"
+    "honor-magic9-pro-max"
    ]
   },
   {
-   "id": "2026-11-20-huawei-osta-sub-brand",
-   "region": "INTL",
-   "category": "phone",
-   "kind": "行业",
-   "date": "2026-11-20",
-   "source": "Lowyat.NET",
-   "url": "https://www.lowyat.net/2026/409895/huawei-osta-o1-pro-wide-screen-revealed/",
-   "title": "华为新子品牌 OSTA 今日在中国亮相，首发宽屏 O1 Pro",
-   "summary": "余承东确认子品牌（中文名「星芒」）11 月 20 日发布；O1 Pro 为宽屏手机，最高 16GB+1TB，已在中国开放预订，暂无海外上市消息。",
-   "device_ids": []
-  },
-  {
-   "id": "2026-11-20-realme-watch-s5-lazada-my",
+   "id": "2026-11-19-xiaomi-wearables-quiet-my",
    "region": "MY",
    "category": "watch",
    "kind": "上市",
-   "date": "2026-11-20",
-   "source": "realme Malaysia",
-   "url": "https://www.realme.com/my/realme-watch-s5",
-   "title": "realme Watch S5 悄悄开卖，官方 Lazada 店标价 RM499",
-   "summary": "大马官网的「Buy Now」已链接到 realme 官方 Lazada 店，标价 RM499，目前显示缺货；未见官方发布消息。",
+   "date": "2026-11-19",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/event/xiaomi-new-smart-devices/",
+   "title": "小米手环 11、Watch S5 41mm 与 Xiaomi Clip 悄悄在马开卖",
+   "summary": "mi.com 新品页已上架并可下单：小米手环 11 RM199（原价 RM249）、Watch S5 41mm RM799（原价 RM899）、Xiaomi Clip 耳夹耳机 RM599（原价 RM699）；未见官方发布消息。",
    "device_ids": [
-    "realme-watch-s5"
+    "xiaomi-smart-band-11",
+    "xiaomi-watch-s5-41mm",
+    "xiaomi-clip"
+   ]
+  },
+  {
+   "id": "2026-11-19-vivo-flash-deals-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-11-19",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/",
+   "title": "vivo 官网闪购至 11 月 30 日：iQOO Z11x RM999、Y31s 5G RM939",
+   "summary": "闪购价限指定颜色：iQOO Z11x 5G 8+128GB 银色 RM999（原价 RM1,499），vivo Y31s 5G 6+128GB 紫色 RM939（原价 RM1,299），另有 Y21 5G 8+256GB RM1,099。",
+   "device_ids": [
+    "iqoo-z11x-5g",
+    "vivo-y31s-5g",
+    "vivo-y21-5g"
    ]
   },
   {
@@ -26977,38 +27044,6 @@ window.RADAR_DATA = {
    "summary": "原定 11 月 11 日结束的减 RM500 优惠仍在官方商店生效：12+256GB RM3,999、16+512GB RM4,499、16+1TB RM5,399；目前为预购，约 30 个工作日发货。",
    "device_ids": [
     "redmagic-12-pro"
-   ]
-  },
-  {
-   "id": "2026-11-19-vivo-flash-deals-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "优惠",
-   "date": "2026-11-19",
-   "source": "vivo Malaysia E-Store",
-   "url": "https://shop.vivo.com/my/",
-   "title": "vivo 官网闪购至 11 月 30 日：iQOO Z11x RM999、Y31s 5G RM939",
-   "summary": "闪购价限指定颜色：iQOO Z11x 5G 8+128GB 银色 RM999（原价 RM1,499），vivo Y31s 5G 6+128GB 紫色 RM939（原价 RM1,299），另有 Y21 5G 8+256GB RM1,099。",
-   "device_ids": [
-    "iqoo-z11x-5g",
-    "vivo-y31s-5g",
-    "vivo-y21-5g"
-   ]
-  },
-  {
-   "id": "2026-11-19-xiaomi-wearables-quiet-my",
-   "region": "MY",
-   "category": "watch",
-   "kind": "上市",
-   "date": "2026-11-19",
-   "source": "Xiaomi Malaysia",
-   "url": "https://www.mi.com/my/event/xiaomi-new-smart-devices/",
-   "title": "小米手环 11、Watch S5 41mm 与 Xiaomi Clip 悄悄在马开卖",
-   "summary": "mi.com 新品页已上架并可下单：小米手环 11 RM199（原价 RM249）、Watch S5 41mm RM799（原价 RM899）、Xiaomi Clip 耳夹耳机 RM599（原价 RM699）；未见官方发布消息。",
-   "device_ids": [
-    "xiaomi-smart-band-11",
-    "xiaomi-watch-s5-41mm",
-    "xiaomi-clip"
    ]
   },
   {
@@ -27084,6 +27119,18 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "2026-11-16-oppo-reno17-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-16",
+   "source": "GSMArena",
+   "url": "https://gsmarena.com/oppo_reno17_series_officially_confirmed_to_arrive_in_a_few_days-news-75360.php",
+   "title": "OPPO Reno17 系列今晚在中国发布，同场还有 Watch 5 与 Pad Air 6",
+   "summary": "OPPO 确认 Reno17 与 Reno17 Pro 于 11 月 16 日晚 7 点在中国发布；按往年节奏，国际版（含大马）通常要到明年初才推出。",
+   "device_ids": []
+  },
+  {
    "id": "2026-11-16-honor-play20a-listed-my",
    "region": "MY",
    "category": "phone",
@@ -27098,16 +27145,18 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-16-oppo-reno17-china-launch",
-   "region": "INTL",
+   "id": "2026-11-15-xiaomi-17t-price-my",
+   "region": "MY",
    "category": "phone",
-   "kind": "上市",
-   "date": "2026-11-16",
-   "source": "GSMArena",
-   "url": "https://gsmarena.com/oppo_reno17_series_officially_confirmed_to_arrive_in_a_few_days-news-75360.php",
-   "title": "OPPO Reno17 系列今晚在中国发布，同场还有 Watch 5 与 Pad Air 6",
-   "summary": "OPPO 确认 Reno17 与 Reno17 Pro 于 11 月 16 日晚 7 点在中国发布；按往年节奏，国际版（含大马）通常要到明年初才推出。",
-   "device_ids": []
+   "kind": "价格",
+   "date": "2026-11-15",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-17t/buy/",
+   "title": "Xiaomi 17T 12+256GB 官网标价降至 RM1,999，但暂时缺货",
+   "summary": "11.11 大促结束后，mi.com 上 Xiaomi 17T 12+256GB 标 RM1,999（原价 RM2,399），目前显示「到货通知」；12+512GB 仍为 RM2,499 可购买。",
+   "device_ids": [
+    "xiaomi-17t"
+   ]
   },
   {
    "id": "2026-11-15-vivo-estore-price-changes-my",
@@ -27128,17 +27177,19 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-15-xiaomi-17t-price-my",
+   "id": "2026-11-13-vivo-audio-on-sale-my",
    "region": "MY",
-   "category": "phone",
-   "kind": "价格",
-   "date": "2026-11-15",
-   "source": "Xiaomi Malaysia",
-   "url": "https://www.mi.com/my/product/xiaomi-17t/buy/",
-   "title": "Xiaomi 17T 12+256GB 官网标价降至 RM1,999，但暂时缺货",
-   "summary": "11.11 大促结束后，mi.com 上 Xiaomi 17T 12+256GB 标 RM1,999（原价 RM2,399），目前显示「到货通知」；12+512GB 仍为 RM2,499 可购买。",
+   "category": "earbuds",
+   "kind": "上市",
+   "date": "2026-11-13",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/products/accessories",
+   "title": "vivo Buds Ultra、Buds Clip、Headphones Studio 已在大马官网开卖",
+   "summary": "三款新耳机已在 vivo 官方商城开卖：Buds Ultra RM999、Buds Clip RM799、Headphones Studio RM599；搭配 X500 系列加购另有折扣。",
    "device_ids": [
-    "xiaomi-17t"
+    "vivo-buds-ultra",
+    "vivo-buds-clip",
+    "vivo-headphones-studio"
    ]
   },
   {
@@ -27153,22 +27204,6 @@ window.RADAR_DATA = {
    "summary": "主打 AI 同声传译的 4G 手机：6.75 吋屏、5000mAh 电池，4+64GB 标价 RM549；官网目前显示「到货通知」，尚未开卖，也未见官方发布。",
    "device_ids": [
     "honor-choice-t10"
-   ]
-  },
-  {
-   "id": "2026-11-13-vivo-audio-on-sale-my",
-   "region": "MY",
-   "category": "earbuds",
-   "kind": "上市",
-   "date": "2026-11-13",
-   "source": "vivo Malaysia E-Store",
-   "url": "https://shop.vivo.com/my/products/accessories",
-   "title": "vivo Buds Ultra、Buds Clip、Headphones Studio 已在大马官网开卖",
-   "summary": "三款新耳机已在 vivo 官方商城开卖：Buds Ultra RM999、Buds Clip RM799、Headphones Studio RM599；搭配 X500 系列加购另有折扣。",
-   "device_ids": [
-    "vivo-buds-ultra",
-    "vivo-buds-clip",
-    "vivo-headphones-studio"
    ]
   },
   {
@@ -27199,17 +27234,29 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-10-poco-x8s-on-sale-my",
+   "id": "2026-11-10-xiaomi-18-pro-my-launch-date",
    "region": "MY",
    "category": "phone",
-   "kind": "优惠",
+   "kind": "上市",
    "date": "2026-11-10",
-   "source": "ProductNation",
-   "url": "https://productnation.co/my/32282/poco-x8s-malaysia-price-pp5N/",
-   "title": "POCO X8s 今起在马开卖，首发价 RM1,399 至 11 月 25 日",
-   "summary": "8+256GB 原价 RM1,899，11 月 10–25 日首发价 RM1,399，比原价便宜 RM500；mi.com 与官方 Shopee、Lazada、TikTok Shop 有售。",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/11/10/xiaomi-18-pro-series-malaysia-launch-17-november/",
+   "title": "Xiaomi 18 Pro 系列确认 11 月 17 日晚 9 点在马发布",
+   "summary": "Xiaomi 马来西亚确认 18 Pro 与 18 Pro Max 两款机型，登记预约可得 1,000 Mi Points；大马售价与开卖日期将在发布会公布（中国版 ¥5,999 起）。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-10-vivo-v80-5g-prebook-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-10",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2780?skuId=9784",
+   "title": "vivo V80 5G 开放 RM5 预订，11 月 19 日起正式预购",
+   "summary": "官网 11 月 10–18 日接受 RM5 预订（送 RM10 购机券与抽奖），11 月 19–27 日正式预购；主打 50MP 蔡司人像镜头、7200mAh 电池与 90W 闪充，售价尚未公布。",
    "device_ids": [
-    "poco-x8s"
+    "vivo-v80-5g"
    ]
   },
   {
@@ -27227,17 +27274,17 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-10-vivo-v80-5g-prebook-my",
+   "id": "2026-11-10-poco-x8s-on-sale-my",
    "region": "MY",
    "category": "phone",
-   "kind": "上市",
+   "kind": "优惠",
    "date": "2026-11-10",
-   "source": "vivo Malaysia E-Store",
-   "url": "https://shop.vivo.com/my/product/2780?skuId=9784",
-   "title": "vivo V80 5G 开放 RM5 预订，11 月 19 日起正式预购",
-   "summary": "官网 11 月 10–18 日接受 RM5 预订（送 RM10 购机券与抽奖），11 月 19–27 日正式预购；主打 50MP 蔡司人像镜头、7200mAh 电池与 90W 闪充，售价尚未公布。",
+   "source": "ProductNation",
+   "url": "https://productnation.co/my/32282/poco-x8s-malaysia-price-pp5N/",
+   "title": "POCO X8s 今起在马开卖，首发价 RM1,399 至 11 月 25 日",
+   "summary": "8+256GB 原价 RM1,899，11 月 10–25 日首发价 RM1,399，比原价便宜 RM500；mi.com 与官方 Shopee、Lazada、TikTok Shop 有售。",
    "device_ids": [
-    "vivo-v80-5g"
+    "poco-x8s"
    ]
   },
   {
@@ -27253,18 +27300,6 @@ window.RADAR_DATA = {
    "device_ids": [
     "infinix-xpad-30-pro"
    ]
-  },
-  {
-   "id": "2026-11-10-xiaomi-18-pro-my-launch-date",
-   "region": "MY",
-   "category": "phone",
-   "kind": "上市",
-   "date": "2026-11-10",
-   "source": "SoyaCincau",
-   "url": "https://soyacincau.com/2026/11/10/xiaomi-18-pro-series-malaysia-launch-17-november/",
-   "title": "Xiaomi 18 Pro 系列确认 11 月 17 日晚 9 点在马发布",
-   "summary": "Xiaomi 马来西亚确认 18 Pro 与 18 Pro Max 两款机型，登记预约可得 1,000 Mi Points；大马售价与开卖日期将在发布会公布（中国版 ¥5,999 起）。",
-   "device_ids": []
   },
   {
    "id": "2026-11-09-iphone-galaxy-list-price-rise-my",
@@ -27283,15 +27318,15 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-07-memory-price-rumor",
+   "id": "2026-11-07-xiaomi-18-pro-global-nov17",
    "region": "INTL",
-   "category": "industry",
+   "category": "phone",
    "kind": "传闻",
    "date": "2026-11-07",
-   "source": "Sammy Fans",
-   "url": "https://www.sammyfans.com/2026/11/07/smartphone-prices-may-rise-again-in-november-2026/",
-   "title": "传内存芯片涨价，多品牌手机售价或再上调",
-   "summary": "有爆料称未来 10 至 15 天内多个品牌可能调涨手机售价，原因是内存成本上升。消息尚未证实。",
+   "source": "The Tech Outlook",
+   "url": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/xiaomi-18-pro-series-global-launch-hinted-for-17-november-by-xu-fei-vp-and-cmo-of-xiaomi-group/",
+   "title": "Xiaomi 18 Pro 系列全球发布会疑定 11 月 17 日",
+   "summary": "小米已确认 18 Pro 系列 11 月走向全球；高管预热帖暗示发布日为 11 月 17 日，但官方尚未正式公布日期与售价。大马已确认在列。",
    "device_ids": []
   },
   {
@@ -27310,16 +27345,30 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-07-xiaomi-18-pro-global-nov17",
+   "id": "2026-11-07-memory-price-rumor",
    "region": "INTL",
-   "category": "phone",
+   "category": "industry",
    "kind": "传闻",
    "date": "2026-11-07",
-   "source": "The Tech Outlook",
-   "url": "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/xiaomi-18-pro-series-global-launch-hinted-for-17-november-by-xu-fei-vp-and-cmo-of-xiaomi-group/",
-   "title": "Xiaomi 18 Pro 系列全球发布会疑定 11 月 17 日",
-   "summary": "小米已确认 18 Pro 系列 11 月走向全球；高管预热帖暗示发布日为 11 月 17 日，但官方尚未正式公布日期与售价。大马已确认在列。",
+   "source": "Sammy Fans",
+   "url": "https://www.sammyfans.com/2026/11/07/smartphone-prices-may-rise-again-in-november-2026/",
+   "title": "传内存芯片涨价，多品牌手机售价或再上调",
+   "summary": "有爆料称未来 10 至 15 天内多个品牌可能调涨手机售价，原因是内存成本上升。消息尚未证实。",
    "device_ids": []
+  },
+  {
+   "id": "2026-11-06-sony-mdr-3r-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "上市",
+   "date": "2026-11-06",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/11/06/sony-mdr-3r-retro-headphones-usb-c-price-malaysia/",
+   "title": "Sony MDR-3R 复古有线耳机登陆大马，RM259 起",
+   "summary": "Walkman 风格的 USB-C 有线头戴耳机，23mm 单元，Sony 官网开放预购，11 月中旬发货；Stranger Things 联名版 RM299。",
+   "device_ids": [
+    "sony-mdr-3r"
+   ]
   },
   {
    "id": "2026-11-06-redmagic-12-pro-my",
@@ -27350,20 +27399,6 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-06-galaxy-a18-launch-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "上市",
-   "date": "2026-11-06",
-   "source": "Lowyat.NET",
-   "url": "https://www.lowyat.net/2026/409306/samsung-galaxy-a18-available-for-rm1199/",
-   "title": "Samsung Galaxy A18 在马开卖，RM1,199",
-   "summary": "4G 入门机 Galaxy A18 官方售价 RM1,199，比涨价后的 A17 贵 RM50；12 月 31 日前购买减 RM100 并送 25W 充电头，承诺 6 年系统与安全更新。",
-   "device_ids": [
-    "samsung-galaxy-a18"
-   ]
-  },
-  {
    "id": "2026-11-06-infinix-zclip-2-pro-my",
    "region": "MY",
    "category": "earbuds",
@@ -27378,31 +27413,55 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-06-sony-mdr-3r-my",
-   "region": "MY",
-   "category": "earbuds",
-   "kind": "上市",
-   "date": "2026-11-06",
-   "source": "SoyaCincau",
-   "url": "https://soyacincau.com/2026/11/06/sony-mdr-3r-retro-headphones-usb-c-price-malaysia/",
-   "title": "Sony MDR-3R 复古有线耳机登陆大马，RM259 起",
-   "summary": "Walkman 风格的 USB-C 有线头戴耳机，23mm 单元，Sony 官网开放预购，11 月中旬发货；Stranger Things 联名版 RM299。",
-   "device_ids": [
-    "sony-mdr-3r"
-   ]
-  },
-  {
-   "id": "2026-11-05-honor-magic9-teaser-my",
+   "id": "2026-11-06-galaxy-a18-launch-my",
    "region": "MY",
    "category": "phone",
    "kind": "上市",
-   "date": "2026-11-05",
-   "source": "SoyaCincau",
-   "url": "https://soyacincau.com/?p=453831",
-   "title": "荣耀大马开始预热 Magic9 Pro Max，发布或在未来几周",
-   "summary": "荣耀大马推出问答加订阅活动，订阅电邮或 WhatsApp 可解锁奖励；官方仍未公布发布日期与售价。",
+   "date": "2026-11-06",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/409306/samsung-galaxy-a18-available-for-rm1199/",
+   "title": "Samsung Galaxy A18 在马开卖，RM1,199",
+   "summary": "4G 入门机 Galaxy A18 官方售价 RM1,199，比涨价后的 A17 贵 RM50；12 月 31 日前购买减 RM100 并送 25W 充电头，承诺 6 年系统与安全更新。",
    "device_ids": [
-    "honor-magic9-pro-max"
+    "samsung-galaxy-a18"
+   ]
+  },
+  {
+   "id": "2026-11-05-november-flagships",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-11-05",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/11/05/upcoming-phones-november-2026/",
+   "title": "11 月新机前瞻：iQOO 16、Xiaomi 18 Pro、vivo X500 系列",
+   "summary": "多款旗舰预计本月陆续发布；OPPO Reno 17、Honor 700、vivo S70 系列也排在中国市场本月登场。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-05-motorola-signature-27",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-05",
+   "source": "Tech Insider",
+   "url": "https://tech-insider.org/november-2026-smartphone-launches-motorola-signature-27-iqoo-16-2026/",
+   "title": "Motorola Signature 27 全球发布，首发 Snapdragon 8 Elite Extreme Gen 6",
+   "summary": "11 月 5 日全球发布；美国 11 月 19 日上市，预购价 US$1,599。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-05-iqoo-16-sirim-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-11-05",
+   "source": "91mobiles",
+   "url": "https://www.91mobiles.com/hub/iqoo-16r-16s-spotted-malaysian-certification-site/",
+   "title": "iQOO 新机现身大马 SIRIM 认证，11 月 5 日获批",
+   "summary": "报道称大马 SIRIM 认证列表出现 iQOO 新机，批准日期为 11 月 5 日，型号名称各方说法不一；iQOO 16 已确认 11 月在马发布，售价未公布。",
+   "device_ids": [
+    "iqoo-16"
    ]
   },
   {
@@ -27422,41 +27481,17 @@ window.RADAR_DATA = {
    ]
   },
   {
-   "id": "2026-11-05-motorola-signature-27",
-   "region": "INTL",
+   "id": "2026-11-05-honor-magic9-teaser-my",
+   "region": "MY",
    "category": "phone",
    "kind": "上市",
    "date": "2026-11-05",
-   "source": "Tech Insider",
-   "url": "https://tech-insider.org/november-2026-smartphone-launches-motorola-signature-27-iqoo-16-2026/",
-   "title": "Motorola Signature 27 全球发布，首发 Snapdragon 8 Elite Extreme Gen 6",
-   "summary": "11 月 5 日全球发布；美国 11 月 19 日上市，预购价 US$1,599。",
-   "device_ids": []
-  },
-  {
-   "id": "2026-11-05-november-flagships",
-   "region": "INTL",
-   "category": "phone",
-   "kind": "传闻",
-   "date": "2026-11-05",
-   "source": "Gizmochina",
-   "url": "https://www.gizmochina.com/2026/11/05/upcoming-phones-november-2026/",
-   "title": "11 月新机前瞻：iQOO 16、Xiaomi 18 Pro、vivo X500 系列",
-   "summary": "多款旗舰预计本月陆续发布；OPPO Reno 17、Honor 700、vivo S70 系列也排在中国市场本月登场。",
-   "device_ids": []
-  },
-  {
-   "id": "2026-11-05-iqoo-16-sirim-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "传闻",
-   "date": "2026-11-05",
-   "source": "91mobiles",
-   "url": "https://www.91mobiles.com/hub/iqoo-16r-16s-spotted-malaysian-certification-site/",
-   "title": "iQOO 新机现身大马 SIRIM 认证，11 月 5 日获批",
-   "summary": "报道称大马 SIRIM 认证列表出现 iQOO 新机，批准日期为 11 月 5 日，型号名称各方说法不一；iQOO 16 已确认 11 月在马发布，售价未公布。",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/?p=453831",
+   "title": "荣耀大马开始预热 Magic9 Pro Max，发布或在未来几周",
+   "summary": "荣耀大马推出问答加订阅活动，订阅电邮或 WhatsApp 可解锁奖励；官方仍未公布发布日期与售价。",
    "device_ids": [
-    "iqoo-16"
+    "honor-magic9-pro-max"
    ]
   },
   {

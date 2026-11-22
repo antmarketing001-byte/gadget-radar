@@ -1234,7 +1234,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "OPPO Store limited-time price until 30 November, then back to RM2,299 (8+256GB)"
   },
   "oppo-reno16-f-5g-eco-edition": {
    "features": [
@@ -1269,7 +1270,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "OPPO Store price moved from RM1,549 to RM1,699 (limited-time offer until 30 November), then back to RM1,899 (8+128GB)"
   },
   "oppo-reno16-pro-5g": {
    "features": [
@@ -6415,7 +6417,8 @@ window.RADAR_EN = {
     "AI call clarity NPU",
     "AI large-model clear call algorithm",
     "Slide Volume Control"
-   ]
+   ],
+   "price_note": "OPPO Store RM699 (was RM799)"
   },
   "redmi-buds-8-active": {
    "features": [
@@ -9639,6 +9642,14 @@ window.RADAR_EN = {
   "2026-11-21-xperia-10-viii-hello-kitty-my": {
    "title": "Xperia 10 VIII Hello Kitty edition quietly listed on Sony Malaysia's store at RM3,399",
    "summary": "Sony Malaysia's online store lists the Xperia 10 VIII Sanrio Hello Kitty edition in grey, lavender and white at RM3,399 (standard model RM2,999); no official announcement seen."
+  },
+  "2026-11-22-oppo-reno16-f-eco-price-my": {
+   "title": "OPPO Reno16 F 5G Eco Edition now RM1,699 on OPPO Malaysia Store",
+   "summary": "The Reno16 F 5G Eco Edition (8+128GB) now sells for RM1,699 (was RM1,899) on OPPO Malaysia's store, RM150 more than the earlier RM1,549; the Reno16 F 5G stays at RM1,999, and both limited-time offers run until 30 November."
+  },
+  "2026-11-22-iphone-air-2-dummies": {
+   "title": "iPhone Air 2 and iPhone 18 dummies leak: Air 2 gets dual cameras",
+   "summary": "Leaked aluminium dummies show the iPhone Air 2 keeping its horizontal camera plateau but with two lenses (a 48MP ultra-wide is rumoured), while the iPhone 18 looks almost unchanged; both are expected in spring 2027, with thickness and battery size unknown."
   }
  }
 };
