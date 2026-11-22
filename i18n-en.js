@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "Launch promo price until 25 November, then back to RM1,899 (8+256GB) / RM2,099 (12+512GB); on mi.com and the official Shopee / Lazada / TikTok Shop stores; both versions can be ordered now",
+   "price_note": "Launch promo price until 25 November, then back to RM1,899 (8+256GB) / RM2,099 (12+512GB); on mi.com every version and colour currently shows \"Notify me\" (out of stock); also sold on the official Shopee / Lazada / TikTok Shop stores",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -24,7 +24,7 @@ window.RADAR_EN = {
    }
   },
   "redmagic-12-pro": {
-   "price_note": "The official store is still selling at the sale price (originally until 11 November; no new end date given); currently pre-order, ships in about 30 working days; 16+1TB out of stock",
+   "price_note": "The official store is still selling at the sale price (originally until 11 November; no new end date given); all versions are pre-order, shipping in about 30 working days; 16+1TB is now open for pre-order",
    "features": [
     "Bypass charging while gaming"
    ],
@@ -2247,7 +2247,8 @@ window.RADAR_EN = {
     "dimming": "PWM 240 Hz",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com price now: 8+256GB RM2,199, 12+256GB RM2,399"
   },
   "samsung-galaxy-a57-5g": {
    "features": [
@@ -2266,7 +2267,8 @@ window.RADAR_EN = {
     "dimming": "PWM 240 Hz",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com price now: 8+256GB RM2,299 (new version), 12+256GB RM2,799, 12+512GB RM3,199"
   },
   "vivo-v70-fe-5g": {
    "features": [
@@ -4808,7 +4810,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "16+256GB from RM3,999",
+   "price_note": "Lenovo.com Black Friday price RM3,699 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -4819,7 +4821,7 @@ window.RADAR_EN = {
    }
   },
   "legion-tab-gen5": {
-   "price_note": "From RM3,399 (up to 16GB + 512GB)",
+   "price_note": "Lenovo.com Black Friday price RM3,279 (list RM3,399, with folio case and film); end date not announced",
    "ai_features": [
     "Lenovo AI Engine+: game audio boost, call noise reduction, scene-based touch tuning"
    ],
@@ -9100,7 +9102,7 @@ window.RADAR_EN = {
    "ai_features": []
   },
   "xiaomi-18-pro": {
-   "price_note": "Pre-order price until 26 November, then back to RM4,799 (12+256GB) / RM5,299 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; 256GB currently shows \"Notify me\"",
+   "price_note": "Pre-order price until 26 November, then back to RM4,799 (12+256GB) / RM5,299 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; on mi.com 12+256GB can be ordered now (orders after 8pm on 18 Nov ship in mid-December), 12+512GB shows \"Notify me\"",
    "features": [
     "2.7-inch AMOLED rear display (912×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9132,7 +9134,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-18-pro-max": {
-   "price_note": "Pre-order price until 26 November, then back to RM5,999 (12+256GB) / RM6,499 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; 256GB currently shows \"Notify me\"",
+   "price_note": "Pre-order price until 26 November, then back to RM5,999 (12+256GB) / RM6,499 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; both versions can now be ordered on mi.com",
    "features": [
     "2.9-inch AMOLED rear display (976×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9284,7 +9286,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-yoga-tab-gen2": {
-   "price_note": "From RM2,899 (with 2-in-1 keyboard pack); at Lenovo Exclusive Stores",
+   "price_note": "Lenovo.com Black Friday price RM2,659 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
    "features": [
     "Detachable 2-in-1 keyboard",
     "microSD up to 2TB",
@@ -9295,7 +9297,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-idea-tab-pro-gen2": {
-   "price_note": "From RM2,899 (with 2-in-1 keyboard pack); at Lenovo Exclusive Stores",
+   "price_note": "Lenovo.com Black Friday price: base bundle RM1,949 (list RM2,299), higher bundle RM2,559 (list RM2,899), both with 2-in-1 keyboard pack and Tab Pen Plus; end date not announced",
    "features": [
     "Optional matte anti-glare display",
     "Smart Key on the keyboard",
@@ -9312,7 +9314,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-tab-plus-gen2": {
-   "price_note": "Now from RM2,299 after a price rise due to memory costs (comes with a shoulder-strap sleeve)",
+   "price_note": "Lenovo.com Black Friday price RM1,929 (list RM2,299, with shoulder-strap sleeve); end date not announced",
    "features": [
     "360° rotating kickstand",
     "Bluetooth speaker mode",
@@ -9650,6 +9652,30 @@ window.RADAR_EN = {
   "2026-11-22-iphone-air-2-dummies": {
    "title": "iPhone Air 2 and iPhone 18 dummies leak: Air 2 gets dual cameras",
    "summary": "Leaked aluminium dummies show the iPhone Air 2 keeping its horizontal camera plateau but with two lenses (a 48MP ultra-wide is rumoured), while the iPhone 18 looks almost unchanged; both are expected in spring 2027, with thickness and battery size unknown."
+  },
+  "2026-11-23-lenovo-black-friday-tablets-my": {
+   "title": "Lenovo Malaysia Black Friday tablet deals: Legion Tab Gen 5 RM3,279, Yoga Tab Plus Gen 2 RM3,699",
+   "summary": "Lenovo.com has cut tablet prices for Black Friday: Tab Plus Gen 2 RM1,929 (was RM2,299), Idea Tab Pro Gen 2 from RM1,949, Yoga Tab Gen 2 RM2,659, Yoga Tab Plus Gen 2 RM3,699 and Legion Tab Gen 5 RM3,279; no end date announced."
+  },
+  "2026-11-23-samsung-a57-a37-prices-my": {
+   "title": "Samsung.com adds Galaxy A57 5G 8+256GB at RM2,299, 12GB versions now listed higher",
+   "summary": "Samsung.com now lists the Galaxy A57 5G at RM2,299 (8+256GB), RM2,799 (12+256GB, was RM2,399) and RM3,199 (12+512GB, was RM2,899); the Galaxy A37 5G is RM2,199 (8+256GB) and RM2,399 (12+256GB)."
+  },
+  "2026-11-22-mcmc-ews-phone-update-my": {
+   "title": "MCMC urges phone software updates to receive Early Warning System (EWS) disaster alerts",
+   "summary": "The new EWS sends alerts by cell broadcast and needs an iPhone 11 or newer on iOS 27.2, Android 12 or EMUI 16 and later; older phones will still get NADMA SMS warnings."
+  },
+  "2026-11-22-samsung-new-mx-chief": {
+   "title": "Samsung names Won-Joon Choi head of its Mobile eXperience (MX) business, succeeding TM Roh",
+   "summary": "Samsung said on 20 November that MX COO Won-Joon Choi, who oversaw the Galaxy S26 and Z Fold8 launches, now heads the MX business; TM Roh stays on as head of the DX Division and co-CEO."
+  },
+  "2026-11-21-galaxy-buds-active-leak": {
+   "title": "Samsung reportedly preparing ear-hook Galaxy Buds Active sports earbuds with IP68",
+   "summary": "References in the One UI 9.5 beta describe in-ear buds with an ear hook, two types of ear tips, IP68 dust and water resistance for the buds and the usual touch controls; not announced yet."
+  },
+  "2026-11-20-android-developer-verification-2027": {
+   "title": "Google: Android developer verification (sideloading limits) goes global in January 2027",
+   "summary": "Developers must verify their identity and register apps even outside Google Play, covering third-party stores and standalone APKs; Google is working with Google Play, Galaxy Store, HONOR, OPPO, Xiaomi, Transsion and vivo on the rollout."
   }
  }
 };

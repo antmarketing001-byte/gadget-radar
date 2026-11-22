@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-22T11:55:00+08:00",
+ "updated": "2026-11-23T06:28:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -511,14 +511,14 @@ window.RADAR_DATA = {
    "launch_my": "2026-11-10",
    "price_myr": 1399,
    "status": "在售",
-   "price_note": "首发优惠价至 11 月 25 日，之后恢复 RM1,899（8+256GB）/ RM2,099（12+512GB）；mi.com 与官方 Shopee / Lazada / TikTok Shop；两个版本目前都可下单",
+   "price_note": "首发优惠价至 11 月 25 日，之后恢复 RM1,899（8+256GB）/ RM2,099（12+512GB）；mi.com 两个版本、三种颜色目前都显示「到货通知」（缺货），官方 Shopee / Lazada / TikTok Shop 另有销售",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_myr": 1399,
-     "price_date": "2026-11-20",
+     "price_date": "2026-11-23",
      "price_old": 1899,
      "promo_until": "2026-11-25"
     },
@@ -527,7 +527,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 512,
      "price_myr": 1699,
-     "price_date": "2026-11-20",
+     "price_date": "2026-11-23",
      "price_old": 2099,
      "promo_until": "2026-11-25"
     }
@@ -588,14 +588,14 @@ window.RADAR_DATA = {
    "launch_my": "2026-11-10",
    "price_myr": 3999,
    "status": "在售",
-   "price_note": "官方商店仍以优惠价销售（原定 11 月 11 日结束，未公布新截止日）；现为预购，约 30 个工作日发货；16+1TB 暂缺货",
+   "price_note": "官方商店仍以优惠价销售（原定 11 月 11 日结束，未公布新截止日）；全部版本为预购，约 30 个工作日发货；16+1TB 现已开放预购",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_myr": 3999,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "price_old": 4499
     },
     {
@@ -603,7 +603,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 512,
      "price_myr": 4499,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "price_old": 4999
     },
     {
@@ -611,7 +611,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 1024,
      "price_myr": 5399,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "price_old": 5899
     }
    ],
@@ -6952,14 +6952,21 @@ window.RADAR_DATA = {
    "launch_my": "2026-04",
    "price_myr": 2199,
    "status": "在售",
-   "price_note": "",
+   "price_note": "三星官网现价：8+256GB RM2,199、12+256GB RM2,399",
    "variants": [
     {
-     "label": "12+256GB",
+     "label": "8+256GB",
+     "ram_gb": 8,
+     "storage_gb": 256,
      "price_myr": 2199,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-23"
+    },
+    {
+     "label": "12+256GB",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_myr": 2399,
+     "price_date": "2026-11-23"
     }
    ],
    "specs": {
@@ -6994,7 +7001,8 @@ window.RADAR_DATA = {
     "圈选即搜 (Circle to Search)"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/samsung-galaxy-a37-5g"
+    "https://nanoreview.net/en/phone/samsung-galaxy-a37-5g",
+    "https://www.samsung.com/my/smartphones/galaxy-a37/buy/"
    ],
    "image": "img/phone/samsung-galaxy-a37-5g.png"
   },
@@ -7004,24 +7012,31 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A57 5G",
    "launch_my": "2026-04",
-   "price_myr": 2399,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a57-5g.png",
-   "price_note": "",
+   "price_note": "三星官网现价：8+256GB RM2,299（新增版本）、12+256GB RM2,799、12+512GB RM3,199",
    "variants": [
     {
+     "label": "8+256GB",
+     "ram_gb": 8,
+     "storage_gb": 256,
+     "price_myr": 2299,
+     "price_date": "2026-11-23"
+    },
+    {
      "label": "12+256GB",
-     "price_myr": 2399,
-     "price_date": "2026-10-14",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_myr": 2799,
+     "price_date": "2026-11-23"
     },
     {
      "label": "12+512GB",
-     "price_myr": 2899,
-     "price_date": "2026-09-14",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_myr": 3199,
+     "price_date": "2026-11-23"
     }
    ],
    "specs": {
@@ -7060,7 +7075,8 @@ window.RADAR_DATA = {
     "编辑建议"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/samsung-galaxy-a57-5g"
+    "https://nanoreview.net/en/phone/samsung-galaxy-a57-5g",
+    "https://www.samsung.com/my/smartphones/galaxy-a57/buy/"
    ]
   },
   {
@@ -14375,9 +14391,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Plus Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 3999,
+   "price_myr": 3699,
    "status": "在售",
-   "price_note": "16+256GB RM3,999 起",
+   "price_note": "联想官网黑五价 RM3,699（标价 RM3,999，含翻盖键盘与 Tab Pen Pro 2）；截止日期未公布",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro",
@@ -14408,9 +14424,11 @@ window.RADAR_DATA = {
    "sources": [
     "https://nasilemaktech.com/lenovo-tablet-lineup-malaysia-yoga-idea-tab-legion/",
     "https://gadgetmtech.com/lenovo-launches-new-tablet-line-up-in-malaysia",
-    "https://nanoreview.net/en/tablet/lenovo-yoga-tab-plus-gen-2"
+    "https://nanoreview.net/en/tablet/lenovo-yoga-tab-plus-gen-2",
+    "https://www.lenovo.com/my/en/tablets/"
    ],
-   "image": "img/tablet/yoga-tab-plus-gen2.png"
+   "image": "img/tablet/yoga-tab-plus-gen2.png",
+   "price_old": 3999
   },
   {
    "id": "legion-tab-gen5",
@@ -14418,9 +14436,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Legion Tab Gen 5 (8.8″)",
    "launch_my": "2026-11-03",
-   "price_myr": 3399,
+   "price_myr": 3279,
    "status": "在售",
-   "price_note": "RM3,399 起（最高 16GB + 512GB）",
+   "price_note": "联想官网黑五价 RM3,279（标价 RM3,399，含保护套与贴膜）；截止日期未公布",
    "specs": {
     "display_size_in": 8.8,
     "display_type": "IPS LCD",
@@ -14451,9 +14469,11 @@ window.RADAR_DATA = {
    "sources": [
     "https://nasilemaktech.com/lenovo-tablet-lineup-malaysia-yoga-idea-tab-legion/",
     "https://gadgetmtech.com/lenovo-launches-new-tablet-line-up-in-malaysia",
-    "https://nanoreview.net/en/tablet/lenovo-legion-tab-gen-5"
+    "https://nanoreview.net/en/tablet/lenovo-legion-tab-gen-5",
+    "https://www.lenovo.com/my/en/tablets/"
    ],
-   "image": "img/tablet/legion-tab-gen5.png"
+   "image": "img/tablet/legion-tab-gen5.png",
+   "price_old": 3399
   },
   {
    "id": "oppo-pad-mini",
@@ -26153,7 +26173,7 @@ window.RADAR_DATA = {
    "price_myr": 3999,
    "status": "预购",
    "image": "img/phone/xiaomi-18-pro.png",
-   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM4,799（12+256GB） / RM5,299（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；256GB 目前显示「到货通知」",
+   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM4,799（12+256GB） / RM5,299（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 12+256GB 现可下单（11 月 18 日晚 8 点后的订单 12 月中发货），12+512GB 显示「到货通知」",
    "variants": [
     {
      "label": "12+256GB",
@@ -26161,7 +26181,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 3999,
      "price_old": 4799,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "promo_until": "2026-11-26"
     },
     {
@@ -26170,7 +26190,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 4999,
      "price_old": 5299,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "promo_until": "2026-11-26"
     }
    ],
@@ -26239,7 +26259,7 @@ window.RADAR_DATA = {
    "price_myr": 5499,
    "status": "预购",
    "image": "img/phone/xiaomi-18-pro-max.png",
-   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM5,999（12+256GB） / RM6,499（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；256GB 目前显示「到货通知」",
+   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM5,999（12+256GB） / RM6,499（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 两个版本现均可下单",
    "variants": [
     {
      "label": "12+256GB",
@@ -26247,7 +26267,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 5499,
      "price_old": 5999,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "promo_until": "2026-11-26"
     },
     {
@@ -26256,7 +26276,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5999,
      "price_old": 6499,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-23",
      "promo_until": "2026-11-26"
     }
    ],
@@ -26690,10 +26710,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2899,
+   "price_myr": 2659,
    "status": "在售",
    "image": "img/tablet/lenovo-yoga-tab-gen2.png",
-   "price_note": "RM2,899 起（含二合一键盘套装）；联想专卖店有售",
+   "price_note": "联想官网黑五价 RM2,659（标价 RM2,899，含二合一键盘套装与 Tab Pen Pro 2）；截止日期未公布",
    "specs": {
     "display_size_in": 11,
     "display_type": "PureSight Pro",
@@ -26727,7 +26747,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/409005/lenovo-yoga-tab-plus-gen-2-malaysia/",
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
-   ]
+   ],
+   "price_old": 2899
   },
   {
    "id": "lenovo-idea-tab-pro-gen2",
@@ -26735,10 +26756,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Idea Tab Pro Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2899,
+   "price_myr": 1949,
    "status": "在售",
    "image": "img/tablet/lenovo-idea-tab-pro-gen2.png",
-   "price_note": "RM2,899 起（含二合一键盘套装）；联想专卖店有售",
+   "price_note": "联想官网黑五价：入门套装 RM1,949（标价 RM2,299）、高配套装 RM2,559（标价 RM2,899），均含二合一键盘与 Tab Pen Plus；截止日期未公布",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro · Dolby Vision",
@@ -26777,7 +26798,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/409005/lenovo-yoga-tab-plus-gen-2-malaysia/",
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
-   ]
+   ],
+   "price_old": 2299
   },
   {
    "id": "lenovo-tab-plus-gen2",
@@ -26785,10 +26807,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Tab Plus Gen 2",
    "launch_my": "2026-06",
-   "price_myr": 2299,
+   "price_myr": 1929,
    "status": "在售",
    "image": "img/tablet/lenovo-tab-plus-gen2.png",
-   "price_note": "因内存涨价，现售 RM2,299 起（附带肩带收纳包）",
+   "price_note": "联想官网黑五价 RM1,929（标价 RM2,299，附带肩带收纳包）；截止日期未公布",
    "specs": {
     "display_size_in": 12.1,
     "display_type": "LCD · Dolby Vision · HDR10",
@@ -26822,10 +26844,44 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/409005/lenovo-yoga-tab-plus-gen-2-malaysia/",
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
-   ]
+   ],
+   "price_old": 2299
   }
  ],
  "news": [
+  {
+   "id": "2026-11-23-lenovo-black-friday-tablets-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "优惠",
+   "date": "2026-11-23",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想大马官网黑五平板优惠：Legion Tab Gen 5 RM3,279、Yoga Tab Plus Gen 2 RM3,699",
+   "summary": "联想官网黑色星期五平板降价：Tab Plus Gen 2 RM1,929（原 RM2,299）、Idea Tab Pro Gen 2 RM1,949 起、Yoga Tab Gen 2 RM2,659、Yoga Tab Plus Gen 2 RM3,699、Legion Tab Gen 5 RM3,279，截止日期未公布。",
+   "device_ids": [
+    "legion-tab-gen5",
+    "yoga-tab-plus-gen2",
+    "lenovo-yoga-tab-gen2",
+    "lenovo-idea-tab-pro-gen2",
+    "lenovo-tab-plus-gen2"
+   ]
+  },
+  {
+   "id": "2026-11-23-samsung-a57-a37-prices-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-23",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a57/buy/",
+   "title": "三星官网 Galaxy A57 5G 新增 8+256GB 版 RM2,299，12GB 版本标价上调",
+   "summary": "Samsung.com 现列 Galaxy A57 5G 8+256GB RM2,299、12+256GB RM2,799（此前 RM2,399）、12+512GB RM3,199（此前 RM2,899）；Galaxy A37 5G 为 8+256GB RM2,199、12+256GB RM2,399。",
+   "device_ids": [
+    "samsung-galaxy-a57-5g",
+    "samsung-galaxy-a37-5g"
+   ]
+  },
   {
    "id": "2026-11-22-oppo-reno16-f-eco-price-my",
    "region": "MY",
@@ -26839,6 +26895,33 @@ window.RADAR_DATA = {
    "device_ids": [
     "oppo-reno16-f-5g-eco-edition",
     "oppo-reno16-f-5g"
+   ]
+  },
+  {
+   "id": "2026-11-22-mcmc-ews-phone-update-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-11-22",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410169/mcmc-urges-smartphone-updates-for-ews/",
+   "title": "MCMC 呼吁更新手机系统以接收早期预警系统（EWS）灾害警报",
+   "summary": "新 EWS 通过蜂窝广播发送警报，最低要求 iPhone 11 及以上并运行 iOS 27.2、Android 12 或 EMUI 16 以上；不兼容的旧手机仍可通过 NADMA 短信接收警报。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-22-samsung-new-mx-chief",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-11-22",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/11/22/samsung-won-joon-choi-new-mobile-mx-chief-succeeds-tm-roh/",
+   "title": "三星任命崔元俊（Won-Joon Choi）为移动业务（MX）新负责人，接替卢泰文",
+   "summary": "三星 11 月 20 日宣布，曾主导 Galaxy S26 与 Z Fold8 发布的 MX 首席运营官崔元俊升任 MX 业务负责人；卢泰文继续担任 DX 部门负责人兼联席 CEO。",
+   "device_ids": [
+    "galaxy-s26",
+    "galaxy-z-fold8"
    ]
   },
   {
@@ -26883,6 +26966,18 @@ window.RADAR_DATA = {
     "galaxy-z-fold8",
     "galaxy-z-flip8"
    ]
+  },
+  {
+   "id": "2026-11-21-galaxy-buds-active-leak",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "传闻",
+   "date": "2026-11-21",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410148/samsung-galaxy-buds-active-leak/",
+   "title": "传三星将推耳挂式运动耳机 Galaxy Buds Active，支持 IP68",
+   "summary": "One UI 9.5 测试版中发现 Galaxy Buds Active 资料：入耳式加耳挂设计，附两种耳塞套，耳机本体 IP68 防尘防水，支持常规触控操作；尚未正式发布。",
+   "device_ids": []
   },
   {
    "id": "2026-11-20-vivo-v80-preorder-my",
@@ -26982,6 +27077,18 @@ window.RADAR_DATA = {
    "device_ids": [
     "honor-magic9-pro-max"
    ]
+  },
+  {
+   "id": "2026-11-20-android-developer-verification-2027",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "系统",
+   "date": "2026-11-20",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410137/google-android-sideloading-restrictions/",
+   "title": "谷歌：Android 开发者验证（侧载限制）将于 2027 年 1 月全球推行",
+   "summary": "开发者即使不上架 Google Play 也须验证身份并登记应用，第三方应用商店与独立 APK 同样适用；谷歌与 Google Play、Galaxy Store、HONOR、OPPO、小米、传音和 vivo 合作推行。",
+   "device_ids": []
   },
   {
    "id": "2026-11-19-xiaomi-wearables-quiet-my",
