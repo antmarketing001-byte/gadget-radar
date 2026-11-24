@@ -4092,7 +4092,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Black Friday flash-sale price of RM2,499 on the OPPO online store (regular RM3,299); end date not stated"
   },
   "poco-c71": {
    "features": [
@@ -6151,7 +6152,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "RM149 on the OPPO store (list price RM249)"
+   "price_note": "Black Friday flash-sale price of RM129 on the OPPO online store (regular RM249); end date not stated"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6843,7 +6844,8 @@ window.RADAR_EN = {
    "features": [
     "2 mics",
     "10-min charge: 4 Hour"
-   ]
+   ],
+   "price_note": "RM149 on the OPPO online store (struck-through RM249); end date not stated"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -7901,7 +7903,8 @@ window.RADAR_EN = {
    "specs": {
     "water": "IP69, 5ATM Protection, MIL-STD-810H",
     "gps": "Dual band L1+L5: Beidou, GPS, Galileo, GLONASS, QZSS"
-   }
+   },
+   "price_note": "OPPO online store: Standard (Misty Titanium) back to RM1,599; the other version RM1,499"
   },
   "huawei-band-11": {
    "features": [
@@ -9386,6 +9389,56 @@ window.RADAR_EN = {
     "Touch controls",
     "Black / Cream"
    ]
+  },
+  "sony-wh-1000xm4c": {
+   "price_note": "RM1,099 on the Sony Malaysia online store (launch RRP RM1,399); Black, Platinum Silver and Lavender",
+   "features": [
+    "Over-ear active noise cancelling (Personal NC Optimizer)",
+    "Ambient Sound and Quick Attention modes",
+    "10-band EQ",
+    "DSEE Extreme upscaling",
+    "Multipoint connection",
+    "Wired use with the 3.5mm cable",
+    "Up to 27 h (NC on) / 34 h (NC off)",
+    "Foldable, with carrying case"
+   ]
+  },
+  "sony-wh-ch730n": {
+   "price_note": "RM499 on the Sony Malaysia online store (regular RM649); Black, White, Pink, Beige and Blue",
+   "specs": {
+    "driver": "30mm dynamic driver"
+   },
+   "features": [
+    "Dual Noise Sensor active noise cancelling",
+    "Ambient Sound with 20 levels",
+    "DSEE upscaling",
+    "LE Audio",
+    "Multipoint connection",
+    "Google Fast Pair / Microsoft Swift Pair",
+    "Up to 50 h (NC on) / 75 h (NC off)",
+    "3-minute quick charge for 1 hour of playback",
+    "Wired use with the 3.5mm cable"
+   ],
+   "ai_features": [
+    "Precise Voice Pickup (beamforming mics + AI call noise reduction)"
+   ]
+  },
+  "sony-wh-ch530": {
+   "price_note": "RM229 on the Sony Malaysia online store (regular RM239); Black, Cobalt, White, Pink, Coral and Mint",
+   "features": [
+    "On-ear wireless headphones",
+    "DSEE upscaling",
+    "LE Audio",
+    "Multipoint connection",
+    "Google Fast Pair / Microsoft Swift Pair",
+    "Built-in voice assistant",
+    "5-step volume limit to protect hearing",
+    "Up to 55 h playback",
+    "3-minute quick charge for 1.5 hours of playback"
+   ],
+   "ai_features": [
+    "AI call noise reduction"
+   ]
   }
  },
  "news": {
@@ -9676,6 +9729,22 @@ window.RADAR_EN = {
   "2026-11-20-android-developer-verification-2027": {
    "title": "Google: Android developer verification (sideloading limits) goes global in January 2027",
    "summary": "Developers must verify their identity and register apps even outside Google Play, covering third-party stores and standalone APKs; Google is working with Google Play, Galaxy Store, HONOR, OPPO, Xiaomi, Transsion and vivo on the rollout."
+  },
+  "2026-11-24-oppo-black-friday-flash-my": {
+   "title": "OPPO Malaysia Black Friday flash sale: Reno15 Pro down to RM2,499, Enco Buds3s just RM129",
+   "summary": "The OPPO online store's Black Friday Flash Sale: Reno15 Pro 5G RM2,499 (was RM3,299), Pad 3 Matte Display Edition RM1,599 (was RM1,999), Enco Clip2 RM699 and Enco Buds3s RM129 (was RM249); no end date stated."
+  },
+  "2026-11-23-iqoo-16s-sirim-my": {
+   "title": "iQOO 16s passes SIRIM certification, tipped to use Snapdragon 8s Gen 4",
+   "summary": "The iQOO 16s (model I2606) was approved by SIRIM on 5 November, pointing to a Malaysian launch soon; Geekbench shows a Snapdragon 8s Gen 4, 12GB RAM and Android 17. The iQOO 16 itself has still not launched in Malaysia."
+  },
+  "2026-11-23-samsung-skip-galaxy-watch-2027": {
+   "title": "Samsung reportedly skipping a new Galaxy Watch in 2027, moving to a two-year cycle",
+   "summary": "Korea's ETNews says Samsung will refresh the Galaxy Watch every two years to cut costs, with a new Galaxy Fit band as its main 2027 wearable and software updates in between; Galaxy A output is also said to be cut by about 20%."
+  },
+  "2026-11-23-mysiren-test-my": {
+   "title": "Malaysia's phone emergency alert system named MySiren, nationwide test on 29 November",
+   "summary": "The government's mobile early warning system is now called MySiren and will be tested nationwide on 29 November; compatible phones need the latest software update to receive the cell-broadcast alerts."
   }
  }
 };

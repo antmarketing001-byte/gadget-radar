@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-23T06:28:00+08:00",
+ "updated": "2026-11-24T10:40:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -12300,16 +12300,17 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Reno15 Pro 5G",
    "launch_my": null,
-   "price_myr": 3299,
+   "price_myr": 2499,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网黑色星期五限时闪购价 RM2,499（原价 RM3,299），截止日期未公布",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 3299,
-     "price_date": "2026-09-14",
+     "price_myr": 2499,
+     "price_date": "2026-11-24",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 3299
     }
    ],
    "specs": {
@@ -17210,15 +17211,15 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Pad SE",
    "launch_my": null,
-   "price_myr": 949,
+   "price_myr": 999,
    "status": "在售",
    "image": "img/tablet/oppo-pad-se.png",
    "price_note": "",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
-     "price_myr": 949,
-     "price_date": "2026-10-12",
+     "price_myr": 999,
+     "price_date": "2026-11-24",
      "ram_gb": 4,
      "storage_gb": 128
     },
@@ -19096,10 +19097,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 149,
+   "price_myr": 129,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网 RM149（划线价 RM249）",
+   "price_note": "OPPO 官网黑色星期五闪购价 RM129（原价 RM249），截止日期未公布",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -20956,10 +20957,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Air4",
    "launch_my": null,
-   "price_myr": 249,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air4.png",
-   "price_note": "",
+   "price_note": "OPPO 官网现售 RM149（划线价 RM249），截止日期未公布",
    "specs": {
     "weight_total_g": 46.2,
     "driver": "12.4mm",
@@ -20977,7 +20978,8 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 249
   },
   {
    "id": "oppo-enco-air5-pro",
@@ -23581,16 +23583,15 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch X3",
    "launch_my": "2026-04",
-   "price_myr": 1399,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/oppo-watch-x3.png",
-   "price_note": "",
+   "price_note": "OPPO 官网：标准版（Misty Titanium）恢复 RM1,599，另一版本 RM1,499",
    "variants": [
     {
      "label": "标准版",
-     "price_myr": 1399,
-     "price_old": 1599,
-     "price_date": "2026-10-05",
+     "price_myr": 1599,
+     "price_date": "2026-11-24",
      "label_en": "Standard"
     },
     {
@@ -26617,6 +26618,128 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "sony-wh-1000xm4c",
+   "category": "earbuds",
+   "brand": "Sony",
+   "model": "WH-1000XM4C",
+   "launch_my": "2026-09-08",
+   "price_myr": 1099,
+   "price_old": 1399,
+   "status": "在售",
+   "image": "img/earbuds/sony-wh-1000xm4c.png",
+   "price_note": "Sony 大马官网现价 RM1,099（发布建议零售价 RM1,399）；黑、铂银、薰衣草紫三色",
+   "specs": {
+    "anc": true,
+    "anc_db": null,
+    "driver": "40mm",
+    "codecs": "SBC, AAC, LDAC",
+    "bt_version": 6.0,
+    "multipoint": true,
+    "battery_total_h": 27,
+    "weight_total_g": 253,
+    "ip": null
+   },
+   "features": [
+    "头戴式主动降噪（个人化降噪优化）",
+    "环境声模式与快速注意模式",
+    "10 段 EQ",
+    "DSEE Extreme 音质提升",
+    "多点连接",
+    "附 3.5mm 线可有线使用",
+    "续航最长 27 小时（降噪开）/ 34 小时（降噪关）",
+    "可折叠，附收纳盒"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://www.sony.com.my/headphones/products/wh-1000xm4c/spec",
+    "https://www.lowyat.net/2026/403615/sony-launches-three-new-headphones/",
+    "https://technave.com/gadget/Sony-WH-1000XM4C-Sony-WH-CH730N-and-Sony-WH-CH530-Malaysia-release-Premium-noise-cancelling-up-to-55-hour-battery-life-and-custom-audio-tuning-for-RM1099-RM599-and-RM229-47419.html"
+   ]
+  },
+  {
+   "id": "sony-wh-ch730n",
+   "category": "earbuds",
+   "brand": "Sony",
+   "model": "WH-CH730N",
+   "launch_my": "2026-09-08",
+   "price_myr": 499,
+   "price_old": 649,
+   "status": "在售",
+   "image": "img/earbuds/sony-wh-ch730n.png",
+   "price_note": "Sony 大马官网现价 RM499（原价 RM649）；黑、白、粉、米、蓝五色",
+   "specs": {
+    "anc": true,
+    "anc_db": null,
+    "driver": "30mm 动圈单元",
+    "codecs": "SBC, AAC, LC3",
+    "bt_version": 6.0,
+    "multipoint": true,
+    "battery_total_h": 50,
+    "weight_total_g": 207,
+    "ip": null
+   },
+   "features": [
+    "双降噪传感器主动降噪",
+    "20 级环境声模式",
+    "DSEE 音质提升",
+    "LE Audio",
+    "多点连接",
+    "Google Fast Pair / Microsoft Swift Pair",
+    "续航最长 50 小时（降噪开）/ 75 小时（降噪关）",
+    "快充 3 分钟听 1 小时",
+    "附 3.5mm 线可有线使用"
+   ],
+   "ai_features": [
+    "精准语音拾取技术（波束成形麦克风 + AI 通话降噪）"
+   ],
+   "sources": [
+    "https://www.sony.com.my/headphones/products/wh-ch730n/spec",
+    "https://www.lowyat.net/2026/403615/sony-launches-three-new-headphones/",
+    "https://technave.com/gadget/Sony-WH-1000XM4C-Sony-WH-CH730N-and-Sony-WH-CH530-Malaysia-release-Premium-noise-cancelling-up-to-55-hour-battery-life-and-custom-audio-tuning-for-RM1099-RM599-and-RM229-47419.html"
+   ]
+  },
+  {
+   "id": "sony-wh-ch530",
+   "category": "earbuds",
+   "brand": "Sony",
+   "model": "WH-CH530",
+   "launch_my": "2026-09-08",
+   "price_myr": 229,
+   "price_old": 239,
+   "status": "在售",
+   "image": "img/earbuds/sony-wh-ch530.png",
+   "price_note": "Sony 大马官网现价 RM229（原价 RM239）；黑、钴蓝、白、粉、珊瑚、薄荷六色",
+   "specs": {
+    "anc": false,
+    "driver": "30mm",
+    "codecs": "SBC, AAC, LC3",
+    "bt_version": 6.0,
+    "multipoint": true,
+    "battery_total_h": 55,
+    "weight_total_g": 150,
+    "ip": null
+   },
+   "features": [
+    "贴耳式无线耳机",
+    "DSEE 音质提升",
+    "LE Audio",
+    "多点连接",
+    "Google Fast Pair / Microsoft Swift Pair",
+    "内置语音助手",
+    "5 级音量限制保护听力",
+    "续航最长 55 小时",
+    "快充 3 分钟听 1.5 小时"
+   ],
+   "ai_features": [
+    "AI 通话降噪"
+   ],
+   "sources": [
+    "https://www.sony.com.my/headphones/products/wh-ch530/spec",
+    "https://www.lowyat.net/2026/403615/sony-launches-three-new-headphones/",
+    "https://technave.com/gadget/Sony-WH-1000XM4C-Sony-WH-CH730N-and-Sony-WH-CH530-Malaysia-release-Premium-noise-cancelling-up-to-55-hour-battery-life-and-custom-audio-tuning-for-RM1099-RM599-and-RM229-47419.html"
+   ]
+  },
+  {
    "id": "iphone-duo",
    "category": "phone",
    "brand": "Apple",
@@ -26849,6 +26972,63 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-11-24-oppo-black-friday-flash-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-11-24",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/store/",
+   "title": "OPPO 大马官网黑五闪购：Reno15 Pro 降至 RM2,499，Enco Buds3s 仅 RM129",
+   "summary": "OPPO 官网「Black Friday Flash Sale」：Reno15 Pro 5G RM2,499（原 RM3,299）、Pad 3 柔光版 RM1,599（原 RM1,999）、Enco Clip2 RM699、Enco Buds3s RM129（原 RM249），截止日期未公布。",
+   "device_ids": [
+    "oppo-reno15-pro-5g",
+    "oppo-pad-3-matte-display-edition",
+    "oppo-enco-clip2-open-earbuds",
+    "oppo-enco-buds3s"
+   ]
+  },
+  {
+   "id": "2026-11-23-iqoo-16s-sirim-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-11-23",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/",
+   "title": "iQOO 16s 现身 SIRIM 认证，传搭载骁龙 8s Gen 4",
+   "summary": "型号 I2606 的 iQOO 16s 于 11 月 5 日通过 SIRIM 认证，预示即将在马推出；Geekbench 显示骁龙 8s Gen 4、12GB 内存与 Android 17。iQOO 16 本身仍未在马正式发布。",
+   "device_ids": [
+    "iqoo-16"
+   ]
+  },
+  {
+   "id": "2026-11-23-samsung-skip-galaxy-watch-2027",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "传闻",
+   "date": "2026-11-23",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410175/samsung-skipping-galaxy-watch-2027/",
+   "title": "传三星 2027 年不推新 Galaxy Watch，改为两年一更",
+   "summary": "韩媒 ETNews 称三星为控制成本，Galaxy Watch 改为两年一更，2027 年以新款 Galaxy Fit 手环为主，并以软件更新弥补；Galaxy A 系列产量也将削减约 20%。",
+   "device_ids": [
+    "galaxy-watch9"
+   ]
+  },
+  {
+   "id": "2026-11-23-mysiren-test-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-11-23",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/11/23/malaysias-emergency-alert-system-is-now-called-mysiren-nationwide-test-on-29-november/",
+   "title": "大马手机紧急警报系统定名 MySiren，11 月 29 日全国测试",
+   "summary": "政府的手机早期预警系统正式命名为 MySiren，将于 11 月 29 日进行全国测试；兼容的手机需更新到最新系统才能收到蜂窝广播警报。",
+   "device_ids": []
+  },
   {
    "id": "2026-11-23-lenovo-black-friday-tablets-my",
    "region": "MY",
