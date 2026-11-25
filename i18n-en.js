@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "Launch promo price until 25 November, then back to RM1,899 (8+256GB) / RM2,099 (12+512GB); on mi.com every version and colour currently shows \"Notify me\" (out of stock); also sold on the official Shopee / Lazada / TikTok Shop stores",
+   "price_note": "Launch price until 25 November, then back to RM1,899 (8+256GB) / RM2,099 (12+512GB); mi.com now in stock, also sold on the official Shopee / Lazada / TikTok Shop stores",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -24,7 +24,7 @@ window.RADAR_EN = {
    }
   },
   "redmagic-12-pro": {
-   "price_note": "The official store is still selling at the sale price (originally until 11 November; no new end date given); all versions are pre-order, shipping in about 30 working days; 16+1TB is now open for pre-order",
+   "price_note": "Promotion over, official store back to regular prices; 16+512GB in stock, 12+256GB and 16+1TB on pre-order (ships in about 21 working days)",
    "features": [
     "Bypass charging while gaming"
    ],
@@ -37,16 +37,30 @@ window.RADAR_EN = {
    }
   },
   "honor-magic9-pro-max": {
-   "price_note": "Early-bird reservations with an RM300 deposit are open online and in stores until 23 November (gifts worth RM5,006 in total); launches 24 November at 3 PM, price not announced (China from CNY6,499) · specs follow the China model and the Malaysian version may differ",
+   "price_note": "Official price RM5,999 (12+512GB, single version); during pre-orders from 24 November to 3 December the official store's RM300 rebate code brings it to RM5,699, with gifts including a Harman Kardon Aura Studio 5 speaker (worth up to RM4,009 in total); on sale in stores nationwide from 4 December",
    "features": [
-    "Silicon-carbon battery"
+    "Silicon-carbon battery",
+    "ARRI CINEMA (ARRI LogC3 recording, 87 ARRI Looks)",
+    "HONOR Imaging Chip H1",
+    "Directional microphone (four recording modes)",
+    "HONOR Anti-Scratch NanoCrystal Shield",
+    "C3 RF Enhanced Chip",
+    "File sharing with iPhone, Apple Watch and AirPods connectivity",
+    "One-Tap Transfer with Insta360",
+    "Professional Imaging Kit (Teleconverter G200 / G500, SmallRig video kit, sold separately)"
    ],
    "specs": {
-    "dimming": "DC dimming",
+    "dimming": "PWM 4320 Hz · DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Full Care Display"
-   }
+   },
+   "ai_features": [
+    "AI Button",
+    "AI Memory (double-press to save video highlights)",
+    "AI Deepfake Detection",
+    "AI Voice Cloning Detection"
+   ]
   },
   "iqoo-16": {
    "price_note": "Expected in Malaysia in November; price not announced (China from CNY5,999 for 12GB+256GB; iQOO 15 launched here from RM3,699)",
@@ -537,7 +551,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
-   }
+   },
+   "price_note": "Promotion over; mi.com back to RM3,299 (12+256GB) / RM3,499 (12+512GB)"
   },
   "poco-f9-ultra": {
    "features": [
@@ -563,7 +578,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
-   }
+   },
+   "price_note": "Promotion over, mi.com back to regular prices; 12+256GB and 16+1TB currently show \"Notify me\" (out of stock)"
   },
   "poco-x8": {
    "features": [
@@ -598,7 +614,8 @@ window.RADAR_EN = {
     "dimming": "PWM 3840 Hz · DC dimming",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV SÜD 5-star battery · TÜV SÜD 5-star mechanical damage resistance · TÜV SÜD water-resistance endurance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com now RM1,459 (8+256GB, was RM1,299) / RM1,599 (12+256GB), list price RM1,499 / RM1,699"
   },
   "redmi-note-17": {
    "features": [
@@ -647,7 +664,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV SÜD 5-star battery · TÜV Rheinland Low Blue Light · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "The 11.11 offer has ended and mi.com is back to the regular price; 6+128GB is out of stock"
+   "price_note": "11.11 promotion over; mi.com back to regular prices"
   },
   "redmi-note-17-pro-5g": {
    "features": [
@@ -7159,7 +7176,8 @@ window.RADAR_EN = {
     "Multipoint Connection",
     "Voice control",
     "Fast Pair"
-   ]
+   ],
+   "price_note": "Sony Malaysia store now RM369 (was RM499)"
   },
   "techlife-clip-on-earbuds-2": {
    "features": [
@@ -8843,7 +8861,7 @@ window.RADAR_EN = {
    ]
   },
   "honor-pad-x7b": {
-   "price_note": "Free flip cover worth RM159 at launch",
+   "price_note": "Free flip cover worth RM159 at launch; the official store currently shows \"Notify me\" (out of stock)",
    "features": [
     "Honor Kids mode",
     "eBook mode",
@@ -9105,7 +9123,7 @@ window.RADAR_EN = {
    "ai_features": []
   },
   "xiaomi-18-pro": {
-   "price_note": "Pre-order price until 26 November, then back to RM4,799 (12+256GB) / RM5,299 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; on mi.com 12+256GB can be ordered now (orders after 8pm on 18 Nov ship in mid-December), 12+512GB shows \"Notify me\"",
+   "price_note": "Pre-order price until 26 November, then back to RM4,799 (12+256GB) / RM5,299 (12+512GB); mi.com, Xiaomi Stores and the official Shopee / Lazada / TikTok Shop stores; on mi.com the 12+256GB currently shows \"Notify me\" and the 12+512GB can be ordered",
    "features": [
     "2.7-inch AMOLED rear display (912×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9261,7 +9279,7 @@ window.RADAR_EN = {
    }
   },
   "sony-mdr-3r": {
-   "price_note": "Wired headphones (USB-C); both versions currently show out of stock on the Sony Malaysia online store (standard model was due to ship from mid-November); Stranger Things Edition RM299, ships towards year-end",
+   "price_note": "Wired headphones (USB-C); Sony Malaysia lists RM259 but currently shows \"Available soon / Notify me\", with arrival expected in January 2027; Stranger Things edition RM299",
    "features": [
     "Wired USB-C, no charging or pairing",
     "In-line remote and mic",
@@ -9439,6 +9457,30 @@ window.RADAR_EN = {
    "ai_features": [
     "AI call noise reduction"
    ]
+  },
+  "honor-pad-x9b-max": {
+   "price_note": "Single version in Gray; launch gifts: Smart Bluetooth Keyboard and Magic-Pencil 4s (worth RM598)",
+   "features": [
+    "IMAX Enhanced certified",
+    "DTS audio",
+    "Quad speakers · HONOR audio algorithm",
+    "Hardware low blue light",
+    "Dynamic Dimming",
+    "PC-class interface and file management",
+    "Supports Magic-Pencil 4s and Smart Bluetooth Keyboard",
+    "16GB RAM Turbo",
+    "microSD up to 2TB",
+    "Aluminium unibody",
+    "90-day standby"
+   ],
+   "ai_features": [
+    "AI Memo (meeting transcription and summaries)"
+   ],
+   "specs": {
+    "dimming": "DC dimming",
+    "speakers": "Quad speakers",
+    "certs": "TÜV Rheinland Low Blue Light · TÜV Rheinland Flicker Free · TÜV Rheinland Paper Like Display"
+   }
   }
  },
  "news": {
@@ -9745,6 +9787,34 @@ window.RADAR_EN = {
   "2026-11-23-mysiren-test-my": {
    "title": "Malaysia's phone emergency alert system named MySiren, nationwide test on 29 November",
    "summary": "The government's mobile early warning system is now called MySiren and will be tested nationwide on 29 November; compatible phones need the latest software update to receive the cell-broadcast alerts."
+  },
+  "2026-11-25-redmagic-12-pro-price-my": {
+   "title": "REDMAGIC 12 Pro promotion ends in Malaysia, back to RM4,499 and up",
+   "summary": "REDMAGIC's Malaysian store has dropped the promo price that started at 11.11: 12+256GB RM4,499, 16+512GB RM4,999 and 16+1TB RM5,899 (previously RM3,999 / RM4,499 / RM5,399); 16+512GB is in stock and the others ship in about 21 working days."
+  },
+  "2026-11-25-poco-f9-promo-end-my": {
+   "title": "POCO F9 Pro / F9 Ultra promotions end, mi.com back to regular prices",
+   "summary": "On mi.com the POCO F9 Pro is back to RM3,299 / RM3,499 (was RM2,699 / RM2,899) and the F9 Ultra to RM3,599 / RM3,999 / RM4,799 (was from RM3,199); the F9 Ultra 12+256GB and 16+1TB are out of stock."
+  },
+  "2026-11-25-poco-x8-price-my": {
+   "title": "POCO X8 8+256GB now RM1,459 on mi.com",
+   "summary": "The POCO X8 8+256GB's current price on mi.com has gone from RM1,299 to RM1,459 (list price RM1,499); the 12+256GB stays at RM1,599."
+  },
+  "2026-11-25-sony-mdr-3r-delay-my": {
+   "title": "Sony MDR-3R arrival in Malaysia pushed to January 2027",
+   "summary": "Sony Malaysia's store now lists the MDR-3R USB-C wired headphones (RM259) as \"Available soon\", with arrival expected in January 2027; they were originally due to ship in mid-November."
+  },
+  "2026-11-24-huawei-mate-x8-china": {
+   "title": "Huawei Mate X8 launches in China with Kirin 9050 Pro, from CNY12,999",
+   "summary": "The Mate X8 has an 8.2-inch inner screen, a 6.54-inch cover screen, a 50MP main + 40MP ultra-wide + 50MP 3.5x periscope camera and a 6,200mAh battery, and goes on sale in China on 4 December; no Malaysian launch has been announced yet."
+  },
+  "2026-11-24-honor-pad-x9b-max-my": {
+   "title": "HONOR Pad X9b Max launches in Malaysia: 13-inch screen for RM1,499",
+   "summary": "A 13-inch 2.5K 120Hz LCD, Snapdragon 6s 4G Gen 2, 8+256GB, a 10,100mAh battery with 45W charging, quad speakers and IMAX Enhanced certification; single Gray version with a keyboard and Magic-Pencil 4s included (worth RM598)."
+  },
+  "2026-11-24-honor-magic9-pro-max-launch-my": {
+   "title": "HONOR Magic9 Pro Max launches in Malaysia at RM5,999, RM5,699 during pre-orders",
+   "summary": "The single 12+512GB version costs RM5,999; pre-orders from 24 November to 3 December get an RM300 rebate (RM5,699) and gifts worth up to RM4,009, with sales from 4 December; dual 200MP ARRI cameras, Snapdragon 8 Elite Extreme Gen 6 and an 8,000mAh battery."
   }
  }
 };

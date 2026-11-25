@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-24T10:40:00+08:00",
+ "updated": "2026-11-25T09:52:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -511,14 +511,14 @@ window.RADAR_DATA = {
    "launch_my": "2026-11-10",
    "price_myr": 1399,
    "status": "在售",
-   "price_note": "首发优惠价至 11 月 25 日，之后恢复 RM1,899（8+256GB）/ RM2,099（12+512GB）；mi.com 两个版本、三种颜色目前都显示「到货通知」（缺货），官方 Shopee / Lazada / TikTok Shop 另有销售",
+   "price_note": "首发优惠价至 11 月 25 日，之后恢复 RM1,899（8+256GB）/ RM2,099（12+512GB）；mi.com 现已有货可下单，官方 Shopee / Lazada / TikTok Shop 另有销售",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_myr": 1399,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "price_old": 1899,
      "promo_until": "2026-11-25"
     },
@@ -527,7 +527,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 512,
      "price_myr": 1699,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "price_old": 2099,
      "promo_until": "2026-11-25"
     }
@@ -586,33 +586,30 @@ window.RADAR_DATA = {
    "brand": "RedMagic",
    "model": "RedMagic 12 Pro",
    "launch_my": "2026-11-10",
-   "price_myr": 3999,
+   "price_myr": 4499,
    "status": "在售",
-   "price_note": "官方商店仍以优惠价销售（原定 11 月 11 日结束，未公布新截止日）；全部版本为预购，约 30 个工作日发货；16+1TB 现已开放预购",
+   "price_note": "优惠已结束，官方商店恢复原价；16+512GB 现货，12+256GB 与 16+1TB 为预购（约 21 个工作日发货）",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 3999,
-     "price_date": "2026-11-23",
-     "price_old": 4499
+     "price_myr": 4499,
+     "price_date": "2026-11-25"
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_myr": 4499,
-     "price_date": "2026-11-23",
-     "price_old": 4999
+     "price_myr": 4999,
+     "price_date": "2026-11-25"
     },
     {
      "label": "16+1TB",
      "ram_gb": 16,
      "storage_gb": 1024,
-     "price_myr": 5399,
-     "price_date": "2026-11-23",
-     "price_old": 5899
+     "price_myr": 5899,
+     "price_date": "2026-11-25"
     }
    ],
    "specs": {
@@ -660,49 +657,77 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Magic9 Pro Max",
    "launch_my": "2026-11-24",
-   "price_myr": null,
+   "price_myr": 5699,
    "status": "预购",
-   "price_note": "官网与门店开放 RM300 订金早鸟预订至 11 月 23 日（赠品总值 RM5,006）；11 月 24 日下午 3 点发布，售价未公布（中国版 ¥6,499 起）· 规格按中国版，大马版可能不同",
+   "price_note": "官方售价 RM5,999（12+512GB，单一版本）；11 月 24 日–12 月 3 日预购期官网用 RM300 回扣码后 RM5,699，另送 Harman Kardon Aura Studio 5 音箱等礼品（总值最高 RM4,009）；12 月 4 日起全国门店开卖",
    "specs": {
     "display_size_in": 6.8,
-    "display_type": "LTPO OLED",
+    "display_type": "OLED",
     "resolution": "2868×1320",
     "refresh_hz": 120,
-    "brightness_nits": null,
+    "brightness_nits": 10000,
     "chipset": "Snapdragon 8 Elite Extreme Gen 6",
-    "ram_gb": null,
-    "storage_gb": null,
+    "ram_gb": 12,
+    "storage_gb": 512,
     "main_cam_mp": 200,
     "ultrawide_mp": 50,
-    "tele_mp": null,
-    "zoom_x": null,
-    "front_mp": null,
-    "battery_mah": 8800,
+    "tele_mp": 200,
+    "zoom_x": 3.5,
+    "front_mp": 55,
+    "battery_mah": 8000,
     "wired_w": 100,
     "wireless_w": 80,
     "weight_g": 233,
-    "thickness_mm": 8.6,
-    "ip": null,
-    "os": null,
+    "thickness_mm": 8.59,
+    "ip": "IP68/IP69/IP69K",
+    "os": "MagicOS 11 (Android 17)",
     "update_years": null,
-    "dimming": "DC 调光",
+    "dimming": "PWM 4320Hz · DC 调光",
     "cooling": "VC 均热板",
     "speakers": "立体声双扬声器",
     "certs": "TÜV 莱茵全周期护眼"
    },
    "features": [
-    "硅碳电池"
+    "硅碳电池",
+    "ARRI CINEMA 电影影像（ARRI LogC3 录制、87 款 ARRI Looks）",
+    "荣耀影像芯片 H1",
+    "定向收音麦克风（四种录音模式）",
+    "荣耀抗刮纳米晶盾",
+    "C3 射频增强芯片",
+    "与 iPhone 互传文件、连接 Apple Watch 与 AirPods",
+    "Insta360 一键传输",
+    "专业影像套件（增距镜 G200 / G500、SmallRig 视频套件，另购）"
    ],
-   "ai_features": [],
+   "ai_features": [
+    "AI 键",
+    "AI 记忆（双击保存视频精彩片段）",
+    "AI 深度伪造检测",
+    "AI 声音克隆检测"
+   ],
    "sources": [
     "https://www.lowyat.net/2026/409208/honor-magic9-pro-max-malaysia/",
     "https://www.gsmarena.com/honor_magic9_pro_max-14940.php",
     "https://nanoreview.net/en/phone/honor-magic-9-pro-max",
     "https://www.fonearena.com/blog/493508/honor-magic-9-pro-max-price-specifications-magic-9-magic-9-super-edition.html",
     "https://www.honor.com/my/phones/rm300-online-early-bird-special/",
-    "https://productnation.co/my/32333/honor-magic9-pro-max-malaysia-rm300-deposit-early-bird-oe2E/"
+    "https://productnation.co/my/32333/honor-magic9-pro-max-malaysia-rm300-deposit-early-bird-oe2E/",
+    "https://soyacincau.com/2026/11/24/honor-magic-9-pro-max-malaysia-launch-preorder-pricing-specs/",
+    "https://www.honor.com/my/phones/honor-magic9-pro-max/spec/",
+    "https://www.honor.com/my/phones/honor-magic9-pro-max/buy/",
+    "https://technave.com/gadget/HONOR-Magic9-Pro-Max-Malaysia-launch-Dual-200MP-ARRI-cameras-and-an-8-000mAh-battery-starting-at-RM5-999-47853.html"
    ],
-   "image": "img/phone/honor-magic9-pro-max.png"
+   "image": "img/phone/honor-magic9-pro-max.png",
+   "variants": [
+    {
+     "label": "12+512GB",
+     "ram_gb": 12,
+     "storage_gb": 512,
+     "price_myr": 5699,
+     "price_old": 5999,
+     "price_date": "2026-11-25",
+     "promo_until": "2026-12-03"
+    }
+   ]
   },
   {
    "id": "iqoo-16",
@@ -2023,24 +2048,22 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Pro",
    "launch_my": "2026-09",
-   "price_myr": 2699,
+   "price_myr": 3299,
    "status": "在售",
    "image": "img/phone/poco-f9-pro.png",
-   "price_note": "",
+   "price_note": "优惠已结束，mi.com 恢复原价 RM3,299（12+256GB）/ RM3,499（12+512GB）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2699,
-     "price_old": 3299,
-     "price_date": "2026-11-02",
+     "price_myr": 3299,
+     "price_date": "2026-11-25",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2899,
-     "price_old": 3499,
-     "price_date": "2026-11-02",
+     "price_myr": 3499,
+     "price_date": "2026-11-25",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -2095,32 +2118,29 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Ultra",
    "launch_my": "2026-09",
-   "price_myr": 3199,
+   "price_myr": 3599,
    "status": "在售",
    "image": "img/phone/poco-f9-ultra.png",
-   "price_note": "",
+   "price_note": "优惠已结束，mi.com 恢复原价；12+256GB 与 16+1TB 目前显示「到货通知」（缺货）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3199,
-     "price_old": 3599,
-     "price_date": "2026-11-02",
+     "price_myr": 3599,
+     "price_date": "2026-11-25",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "16+512GB",
-     "price_myr": 3499,
-     "price_old": 3999,
-     "price_date": "2026-11-02",
+     "price_myr": 3999,
+     "price_date": "2026-11-25",
      "ram_gb": 16,
      "storage_gb": 512
     },
     {
      "label": "16+1TB",
-     "price_myr": 4399,
-     "price_old": 4799,
-     "price_date": "2026-11-02",
+     "price_myr": 4799,
+     "price_date": "2026-11-25",
      "ram_gb": 16,
      "storage_gb": 1024
     }
@@ -2179,16 +2199,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8",
    "launch_my": "2026-09",
-   "price_myr": 1299,
+   "price_myr": 1459,
    "status": "在售",
    "image": "img/phone/poco-x8.png",
-   "price_note": "",
+   "price_note": "mi.com 现价 RM1,459（8+256GB，原 RM1,299）/ RM1,599（12+256GB），标价 RM1,499 / RM1,699",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1299,
+     "price_myr": 1459,
      "price_old": 1499,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-25",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -2330,7 +2350,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/redmi-note-17-5g.png",
-   "price_note": "11.11 优惠已结束，mi.com 恢复原价；6+128GB 暂缺货",
+   "price_note": "11.11 优惠已结束，mi.com 恢复原价",
    "variants": [
     {
      "label": "6+128GB",
@@ -14682,6 +14702,71 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "honor-pad-x9b-max",
+   "category": "tablet",
+   "brand": "Honor",
+   "model": "Pad X9b Max",
+   "launch_my": "2026-11-24",
+   "price_myr": 1499,
+   "status": "在售",
+   "image": "img/tablet/honor-pad-x9b-max.png",
+   "price_note": "单一版本、灰色；首发送智能蓝牙键盘与 Magic-Pencil 4s 手写笔（总值 RM598）",
+   "variants": [
+    {
+     "label": "8+256GB",
+     "ram_gb": 8,
+     "storage_gb": 256,
+     "price_myr": 1499,
+     "price_date": "2026-11-25"
+    }
+   ],
+   "specs": {
+    "display_size_in": 13,
+    "display_type": "LCD",
+    "resolution": "2500×1560",
+    "refresh_hz": 120,
+    "brightness_nits": 700,
+    "chipset": "Snapdragon 6s 4G Gen 2",
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "rear_mp": 5,
+    "front_mp": 5,
+    "battery_mah": 10100,
+    "wired_w": 45,
+    "weight_g": 618,
+    "thickness_mm": 6.72,
+    "cellular": false,
+    "os": "MagicOS 10 (Android 16)",
+    "dimming": "DC 调光",
+    "cooling": null,
+    "speakers": "四扬声器",
+    "certs": "TÜV 莱茵低蓝光 · TÜV 莱茵无频闪 · TÜV 莱茵类纸护眼"
+   },
+   "features": [
+    "IMAX Enhanced 认证",
+    "DTS 音效",
+    "四扬声器 · 荣耀自研音效算法",
+    "硬件级低蓝光",
+    "动态调光",
+    "PC 级界面与文件管理",
+    "支持 Magic-Pencil 4s 与智能蓝牙键盘",
+    "16GB RAM Turbo 内存扩展",
+    "microSD 最高 2TB",
+    "铝合金一体机身",
+    "90 天超长待机"
+   ],
+   "ai_features": [
+    "AI 备忘录（会议自动转写与摘要）"
+   ],
+   "sources": [
+    "https://www.honor.com/my/tablets/honor-pad-x9b-max/",
+    "https://www.honor.com/my/tablets/honor-pad-x9b-max/spec/",
+    "https://www.honor.com/my/tablets/honor-pad-x9b-max/buy/",
+    "https://www.lowyat.net/2026/410338/honor-pad-x9b-max-malaysia/",
+    "https://soyacincau.com/2026/11/24/honor-pad-x9b-max-13-tablet-malaysia-launch-price-specs/"
+   ]
+  },
+  {
    "id": "honor-pad-20",
    "category": "tablet",
    "brand": "Honor",
@@ -21044,7 +21129,9 @@ window.RADAR_DATA = {
     "充电 10 分钟听 3 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 129,
+   "price_date": "2026-11-25"
   },
   {
    "id": "oppo-enco-buds3-pro",
@@ -21973,10 +22060,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "WF-C710N",
    "launch_my": null,
-   "price_myr": 399,
+   "price_myr": 369,
    "status": "在售",
    "image": "img/earbuds/sony-wf-c710n.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网现价 RM369（原价 RM499）",
    "specs": {
     "driver": "5mm, 20 Hz-20000 Hz",
     "codecs": "DSEE, AAC, SBC, BRAVIA, Dolby Atmos",
@@ -21998,7 +22085,9 @@ window.RADAR_DATA = {
     "快速配对"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 499,
+   "price_date": "2026-11-25"
   },
   {
    "id": "techlife-clip-on-earbuds-2",
@@ -25693,7 +25782,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/tablet/honor-pad-x7b.png",
-   "price_note": "首发送原价 RM159 的翻盖保护套",
+   "price_note": "首发送原价 RM159 的翻盖保护套；官网目前显示「到货通知」（缺货）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
@@ -25975,7 +26064,8 @@ window.RADAR_DATA = {
      "storage_gb": 128,
      "price_myr": 2399,
      "price_old": 2599,
-     "price_date": "2026-11-20"
+     "price_date": "2026-11-25",
+     "promo_until": "2026-11-27"
     },
     {
      "label": "8+256GB",
@@ -25983,7 +26073,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 2699,
      "price_old": 2899,
-     "price_date": "2026-11-20"
+     "price_date": "2026-11-25",
+     "promo_until": "2026-11-27"
     },
     {
      "label": "8+512GB",
@@ -25991,7 +26082,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 3299,
      "price_old": 3499,
-     "price_date": "2026-11-20"
+     "price_date": "2026-11-25",
+     "promo_until": "2026-11-27"
     }
    ]
   },
@@ -26174,7 +26266,7 @@ window.RADAR_DATA = {
    "price_myr": 3999,
    "status": "预购",
    "image": "img/phone/xiaomi-18-pro.png",
-   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM4,799（12+256GB） / RM5,299（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 12+256GB 现可下单（11 月 18 日晚 8 点后的订单 12 月中发货），12+512GB 显示「到货通知」",
+   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM4,799（12+256GB） / RM5,299（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 12+256GB 目前显示「到货通知」，12+512GB 可下单",
    "variants": [
     {
      "label": "12+256GB",
@@ -26182,7 +26274,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 3999,
      "price_old": 4799,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "promo_until": "2026-11-26"
     },
     {
@@ -26191,7 +26283,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 4999,
      "price_old": 5299,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "promo_until": "2026-11-26"
     }
    ],
@@ -26268,7 +26360,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 5499,
      "price_old": 5999,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "promo_until": "2026-11-26"
     },
     {
@@ -26277,7 +26369,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5999,
      "price_old": 6499,
-     "price_date": "2026-11-23",
+     "price_date": "2026-11-25",
      "promo_until": "2026-11-26"
     }
    ],
@@ -26583,9 +26675,9 @@ window.RADAR_DATA = {
    "model": "MDR-3R",
    "launch_my": "2026-11",
    "price_myr": 259,
-   "status": "预购",
+   "status": "即将上市",
    "image": "img/earbuds/sony-mdr-3r.png",
-   "price_note": "有线耳机（USB-C）；Sony 大马官网两款目前均显示缺货（标准版原定 11 月中旬发货）；Stranger Things 版 RM299，年底发货",
+   "price_note": "有线耳机（USB-C）；Sony 大马官网标价 RM259，目前显示「Available soon / Notify me」，预计 2027 年 1 月到货；Stranger Things 版 RM299",
    "variants": [
     {
      "label": "标准版",
@@ -26973,6 +27065,63 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-11-25-redmagic-12-pro-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-25",
+   "source": "REDMAGIC Malaysia",
+   "url": "https://my.redmagic.gg/products/redmagic-12-pro",
+   "title": "REDMAGIC 12 Pro 大马优惠结束，恢复 RM4,499 起",
+   "summary": "REDMAGIC 大马官方商店已撤下 11.11 起的优惠价：12+256GB RM4,499、16+512GB RM4,999、16+1TB RM5,899（此前分别为 RM3,999 / RM4,499 / RM5,399）；16+512GB 现货，其余版本预购约 21 个工作日发货。",
+   "device_ids": [
+    "redmagic-12-pro"
+   ]
+  },
+  {
+   "id": "2026-11-25-poco-f9-promo-end-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-25",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/poco-f9-pro/buy/",
+   "title": "POCO F9 Pro / F9 Ultra 优惠结束，mi.com 恢复原价",
+   "summary": "mi.com 上 POCO F9 Pro 恢复 RM3,299 / RM3,499（此前 RM2,699 / RM2,899），F9 Ultra 恢复 RM3,599 / RM3,999 / RM4,799（此前 RM3,199 起）；F9 Ultra 12+256GB 与 16+1TB 暂缺货。",
+   "device_ids": [
+    "poco-f9-pro",
+    "poco-f9-ultra"
+   ]
+  },
+  {
+   "id": "2026-11-25-poco-x8-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-25",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/poco-x8/buy/",
+   "title": "POCO X8 8+256GB 在 mi.com 调至 RM1,459",
+   "summary": "POCO X8 8+256GB 在 mi.com 的现价由 RM1,299 调至 RM1,459（标价 RM1,499）；12+256GB 仍为 RM1,599。",
+   "device_ids": [
+    "poco-x8"
+   ]
+  },
+  {
+   "id": "2026-11-25-sony-mdr-3r-delay-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "上市",
+   "date": "2026-11-25",
+   "source": "Sony Malaysia",
+   "url": "https://www.sony.com.my/headphones/products/mdr-3r",
+   "title": "Sony MDR-3R 大马到货推迟至 2027 年 1 月",
+   "summary": "Sony 大马官网 MDR-3R USB-C 有线耳机（RM259）现显示「Available soon」，预计 2027 年 1 月到货，原定 11 月中旬发货。",
+   "device_ids": [
+    "sony-mdr-3r"
+   ]
+  },
+  {
    "id": "2026-11-24-oppo-black-friday-flash-my",
    "region": "MY",
    "category": "phone",
@@ -26987,6 +27136,46 @@ window.RADAR_DATA = {
     "oppo-pad-3-matte-display-edition",
     "oppo-enco-clip2-open-earbuds",
     "oppo-enco-buds3s"
+   ]
+  },
+  {
+   "id": "2026-11-24-huawei-mate-x8-china",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-24",
+   "source": "Huawei Central",
+   "url": "https://www.huaweicentral.com/huawei-mate-x8-check-full-specifications-and-price-details/",
+   "title": "华为 Mate X8 在中国发布：麒麟 9050 Pro，¥12,999 起",
+   "summary": "Mate X8 配 8.2 英寸内屏、6.54 英寸外屏、50MP 主摄 + 40MP 超广角 + 50MP 3.5 倍潜望长焦与 6,200mAh 电池，12 月 4 日在中国开卖；暂未公布大马上市计划。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-11-24-honor-pad-x9b-max-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2026-11-24",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410338/honor-pad-x9b-max-malaysia/",
+   "title": "荣耀 Pad X9b Max 在马发布：13 英寸大屏，RM1,499",
+   "summary": "13 英寸 2.5K 120Hz LCD、骁龙 6s 4G Gen 2、8+256GB、10,100mAh 电池与 45W 快充、四扬声器与 IMAX Enhanced 认证；单一灰色版本，送键盘与 Magic-Pencil 4s（总值 RM598）。",
+   "device_ids": [
+    "honor-pad-x9b-max"
+   ]
+  },
+  {
+   "id": "2026-11-24-honor-magic9-pro-max-launch-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-24",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/11/24/honor-magic-9-pro-max-malaysia-launch-preorder-pricing-specs/",
+   "title": "荣耀 Magic9 Pro Max 在马发布：RM5,999，预购期 RM5,699",
+   "summary": "单一 12+512GB 版本售 RM5,999，11 月 24 日至 12 月 3 日预购享 RM300 回扣（RM5,699）及总值最高 RM4,009 礼品，12 月 4 日开卖；双 200MP ARRI 影像、骁龙 8 Elite Extreme Gen 6、8,000mAh 电池。",
+   "device_ids": [
+    "honor-magic9-pro-max"
    ]
   },
   {
