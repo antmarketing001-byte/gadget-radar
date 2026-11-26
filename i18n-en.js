@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "Launch price until 25 November, then back to RM1,899 (8+256GB) / RM2,099 (12+512GB); mi.com now in stock, also sold on the official Shopee / Lazada / TikTok Shop stores",
+   "price_note": "On 26 Nov mi.com still shows the offer price RM1,399 (8+256GB) / RM1,699 (12+512GB), regular RM1,899 / RM2,099; end date not stated; currently out of stock",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -63,7 +63,7 @@ window.RADAR_EN = {
    ]
   },
   "iqoo-16": {
-   "price_note": "Expected in Malaysia in November; price not announced (China from CNY5,999 for 12GB+256GB; iQOO 15 launched here from RM3,699)",
+   "price_note": "RM1 pre-booking is open on the vivo E-Store (iQOO 16 / 16s series); Malaysian price and sale date not announced yet; the E-Store lists 12+256GB / 12+512GB / 16+512GB",
    "features": [
     "Direct-drive power (bypasses the battery while gaming)",
     "5,000Hz touch sampling"
@@ -868,7 +868,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
   },
   "galaxy-z-flip8": {
    "features": [
@@ -890,7 +891,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
   },
   "google-pixel-11-pro-fold": {
    "features": [
@@ -1252,7 +1254,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "OPPO Store limited-time price until 30 November, then back to RM2,299 (8+256GB)"
+   "price_note": "OPPO Store 8+256GB limited-time price until 30 November, then RM2,299; new 8+128GB version RM1,799 (regular RM1,999)"
   },
   "oppo-reno16-f-5g-eco-edition": {
    "features": [
@@ -1364,7 +1366,8 @@ window.RADAR_EN = {
     "dimming": "PWM 240 Hz",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
   },
   "honor-600-pro-molly-limited-edition": {
    "features": [
@@ -1432,7 +1435,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Stereo speakers · 200% volume"
-   }
+   },
+   "price_note": "HONOR Store lists RM899; currently out of stock (Notify me)"
   },
   "honor-x7e": {
    "features": [
@@ -1737,7 +1741,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "After 11.11, mi.com lists 12+256GB at RM1,999 (regular RM2,399), but it currently shows out of stock ('Notify Me')"
+   "price_note": "mi.com now lists 12+256GB at RM2,199 (regular RM2,399); currently out of stock (Notify Me)"
   },
   "xiaomi-17t-pro": {
    "features": [
@@ -5380,7 +5384,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Quad speakers"
-   }
+   },
+   "price_note": "HONOR Store lists RM799; currently out of stock"
   },
   "honor-pad-x9a": {
    "features": [
@@ -8047,7 +8052,8 @@ window.RADAR_EN = {
     "Grade 5 titanium case",
     "Wireless and reverse charging",
     "100+ sport modes"
-   ]
+   ],
+   "price_note": "HONOR Store lists RM1,099; currently out of stock (Notify me)"
   },
   "google-pixel-watch-4": {
    "features": [
@@ -9481,6 +9487,9 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Low Blue Light · TÜV Rheinland Flicker Free · TÜV Rheinland Paper Like Display"
    }
+  },
+  "iqoo-16s": {
+   "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian price and specs not announced yet; no official announcement seen"
   }
  },
  "news": {
@@ -9815,6 +9824,26 @@ window.RADAR_EN = {
   "2026-11-24-honor-magic9-pro-max-launch-my": {
    "title": "HONOR Magic9 Pro Max launches in Malaysia at RM5,999, RM5,699 during pre-orders",
    "summary": "The single 12+512GB version costs RM5,999; pre-orders from 24 November to 3 December get an RM300 rebate (RM5,699) and gifts worth up to RM4,009, with sales from 4 December; dual 200MP ARRI cameras, Snapdragon 8 Elite Extreme Gen 6 and an 8,000mAh battery."
+  },
+  "2026-11-26-iqoo-16-series-prebook-my": {
+   "title": "iQOO 16 and iQOO 16s open for RM1 pre-booking on the vivo store",
+   "summary": "The vivo E-Store now lists the iQOO 16 (12+256GB / 12+512GB / 16+512GB) and the new iQOO 16s (8+256GB / 12+256GB) with RM1 pre-booking; price and sale date are not announced and no official announcement was seen."
+  },
+  "2026-11-26-poco-prices-up-my": {
+   "title": "POCO offers end on mi.com as several prices go back up",
+   "summary": "mi.com now lists the POCO X8 Pro from RM1,899 (was RM1,699), X8 Pro Max from RM2,549 (was RM2,299), F8 Pro from RM2,499, F8 Ultra from RM3,299 and M8s 5G from RM1,099; the Xiaomi 17T 12+256GB is now RM2,199."
+  },
+  "2026-11-26-samsung-foldables-black-friday-my": {
+   "title": "Samsung Black Friday: Galaxy Z Fold8 from RM6,799, Z Flip8 from RM4,899",
+   "summary": "Samsung.com Black Friday prices (until 30 November): Z Fold8 12+256GB RM6,799 (regular RM7,299), Z Flip8 12+256GB RM4,899 (regular RM5,399), Z Fold8 Ultra 12+256GB RM7,599 (regular RM8,099); the 1TB versions cost slightly more than last week."
+  },
+  "2026-11-26-samsung-price-changes-my": {
+   "title": "Samsung raises prices of the Galaxy Tab S12 series and several A-series phones",
+   "summary": "Galaxy Tab S12 Ultra Wi-Fi is now RM6,799 and Tab S12+ Wi-Fi RM5,599; Galaxy A07 5G, A07 LTE and A17 LTE (8+256GB) are now RM1,399 / RM1,299 / RM1,299; Galaxy A18 adds a 4+64GB version at RM899 (regular RM999)."
+  },
+  "2026-11-26-oppo-reno16-f-128gb-my": {
+   "title": "OPPO Reno16 F 5G adds an 8+128GB version at RM1,799",
+   "summary": "The OPPO Store adds an 8+128GB Reno16 F 5G at RM1,799 (regular RM1,999); the Reno16 5G 12+512GB is now RM3,199 and the OPPO Pad SE LTE RM1,199."
   }
  }
 };

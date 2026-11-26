@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-25T09:52:00+08:00",
+ "updated": "2026-11-26T11:30:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -511,25 +511,23 @@ window.RADAR_DATA = {
    "launch_my": "2026-11-10",
    "price_myr": 1399,
    "status": "在售",
-   "price_note": "首发优惠价至 11 月 25 日，之后恢复 RM1,899（8+256GB）/ RM2,099（12+512GB）；mi.com 现已有货可下单，官方 Shopee / Lazada / TikTok Shop 另有销售",
+   "price_note": "mi.com 11 月 26 日仍显示优惠价 RM1,399（8+256GB）/ RM1,699（12+512GB），原价 RM1,899 / RM2,099，结束日期未公布；目前缺货",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_myr": 1399,
-     "price_date": "2026-11-25",
-     "price_old": 1899,
-     "promo_until": "2026-11-25"
+     "price_date": "2026-11-26",
+     "price_old": 1899
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_myr": 1699,
-     "price_date": "2026-11-25",
-     "price_old": 2099,
-     "promo_until": "2026-11-25"
+     "price_date": "2026-11-26",
+     "price_old": 2099
     }
    ],
    "specs": {
@@ -736,8 +734,8 @@ window.RADAR_DATA = {
    "model": "iQOO 16",
    "launch_my": "2026-11",
    "price_myr": null,
-   "status": "即将上市",
-   "price_note": "预计 11 月在马发布，售价未公布（中国版 12GB+256GB ¥5,999 起；上代 iQOO 15 大马 RM3,699 起）",
+   "status": "预购",
+   "price_note": "vivo 官网 E-Store 已开放 RM1 预订（iQOO 16 / 16s 系列），马来西亚售价与开卖日期尚未公布；E-Store 列出 12+256GB / 12+512GB / 16+512GB 三个版本",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
@@ -746,7 +744,7 @@ window.RADAR_DATA = {
     "brightness_nits": null,
     "chipset": "Snapdragon 8 Elite Extreme Gen 6",
     "ram_gb": 16,
-    "storage_gb": 1024,
+    "storage_gb": 512,
     "main_cam_mp": 50,
     "ultrawide_mp": 50,
     "tele_mp": 50,
@@ -774,9 +772,94 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/406099/iqoo-16-launch-malaysia/",
     "https://soyacincau.com/2026/09/30/iqoo-16-launched-with-snapdragon-8-elite-extreme-gen-6-chipset-165hz-refresh-rate-and-8400mah-battery/amp/",
     "https://www.fonearena.com/blog/493703/iqoo-16-price-specifications.html/amp",
-    "https://nanoreview.net/en/phone/vivo-iqoo-16"
+    "https://nanoreview.net/en/phone/vivo-iqoo-16",
+    "https://shop.vivo.com/my/product/2787"
    ],
-   "image": "img/phone/iqoo-16.png"
+   "image": "img/phone/iqoo-16.png",
+   "variants": [
+    {
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-11-26"
+    },
+    {
+     "label": "12+512GB",
+     "ram_gb": 12,
+     "storage_gb": 512,
+     "price_myr": null,
+     "price_date": "2026-11-26"
+    },
+    {
+     "label": "16+512GB",
+     "ram_gb": 16,
+     "storage_gb": 512,
+     "price_myr": null,
+     "price_date": "2026-11-26"
+    }
+   ]
+  },
+  {
+   "id": "iqoo-16s",
+   "category": "phone",
+   "brand": "iQOO",
+   "model": "iQOO 16s",
+   "launch_my": "2026-11",
+   "price_myr": null,
+   "status": "预购",
+   "price_note": "vivo 官网 E-Store 已开放 RM1 预订，列出 8+256GB / 12+256GB 两个版本（Vector Grey / Shadow Black），马来西亚售价与规格尚未公布；未见官方发布消息",
+   "variants": [
+    {
+     "label": "8+256GB",
+     "ram_gb": 8,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-11-26"
+    },
+    {
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-11-26"
+    }
+   ],
+   "specs": {
+    "display_size_in": null,
+    "display_type": null,
+    "resolution": null,
+    "refresh_hz": null,
+    "brightness_nits": null,
+    "chipset": null,
+    "antutu": null,
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "main_cam_mp": null,
+    "ultrawide_mp": null,
+    "tele_mp": null,
+    "zoom_x": null,
+    "front_mp": null,
+    "battery_mah": null,
+    "wired_w": null,
+    "wireless_w": null,
+    "weight_g": null,
+    "thickness_mm": null,
+    "ip": null,
+    "os": null,
+    "update_years": null,
+    "dimming": null,
+    "cooling": null,
+    "speakers": null,
+    "certs": null
+   },
+   "features": [],
+   "ai_features": [],
+   "sources": [
+    "https://shop.vivo.com/my/product/2788",
+    "https://shop.vivo.com/my/product/2786",
+    "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/"
+   ]
   },
   {
    "id": "vivo-x500-pro",
@@ -784,15 +867,15 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro",
    "launch_my": "2026-10-27",
-   "price_myr": 5699,
+   "price_myr": 5799,
    "status": "在售",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5699,
+     "price_myr": 5799,
      "price_old": 5999,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -1206,7 +1289,7 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A18",
    "launch_my": "2026-10",
-   "price_myr": 1099,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a18.png",
    "price_note": "",
@@ -1218,6 +1301,14 @@ window.RADAR_DATA = {
      "price_date": "2026-10-27",
      "ram_gb": 6,
      "storage_gb": 128
+    },
+    {
+     "label": "4+64GB",
+     "ram_gb": 4,
+     "storage_gb": 64,
+     "price_myr": 899,
+     "price_old": 999,
+     "price_date": "2026-11-26"
     }
    ],
    "specs": {
@@ -3010,34 +3101,37 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Z Fold8",
    "launch_my": "2026-08-14",
-   "price_myr": 7099,
+   "price_myr": 6799,
    "status": "在售",
    "image": "img/phone/galaxy-z-fold8.png",
-   "price_note": "",
+   "price_note": "三星官网 Black Friday 优惠价（11 月 9–30 日），之后恢复原价",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 7099,
+     "price_myr": 6799,
      "price_old": 7299,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "12+512GB",
-     "price_myr": 7699,
+     "price_myr": 7599,
      "price_old": 8099,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "16+1TB",
-     "price_myr": 8899,
+     "price_myr": 9199,
      "price_old": 9699,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 16,
-     "storage_gb": 1024
+     "storage_gb": 1024,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -3101,26 +3195,28 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Z Flip8",
    "launch_my": "2026-08-14",
-   "price_myr": 5199,
+   "price_myr": 4899,
    "status": "在售",
    "image": "img/phone/galaxy-z-flip8.png",
-   "price_note": "",
+   "price_note": "三星官网 Black Friday 优惠价（11 月 9–30 日），之后恢复原价",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5199,
+     "price_myr": 4899,
      "price_old": 5399,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "12+512GB",
-     "price_myr": 5799,
+     "price_myr": 5699,
      "price_old": 6199,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -4021,9 +4117,9 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 2999,
+     "price_myr": 3199,
      "price_old": 3499,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -4091,9 +4187,9 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Reno16 F 5G",
    "launch_my": "2026-07",
-   "price_myr": 1999,
+   "price_myr": 1799,
    "status": "在售",
-   "price_note": "OPPO 官网限时优惠价至 11 月 30 日，之后恢复 RM2,299（8+256GB）",
+   "price_note": "OPPO 官网 8+256GB 限时价至 11 月 30 日，之后恢复 RM2,299；新增 8+128GB 版 RM1,799（原价 RM1,999）",
    "variants": [
     {
      "label": "8+256GB",
@@ -4103,6 +4199,14 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "promo_until": "2026-11-30"
+    },
+    {
+     "label": "8+128GB",
+     "ram_gb": 8,
+     "storage_gb": 128,
+     "price_myr": 1799,
+     "price_old": 1999,
+     "price_date": "2026-11-26"
     }
    ],
    "specs": {
@@ -4382,34 +4486,37 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Z Fold8 Ultra",
    "launch_my": "2026-07",
-   "price_myr": 7899,
+   "price_myr": 7599,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-z-fold8-ultra.png",
-   "price_note": "",
+   "price_note": "三星官网 Black Friday 优惠价（11 月 9–30 日），之后恢复原价",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 7899,
+     "price_myr": 7599,
      "price_old": 8099,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "12+512GB",
-     "price_myr": 8499,
+     "price_myr": 8399,
      "price_old": 8899,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "16+1TB",
-     "price_myr": 9699,
+     "price_myr": 9999,
      "price_old": 10499,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-26",
      "ram_gb": 16,
-     "storage_gb": 1024
+     "storage_gb": 1024,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -4616,16 +4723,15 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "X7b 5G",
    "launch_my": "2026-06",
-   "price_myr": 499,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/phone/honor-x7b-5g.png",
-   "price_note": "",
+   "price_note": "HONOR 官网标价 RM899，目前缺货（到货通知）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 499,
-     "price_old": 899,
-     "price_date": "2026-06-16",
+     "price_myr": 899,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -5309,16 +5415,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Xiaomi 17T",
    "launch_my": "2026-06",
-   "price_myr": 1999,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/phone/xiaomi-17t.png",
-   "price_note": "11.11 后 mi.com 标价 12+256GB RM1,999（原价 RM2,399），但目前显示缺货「到货通知」",
+   "price_note": "mi.com 现价 12+256GB RM2,199（原价 RM2,399），目前缺货「到货通知」",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1999,
+     "price_myr": 2199,
      "price_old": 2399,
-     "price_date": "2026-11-15",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -5785,24 +5891,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C81 Pro",
    "launch_my": "2026-05",
-   "price_myr": 589,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/phone/poco-c81-pro.png",
    "price_note": "",
    "variants": [
     {
      "label": "4+128GB",
-     "price_myr": 589,
+     "price_myr": 599,
      "price_old": 629,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 128
     },
     {
      "label": "4+256GB",
-     "price_myr": 679,
+     "price_myr": 689,
      "price_old": 729,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 256
     }
@@ -5852,24 +5958,22 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "M8s 5G",
    "launch_my": "2026-05",
-   "price_myr": 829,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/poco-m8s-5g.png",
    "price_note": "",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 829,
-     "price_old": 999,
-     "price_date": "2026-10-27",
+     "price_myr": 1099,
+     "price_date": "2026-11-26",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 1059,
-     "price_old": 1199,
-     "price_date": "2026-10-27",
+     "price_myr": 1299,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -7857,32 +7961,32 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro",
    "launch_my": "2026-03",
-   "price_myr": 1699,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/poco-x8-pro.png",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1699,
+     "price_myr": 1899,
      "price_old": 1999,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 1999,
+     "price_myr": 2199,
      "price_old": 2299,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 512
     },
     {
      "label": "12+512GB",
-     "price_myr": 2149,
+     "price_myr": 2299,
      "price_old": 2499,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -7949,24 +8053,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro Max",
    "launch_my": "2026-03",
-   "price_myr": 2299,
+   "price_myr": 2549,
    "status": "在售",
    "image": "img/phone/poco-x8-pro-max.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2299,
+     "price_myr": 2549,
      "price_old": 2699,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
+     "price_myr": 2799,
      "price_old": 2999,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -8574,10 +8678,11 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+256GB",
-     "price_myr": 1199,
-     "price_date": "2026-10-12",
+     "price_myr": 1099,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1199
     },
     {
      "label": "6+256GB",
@@ -8633,16 +8738,15 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Leica Leitzphone powered by Xiaomi",
    "launch_my": "2026-03",
-   "price_myr": 6999,
+   "price_myr": 7499,
    "status": "在售",
    "image": "img/phone/xiaomi-leica-leitzphone-powered-by-xiaomi.png",
    "price_note": "",
    "variants": [
     {
      "label": "16+1TB",
-     "price_myr": 6999,
-     "price_old": 7499,
-     "price_date": "2026-09-02",
+     "price_myr": 7499,
+     "price_date": "2026-11-26",
      "ram_gb": 16,
      "storage_gb": 1024
     }
@@ -9404,24 +9508,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "M8 5G",
    "launch_my": "2026-01",
-   "price_myr": 1059,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/poco-m8-5g.png",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1059,
+     "price_myr": 1099,
      "price_old": 1199,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 1199,
+     "price_myr": 1259,
      "price_old": 1299,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 512
     }
@@ -9691,14 +9795,14 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A07 5G",
    "launch_my": "2026-01",
-   "price_myr": 1149,
+   "price_myr": 1399,
    "status": "在售",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1149,
-     "price_date": "2026-09-14",
+     "price_myr": 1399,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -10003,24 +10107,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Pro",
    "launch_my": "2025-11",
-   "price_myr": 2399,
+   "price_myr": 2499,
    "status": "在售",
    "image": "img/phone/poco-f8-pro.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2399,
-     "price_old": 2699,
-     "price_date": "2026-11-02",
+     "price_myr": 2499,
+     "price_old": 2899,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
-     "price_old": 2899,
-     "price_date": "2026-11-02",
+     "price_myr": 2699,
+     "price_old": 3099,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -10081,24 +10185,22 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Ultra",
    "launch_my": "2025-11",
-   "price_myr": 2999,
+   "price_myr": 3299,
    "status": "在售",
    "image": "img/phone/poco-f8-ultra.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2999,
-     "price_old": 3299,
-     "price_date": "2026-11-02",
+     "price_myr": 3299,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "16+512GB",
-     "price_myr": 3299,
-     "price_old": 3599,
-     "price_date": "2026-11-02",
+     "price_myr": 3599,
+     "price_date": "2026-11-26",
      "ram_gb": 16,
      "storage_gb": 512
     }
@@ -12397,24 +12499,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C71",
    "launch_my": null,
-   "price_myr": 549,
+   "price_myr": 579,
    "status": "在售",
    "image": "img/phone/poco-c71.png",
    "price_note": "",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 549,
+     "price_myr": 579,
      "price_old": 599,
-     "price_date": "2026-10-12",
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 64
     },
     {
      "label": "4+128GB",
-     "price_myr": 599,
+     "price_myr": 659,
      "price_old": 699,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 128
     }
@@ -12458,24 +12560,23 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C85",
    "launch_my": null,
-   "price_myr": 599,
+   "price_myr": 629,
    "status": "在售",
    "image": "img/phone/poco-c85.png",
    "price_note": "",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 599,
-     "price_old": 629,
-     "price_date": "2026-10-27",
+     "price_myr": 629,
+     "price_date": "2026-11-26",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 729,
+     "price_myr": 749,
      "price_old": 759,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -12522,24 +12623,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "M7",
    "launch_my": null,
-   "price_myr": 759,
+   "price_myr": 859,
    "status": "在售",
    "image": "img/phone/poco-m7.png",
    "price_note": "",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 759,
+     "price_myr": 859,
      "price_old": 899,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 899,
+     "price_myr": 959,
      "price_old": 999,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -13332,14 +13433,14 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A07 LTE",
    "launch_my": null,
-   "price_myr": 1049,
+   "price_myr": 1299,
    "status": "在售",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1049,
-     "price_date": "2026-09-14",
+     "price_myr": 1299,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -13429,15 +13530,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A17 LTE",
    "launch_my": null,
-   "price_myr": 1149,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a17-lte.png",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1149,
-     "price_date": "2026-09-14",
+     "price_myr": 1299,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -14561,15 +14662,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Tab S12 Ultra",
    "launch_my": "2026-10",
-   "price_myr": 5999,
+   "price_myr": 6799,
    "status": "在售",
    "image": "img/tablet/samsung-galaxy-tab-s12-ultra.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB · Wi-Fi",
-     "price_myr": 5999,
-     "price_date": "2026-10-19",
+     "price_myr": 6799,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256,
      "specs": {
@@ -14578,8 +14679,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+256GB · 5G",
-     "price_myr": 6649,
-     "price_date": "2026-10-19",
+     "price_myr": 7399,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -14635,15 +14736,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Tab S12+",
    "launch_my": "2026-10",
-   "price_myr": 4999,
+   "price_myr": 5599,
    "status": "在售",
    "image": "img/tablet/samsung-galaxy-tab-s12plus.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB · Wi-Fi",
-     "price_myr": 4999,
-     "price_date": "2026-10-19",
+     "price_myr": 5599,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256,
      "specs": {
@@ -14652,8 +14753,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+256GB · 5G",
-     "price_myr": 5649,
-     "price_date": "2026-10-19",
+     "price_myr": 6299,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -15183,16 +15284,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "Pad C1",
    "launch_my": "2026-05",
-   "price_myr": 559,
+   "price_myr": 579,
    "status": "在售",
    "image": "img/tablet/poco-pad-c1.png",
    "price_note": "",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 559,
+     "price_myr": 579,
      "price_old": 699,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 64
     },
@@ -15574,9 +15675,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 2799,
-     "price_old": 2999,
-     "price_date": "2026-11-02",
+     "price_myr": 2999,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -15890,16 +15990,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "Pad M1",
    "launch_my": "2026-01",
-   "price_myr": 1299,
+   "price_myr": 1399,
    "status": "在售",
    "image": "img/tablet/poco-pad-m1.png",
    "price_note": "",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1299,
+     "price_myr": 1399,
      "price_old": 1499,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -16103,17 +16203,24 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Tab S11",
    "launch_my": "2025-09-19",
-   "price_myr": 4399,
+   "price_myr": 4199,
    "status": "在售",
    "image": "img/tablet/galaxy-tab-s11.png",
    "price_note": "",
    "variants": [
     {
      "label": "12+256GB · 5G",
-     "price_myr": 4399,
-     "price_date": "2026-09-14",
+     "price_myr": 4699,
+     "price_date": "2026-11-26",
      "ram_gb": 12,
      "storage_gb": 256
+    },
+    {
+     "label": "12+256GB · Wi-Fi",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": 4199,
+     "price_date": "2026-11-26"
     }
    ],
    "specs": {
@@ -16277,16 +16384,15 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Pad X8a",
    "launch_my": null,
-   "price_myr": 619,
+   "price_myr": 799,
    "status": "在售",
    "image": "img/tablet/honor-pad-x8a.png",
-   "price_note": "",
+   "price_note": "HONOR 官网标价 RM799，目前缺货",
    "variants": [
     {
      "label": "4+128GB · LTE",
-     "price_myr": 619,
-     "price_old": 898,
-     "price_date": "2026-07-06",
+     "price_myr": 799,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 128
     }
@@ -17190,6 +17296,13 @@ window.RADAR_DATA = {
      "price_date": "2026-09-14",
      "ram_gb": 8,
      "storage_gb": 256
+    },
+    {
+     "label": "8+256GB · 5G",
+     "ram_gb": 8,
+     "storage_gb": 256,
+     "price_myr": 2199,
+     "price_date": "2026-11-26"
     }
    ],
    "specs": {
@@ -17310,8 +17423,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+128GB · LTE",
-     "price_myr": 1099,
-     "price_date": "2026-09-21",
+     "price_myr": 1199,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 128,
      "specs": {
@@ -17354,14 +17467,14 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Pad SE Matte Display",
    "launch_my": null,
-   "price_myr": 899,
+   "price_myr": 1099,
    "status": "在售",
    "price_note": "",
    "variants": [
     {
      "label": "4+128GB",
-     "price_myr": 899,
-     "price_date": "2026-08-03",
+     "price_myr": 1099,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 128
     }
@@ -17450,16 +17563,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "Pad X1",
    "launch_my": null,
-   "price_myr": 1499,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/poco-pad-x1.png",
    "price_note": "",
    "variants": [
     {
      "label": "8+512GB",
-     "price_myr": 1499,
+     "price_myr": 1599,
      "price_old": 1699,
-     "price_date": "2026-10-27",
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 512
     }
@@ -17897,17 +18010,15 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+256GB",
-     "price_myr": 949,
-     "price_old": 999,
-     "price_date": "2026-10-05",
+     "price_myr": 999,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 256
     },
     {
      "label": "4+256GB · 4G",
-     "price_myr": 1049,
-     "price_old": 1099,
-     "price_date": "2026-10-05",
+     "price_myr": 1099,
+     "price_date": "2026-11-26",
      "ram_gb": 4,
      "storage_gb": 256,
      "specs": {
@@ -17990,9 +18101,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB · 5G",
-     "price_myr": 1599,
-     "price_old": 1799,
-     "price_date": "2026-03-12",
+     "price_myr": 1799,
+     "price_date": "2026-11-26",
      "ram_gb": 8,
      "storage_gb": 256,
      "specs": {
@@ -20661,7 +20771,7 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "Buds Air",
    "launch_my": null,
-   "price_myr": 129,
+   "price_myr": 79,
    "status": "在售",
    "image": "img/earbuds/iqoo-buds-air.png",
    "price_note": "",
@@ -20687,7 +20797,9 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 129,
+   "price_date": "2026-11-26"
   },
   {
    "id": "iqoo-buds-pro",
@@ -23949,10 +24061,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Watch 5 Ultra",
    "launch_my": "2025-05",
-   "price_myr": 999,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/honor-watch-5-ultra.png",
-   "price_note": "",
+   "price_note": "HONOR 官网标价 RM1,099，目前缺货（到货通知）",
    "specs": {
     "display_size_in": 1.5,
     "case_mm": null,
@@ -23985,7 +24097,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.gizmochina.com/2025/05/25/honor-watch-5-ultra-launched-malaysia/",
     "https://technave.com/gadget/Honor-Watch-5-Ultra-Price-in-Malaysia-Specs-41690.html"
-   ]
+   ],
+   "price_date": "2026-11-26"
   },
   {
    "id": "google-pixel-watch-4",
@@ -25455,7 +25568,7 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Smart Band 9 Pro",
    "launch_my": null,
-   "price_myr": 279,
+   "price_myr": 199,
    "status": "在售",
    "image": "img/watch/xiaomi-smart-band-9-pro.png",
    "price_note": "",
@@ -25487,7 +25600,9 @@ window.RADAR_DATA = {
     "呼吸训练"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 339,
+   "price_date": "2026-11-26"
   },
   {
    "id": "xiaomi-smart-kids-watch",
@@ -27064,6 +27179,91 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-11-26-iqoo-16-series-prebook-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-26",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2786",
+   "title": "iQOO 16 与 iQOO 16s 在 vivo 官网开放 RM1 预订",
+   "summary": "vivo 官网 E-Store 已上架 iQOO 16（12+256GB / 12+512GB / 16+512GB）与新机 iQOO 16s（8+256GB / 12+256GB），可付 RM1 预订；售价与开卖日期尚未公布，也未见官方发布消息。",
+   "device_ids": [
+    "iqoo-16",
+    "iqoo-16s"
+   ]
+  },
+  {
+   "id": "2026-11-26-poco-prices-up-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-26",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/",
+   "title": "多款 POCO 机型 mi.com 优惠结束，价格回调",
+   "summary": "mi.com 现价：POCO X8 Pro RM1,899 起（原 RM1,699）、X8 Pro Max RM2,549 起（原 RM2,299）、F8 Pro RM2,499 起、F8 Ultra RM3,299 起、M8s 5G RM1,099 起；Xiaomi 17T 12+256GB 调至 RM2,199。",
+   "device_ids": [
+    "poco-x8-pro",
+    "poco-x8-pro-max",
+    "poco-f8-pro",
+    "poco-f8-ultra",
+    "poco-m8s-5g",
+    "xiaomi-17t"
+   ]
+  },
+  {
+   "id": "2026-11-26-samsung-foldables-black-friday-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-11-26",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/offer/black-friday",
+   "title": "三星官网 Black Friday：Galaxy Z Fold8 RM6,799 起、Z Flip8 RM4,899 起",
+   "summary": "三星官网 Black Friday（至 11 月 30 日）现价：Z Fold8 12+256GB RM6,799（原价 RM7,299）、Z Flip8 12+256GB RM4,899（原价 RM5,399）、Z Fold8 Ultra 12+256GB RM7,599（原价 RM8,099）；1TB 版本则比上周略贵。",
+   "device_ids": [
+    "galaxy-z-fold8",
+    "galaxy-z-flip8",
+    "samsung-galaxy-z-fold8-ultra"
+   ]
+  },
+  {
+   "id": "2026-11-26-samsung-price-changes-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-11-26",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/tablets/all-tablets/",
+   "title": "三星官网 Galaxy Tab S12 系列与多款 A 系列手机价格上调",
+   "summary": "Galaxy Tab S12 Ultra Wi-Fi 现为 RM6,799、Tab S12+ Wi-Fi 为 RM5,599；Galaxy A07 5G、A07 LTE 与 A17 LTE（8+256GB）分别调至 RM1,399 / RM1,299 / RM1,299；Galaxy A18 新增 4+64GB 版 RM899（原价 RM999）。",
+   "device_ids": [
+    "samsung-galaxy-tab-s12-ultra",
+    "samsung-galaxy-tab-s12plus",
+    "samsung-galaxy-a07-5g",
+    "samsung-galaxy-a07-lte",
+    "samsung-galaxy-a17-lte",
+    "samsung-galaxy-a18"
+   ]
+  },
+  {
+   "id": "2026-11-26-oppo-reno16-f-128gb-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-26",
+   "source": "OPPO Malaysia",
+   "url": "https://www.oppo.com/my/product/oppo-reno16-f-5g.P.P1100968",
+   "title": "OPPO Reno16 F 5G 新增 8+128GB 版，官网 RM1,799",
+   "summary": "OPPO 官网新增 Reno16 F 5G 8+128GB 版，现价 RM1,799（原价 RM1,999）；Reno16 5G 12+512GB 调至 RM3,199，OPPO Pad SE LTE 版为 RM1,199。",
+   "device_ids": [
+    "oppo-reno16-f-5g",
+    "oppo-reno16-5g",
+    "oppo-pad-se"
+   ]
+  },
   {
    "id": "2026-11-25-redmagic-12-pro-price-my",
    "region": "MY",
