@@ -807,7 +807,7 @@ button.hero{cursor:zoom-in}
 const CAT_KEYS=["phone","tablet","earbuds","watch"];
 const CATN={zh:{all:"全部",phone:"手机",tablet:"平板",earbuds:"耳机",watch:"手表"},en:{all:"All",phone:"Phones",tablet:"Tablets",earbuds:"Earbuds",watch:"Watches"}};
 const L={
-  zh:{app:"大马数码雷达",tab_news:"资讯",tab_devices:"机型库",tab_compare:"对比",tab_price:"价格",updated:"更新",upd_title:"上次自动更新",
+  zh:{app:"大马数码雷达",tab_news:"资讯",tab_devices:"机型库",tab_compare:"对比",tab_price:"价格",updated:"更新",upd_title:"上次自动更新",upd_tz:"马来西亚时间",
     r_all:"全部",r_my:"马来西亚",r_intl:"国际",n_stories:n=>`${n} 条`,news_empty_my:"这个品类暂时没有马来西亚资讯",news_empty_intl:"这个品类暂时没有国际资讯",
     search:"搜索品牌或型号",sort_label:"排序",sort_new:"最新上市",sort_pa:"价格 低→高",sort_pd:"价格 高→低",sort_ai:"AI 功能最多",n_models:n=>`${n} 款`,
     brands:"品牌",all_brands:"全部品牌",brand_title:"选择品牌",empty_q:"没有匹配的机型",empty_q_hint:"换个关键词或品牌",empty_cat:"这个品类还没有机型",empty_cat_hint:"每天自动搜寻会把新机型加进来",
@@ -820,7 +820,7 @@ const L={
     t_added:(c,n)=>`已加入${c}对比 · ${n}/4`,t_removed:c=>`已移出${c}对比`,t_max:"每个品类最多对比 4 款",
     price_title:"价格对比",budget:"预算",range:"范围 ±",under:"预算以内",in_range:(n,a,b)=>`<b>${n}</b> 款在 ${a} – ${b}`,promo:"限时优惠",promo_until:d=>`限时优惠 · 至 ${d}`,pv_label:"显示方式",pv_list:"列表",pv_table:"对比表",list_note:"优势多的排前面，点开看详情",swipe:"左右滑动看全部",price_empty:"这个价位没有机型，试试放宽范围",
     health:"健康功能",imp_note:"马来西亚无官方渠道",news_detail:"资讯详情",news_more:"详情",news_devs:"相关机型",read_src:"阅读原文",back_news:"返回资讯",n_vers:n=>`${n} 个版本`,price_date:"价格更新",mem_title:"按 RAM / ROM 筛选",mem_scope:"仅适用于手机、平板",mem_na:"当前品类没有 RAM / ROM 版本，请切换到手机或平板",mem_clear:"清除筛选",versions:"版本",std_ver:"标准版",new_title:"开卖 30 天内的新机",dl_title:"下载当前结果（Excel）",dl_ok:(m,v)=>`已下载 ${m} 款 · ${v} 个版本`,dl_empty:"没有可下载的机型",dl_fail:"下载失败，请再试一次",dl_busy:"已有下载确认窗口，请先处理",x_brand:"品牌",x_model:"型号",x_version:"版本",x_price:"现价 (RM)",x_list:"原价 (RM)",x_status:"状态",x_date:"日期",x_region:"地区",x_cat:"品类",x_kind:"类型",x_title:"标题",x_summary:"摘要",x_source:"来源",x_pick:"选中品牌",x_filters:"筛选条件",x_item:"项目",x_value:"内容",x_page:"页面",x_search:"搜索",x_sort:"排序",x_prange:"价格范围",x_none:"不限",x_opts:"内容选项",x_listall:"全部规格（列表模式）",x_hidden:n=>`隐藏 ${n} 项`,x_showall:"全部显示",x_diff:"只看不同项",x_lang:"语言",x_dl_at:"下载时间",x_data_at:"数据更新",x_count:"数量",x_site:"网站",x_file_dev:"机型",x_file_price:"价格",totop:"回到顶部",promo_short:d=>`限时 至 ${d}`,buy:"在哪买",buy_official:"官网",buy_soon:"链接即将开放",zoom:"放大图片",loading:"加载中…",drag_hint:"长按机型可左右拖动换位置",yes:"支持",no:"不支持",u_d:"天",u_y:"年",share:"分享",share_t:"分享",sh_what_d:"这款机型",sh_what_c:"这组对比",sh_what_n:"这条资讯",sh_native:"分享到其他应用…",sh_copy:"复制链接",sh_copied:"链接已复制",sh_copy_fail:"无法自动复制，请长按链接手动复制",sh_img:"生成长图",sh_img_note:"长图带产品图、价格和规格，适合发到 WhatsApp 群",long_img:"长图",img_key:"重点规格",img_all:"全部规格",img_making:"正在生成长图…",img_hint:"手机上也可以长按图片保存",img_save:"保存图片",img_share:"分享图片",img_saved:"图片已保存",img_fail:"长图生成失败，请再试一次",img_share_fail:"这里无法直接分享图片，请先保存",img_long:"图片很长，发到 WhatsApp 可能会被压缩变糊，建议用「重点规格」",img_note:d=>`价格以 ${d} 为准，促销期间可能变动`,img_more:"最新价格和完整配置：",img_daily:"每日自动更新"},
-  en:{app:"MY Gadget Radar",tab_news:"News",tab_devices:"Devices",tab_compare:"Compare",tab_price:"Prices",updated:"Updated",upd_title:"Last automatic update",
+  en:{app:"MY Gadget Radar",tab_news:"News",tab_devices:"Devices",tab_compare:"Compare",tab_price:"Prices",updated:"Updated",upd_title:"Last automatic update",upd_tz:"Malaysia time (UTC+8)",upd_daily:"Updated daily",
     r_all:"All",r_my:"Malaysia",r_intl:"Global",n_stories:n=>`${n} stories`,news_empty_my:"No Malaysian news in this category yet",news_empty_intl:"No global news in this category yet",
     search:"Search brand or model",sort_label:"Sort",sort_new:"Newest",sort_pa:"Price low→high",sort_pd:"Price high→low",sort_ai:"Most AI features",n_models:n=>`${n} models`,
     brands:"Brands",all_brands:"All brands",brand_title:"Filter by brand",empty_q:"No matching models",empty_q_hint:"Try another keyword or brand",empty_cat:"No models in this category yet",empty_cat_hint:"The daily search adds new models here",
@@ -1069,11 +1069,12 @@ function applyStatic(){
   $("#totop").setAttribute("aria-label",T("totop"));
   $$(".lang button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.l===S.lang)));
 }
+/* always Malaysia time (UTC+8), wherever the page is opened, the same as the Excel file */
 function updText(){
   const t=new Date(DATA.updated||"");
   if(isNaN(t))return"—";
-  const p=n=>String(n).padStart(2,"0");
-  return`${T("updated")} ${p(t.getMonth()+1)}/${p(t.getDate())} ${p(t.getHours())}:${p(t.getMinutes())}`;
+  const m=new Date(t.getTime()+8*36e5),p=n=>String(n).padStart(2,"0");
+  return`${T("updated")} ${p(m.getUTCMonth()+1)}/${p(m.getUTCDate())} ${p(m.getUTCHours())}:${p(m.getUTCMinutes())}`;
 }
 function renderHeader(){
   $$(".tabs button").forEach(b=>{if(b.dataset.v===S.view)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
@@ -1085,7 +1086,7 @@ function renderHeader(){
     return`<button class="cat" data-action="cat" data-c="${k}" aria-pressed="${S.cat===k}">${IC[k]}<span>${cn(k)}</span><span class="n">${n}</span></button>`;
   }).join("");
   $("#upd-t").textContent=updText();
-  $("#upd").title=T("upd_title")+(DATA.schedule?" · "+DATA.schedule:"");
+  $("#upd").title=T("upd_title")+" · "+T("upd_tz")+(DATA.schedule?" · "+(S.lang==="en"&&DATA.schedule==="每天更新一次"?T("upd_daily"):DATA.schedule):"");
   const db=$("#dl-btn");if(db){db.hidden=!(S.view==="devices"||S.view==="price");db.title=T("dl_title");db.setAttribute("aria-label",T("dl_title"))}
   requestAnimationFrame(moveInd);
 }
@@ -1651,8 +1652,28 @@ function pbrandsHTML(){
 }
 const POP={device:()=>{const d=BYID.get(S.open);return d?deviceHTML(d):""},opts:optsHTML,picker:pickerHTML,brands:brandsHTML,pbrands:pbrandsHTML,mem:memHTML,news:()=>{const n=NEWS.find(x=>x.id===S.open);return n?newsHTML(n):""}};
 let closeT=null;
-/* the phone / browser Back button closes an open popup instead of leaving the page behind it */
-let popHist=false;
+/* the phone / browser Back button steps back one layer at a time, like an app: opening a pop-up, a model from a story,
+   the picture zoom, the share sheet or its long picture each adds one history step, and Back undoes only the top one */
+const STEPS=[];let stepAfter=null,stepT=null;
+function pushStep(k,undo){try{history.pushState({radarStep:STEPS.length+1},"",location.href)}catch(e){return false}STEPS.push({k,undo});return true}
+/* a model opened from a story only redraws that story when the pop-up stays open, and only once */
+function unwindTo(d){
+  const drop=STEPS.splice(d);
+  for(let i=drop.length-1;i>=0;i--){const s=drop[i];if(s.k==="nav"&&drop.slice(0,i).some(x=>x.k==="nav"||x.k==="pop"))continue;try{s.undo()}catch(e){}}
+}
+/* how many steps from the newest layer of kind k to the top (0 when there is none) */
+function stepsFrom(k){for(let i=STEPS.length-1;i>=0;i--)if(STEPS[i].k===k)return STEPS.length-i;return 0}
+const topStep=k=>STEPS.length>0&&STEPS[STEPS.length-1].k===k;
+function runAfter(){clearTimeout(stepT);const f=stepAfter;stepAfter=null;if(f)f()}
+/* closing from the page (✕, scrim, Esc, a back arrow) does what Back does: close those layers now, then take their steps
+   off the browser history, so a later Back never lands on an empty step; then() runs once the browser is back there */
+function popSteps(n,then){
+  n=Math.min(n,STEPS.length);
+  if(!n){if(then)then();return}
+  unwindTo(STEPS.length-n);
+  stepAfter=then||null;clearTimeout(stepT);if(then)stepT=setTimeout(runAfter,600);
+  try{history.go(-n)}catch(e){runAfter()}
+}
 /* page scroll lock while a pop-up is open (the scrollbar's width is kept as padding so nothing shifts sideways) */
 let scrollLocked=false;
 function lockScroll(on){
@@ -1663,17 +1684,27 @@ function lockScroll(on){
 }
 /* older phone browsers ignore overflow:hidden for touch: block swipes that start outside the panel's scrolling area */
 document.addEventListener("touchmove",e=>{if(scrollLocked&&!(e.target&&e.target.closest&&e.target.closest(".pb")))e.preventDefault()},{passive:false});
-function openPop(kind,id){
+/* back: where this pop-up's back arrow returns to (the story a model was opened from) */
+function openPop(kind,id,back){
   if(kind==="device"&&!BYID.get(id))return;
   if(kind==="news"&&!NEWS.some(x=>x.id===id))return;
-  if(!popHist){try{history.pushState({radarPop:1},"",location.href);popHist=true}catch(e){}}
+  id=id||null;
+  if(!S.pop)pushStep("pop",closePopNow);
+  else if(S.pop!==kind||S.open!==id){const prev={kind:S.pop,id:S.open,back:S.back,top:popTop()};pushStep("nav",()=>{S.back=prev.back;showPop(prev.kind,prev.id,prev.top)})}
+  S.back=back||null;
+  showPop(kind,id);
+}
+function popTop(){const p=$("#panel"),pb=p&&p.querySelector&&p.querySelector(".pb");return pb?pb.scrollTop:0}
+/* draws a pop-up without touching history; top = where its content was scrolled to */
+function showPop(kind,id,top){
   S.pop=kind;S.open=id||null;
   const ov=$("#ov"),p=$("#panel");
   clearTimeout(closeT);
   p.className="panel"+(kind==="device"?"":kind==="news"||kind==="opts"?" mid":" small");
   p.innerHTML=POP[kind]();
+  if(top){const pb=p.querySelector&&p.querySelector(".pb");if(pb)pb.scrollTop=top}
   ov.hidden=false;lockScroll(true);
-  requestAnimationFrame(()=>requestAnimationFrame(()=>ov.classList.add("show")));
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(S.pop)ov.classList.add("show")}));
   const x=p.querySelector&&p.querySelector(".x");if(x&&x.focus)setTimeout(()=>x.focus({preventScroll:true}),40);
 }
 function paintPop(){
@@ -1685,14 +1716,21 @@ function paintPop(){
 }
 function optsApply(){if(oscope()==="price")renderPriceRes();else renderCompare()}
 function repaintDevice(){const p=$("#panel"),pb=p.querySelector&&p.querySelector(".pb"),st=pb?pb.scrollTop:0;paintPop();const pb2=p.querySelector&&p.querySelector(".pb");if(pb2)pb2.scrollTop=st}
-/* keepHist: the popup's history entry was already used up (Back was pressed) or is reused by the caller */
-function closePop(keepHist){
+/* ✕, the scrim and Esc close the whole pop-up, with the story it was opened from and anything on top of it */
+function closePop(){const n=stepsFrom("pop");if(n)popSteps(n);else closePopNow()}
+function closePopNow(){
   const ov=$("#ov");
   ov.classList.remove("show");S.pop=null;S.open=null;S.pq="";S.back=null;lockScroll(false);
   clearTimeout(closeT);closeT=setTimeout(()=>{if(!S.pop)ov.hidden=true},300);
-  if(popHist){popHist=false;if(!keepHist){try{history.back()}catch(e){}}}
 }
-window.addEventListener("popstate",()=>{shClose();if(S.pop){popHist=false;closePop(true)}else popHist=false});
+/* Back (or a jump of several entries) undoes the layers above the entry the browser is now on; going Forward onto an
+   old step cannot reopen it, so that entry is relabelled to the layers that are really open */
+window.addEventListener("popstate",e=>{
+  const d=(e.state&&e.state.radarStep)||0;
+  if(d<STEPS.length)unwindTo(d);
+  else if(d>STEPS.length){try{history.replaceState(STEPS.length?{radarStep:STEPS.length}:null,"",location.href)}catch(x){}}
+  runAfter();
+});
 
 /* ---------- Excel export: a real .xlsx written in the browser (stored zip + inline strings) of what the page shows now — a filters sheet, then one sheet per category, one row per version ---------- */
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
@@ -1897,6 +1935,7 @@ function shPaint(){
 }
 function shOpen(c,view){
   if(!c)return;
+  if(!SH)pushStep("sheet",shCloseNow);
   if(SH&&SH.src)URL.revokeObjectURL(SH.src);
   c.view=view||"menu";c.mode="key";SH=c;
   const sh=$("#sh");shPaint();sh.hidden=false;if(!S.pop)lockScroll(true);
@@ -1904,7 +1943,13 @@ function shOpen(c,view){
   const x=sh.querySelector(".x");if(x&&x.focus)setTimeout(()=>x.focus({preventScroll:true}),40);
   if(c.view==="img")makeImg();
 }
+/* ✕, the scrim and Esc close the share sheet (and its long picture) the way Back does */
 function shClose(){
+  const sh=$("#sh");if(!sh||sh.hidden||!SH)return false;
+  const n=stepsFrom("sheet");if(n)popSteps(n);else shCloseNow();
+  return true;
+}
+function shCloseNow(){
   const sh=$("#sh");if(!sh||sh.hidden||!SH)return false;
   sh.classList.remove("show");if(!S.pop)lockScroll(false);
   const old=SH;SH=null;imgJob++;
@@ -2209,12 +2254,14 @@ function toggleCmp(id){
 /* picture zoom: the product image shown large over everything; any tap or Esc closes it */
 function openZoom(src){
   const lb=$("#lb"),im=$("#lb-img");if(!lb||!im)return;
+  if(!lb.classList.contains("show"))pushStep("zoom",closeZoomNow);
   im.removeAttribute("style");
   im.onload=()=>{const w=im.naturalWidth||0;if(w)im.style.width=Math.min(w*2,window.innerWidth*.92)+"px"};
   im.src=src;lb.hidden=false;
   requestAnimationFrame(()=>requestAnimationFrame(()=>lb.classList.add("show")));
 }
-function closeZoom(){const lb=$("#lb");if(!lb||lb.hidden)return false;lb.classList.remove("show");setTimeout(()=>{if(!lb.classList.contains("show"))lb.hidden=true},200);return true}
+function closeZoom(){const lb=$("#lb");if(!lb||lb.hidden||!lb.classList.contains("show"))return false;if(topStep("zoom"))popSteps(1);else closeZoomNow();return true}
+function closeZoomNow(){const lb=$("#lb");if(!lb||lb.hidden)return false;lb.classList.remove("show");setTimeout(()=>{if(!lb.classList.contains("show"))lb.hidden=true},200);return true}
 document.addEventListener("click",e=>{
   if(Date.now()-dragJustEnded<350)return;
   const el=e.target.closest&&e.target.closest("[data-action]");if(!el)return;
@@ -2227,16 +2274,16 @@ document.addEventListener("click",e=>{
     case"cmp-diff":{const c=cmpCat();setOpts(c,{diff:!opts(c).diff});renderCompare();break}
     case"zoom":openZoom(el.dataset.src);break;
     case"lb-close":closeZoom();break;
-    case"open":{const id=el.dataset.id;if(el.dataset.v!=null&&el.dataset.v!=="")S.vsel[id]=+el.dataset.v;else delete S.vsel[id];S.back=S.pop==="news"?{kind:"news",id:S.open}:null;openPop("device",id);break}
-    case"news":S.back=null;openPop("news",el.dataset.id);break;
-    case"pop-back":{const b=S.back;S.back=null;if(b)openPop(b.kind,b.id);break}
+    case"open":{const id=el.dataset.id;if(el.dataset.v!=null&&el.dataset.v!=="")S.vsel[id]=+el.dataset.v;else delete S.vsel[id];openPop("device",id,S.pop==="news"?{kind:"news",id:S.open}:null);break}
+    case"news":openPop("news",el.dataset.id);break;
+    case"pop-back":if(topStep("nav"))popSteps(1);else{const b=S.back;S.back=null;if(b)showPop(b.kind,b.id)}break;
     case"variant":{const d=BYID.get(el.dataset.id);if(!d)break;const ni=+el.dataset.i;if(ni===vIndex(d))break;const a=curDev(d);S.vsel[d.id]=ni;const b=curDev(d);const keys=[];if(a.price_myr!==b.price_myr)keys.push("price_myr");if(a.launch_my!==b.launch_my)keys.push("launch_my");(SPEC[d.category]||[]).forEach(g=>g.rows.forEach(r=>{if(fmt(val(a,r[0]),r[3])!==fmt(val(b,r[0]),r[3]))keys.push(r[0])}));S.flash={id:d.id,keys};repaintDevice();S.flash=null;break}
     case"xlsx":exportXlsx();break;
     case"share":shOpen(shareCtx(el.dataset.k,el.dataset.id),"menu");break;
     case"longimg":shOpen(shareCtx(el.dataset.k,el.dataset.id),"img");break;
     case"sh-close":shClose();break;
-    case"sh-menu":if(SH){SH.view="menu";shPaint()}break;
-    case"sh-img":if(SH){SH.view="img";makeImg()}break;
+    case"sh-menu":if(SH){if(topStep("shimg"))popSteps(1);else{SH.view="menu";shPaint()}}break;
+    case"sh-img":if(SH){if(SH.view!=="img")pushStep("shimg",()=>{if(SH){SH.view="menu";shPaint()}});SH.view="img";makeImg()}break;
     case"sh-mode":if(SH&&el.dataset.m!==SH.mode){SH.mode=el.dataset.m;makeImg()}break;
     case"sh-native":shNative();break;
     case"sh-copy":shCopy();break;
@@ -2246,7 +2293,7 @@ document.addEventListener("click",e=>{
     case"top":toTop();break;
     case"toggle-cmp":toggleCmp(el.dataset.id);break;
     case"clear-cmp":S.cmp[cmpCat()]=[];savePrefs();render();break;
-    case"go-cmp":{S.cat=el.dataset.c;savePrefs();const had=popHist;closePop(true);if(had){try{history.replaceState(null,"","#compare")}catch(e){}setView("compare")}else if(location.hash==="#compare")setView("compare");else location.hash="compare";break}
+    case"go-cmp":{S.cat=el.dataset.c;savePrefs();const go=()=>{if(location.hash==="#compare")setView("compare");else location.hash="compare"};const n=stepsFrom("pop");if(n)popSteps(n,go);else{closePopNow();go()}break}
     case"picker":S.pq="";openPop("picker");break;
     case"opts":S.oscope="cmp";openPop("opts");break;
     case"popts":S.oscope="price";S.ocat=optCatDefault();openPop("opts");break;
@@ -2293,7 +2340,7 @@ document.addEventListener("keydown",e=>{
   if(e.key==="Escape"&&S.pop){closePop();return}
   if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.dataset&&e.target.dataset.pc){e.preventDefault();e.target.click();return}
   if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.dataset&&e.target.dataset.card){e.preventDefault();openPop("device",e.target.dataset.card)}
-  if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.dataset&&e.target.dataset.action==="news"){e.preventDefault();S.back=null;openPop("news",e.target.dataset.id)}
+  if((e.key==="Enter"||e.key===" ")&&e.target&&e.target.dataset&&e.target.dataset.action==="news"){e.preventDefault();openPop("news",e.target.dataset.id)}
 });
 window.addEventListener("hashchange",()=>route(location.hash.slice(1)));
 let fitT=null;
@@ -2316,6 +2363,7 @@ document.addEventListener("touchend",()=>{hdrTouch=null},{passive:true});
 loadPrefs();
 dlCap();
 applyStatic();
+try{if(history.state&&history.state.radarStep)history.replaceState(null,"",location.href)}catch(e){}
 route(location.hash.slice(1)||"news");
 measure();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{measure();moveInd()});
