@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-26T09:43:00+08:00",
+ "updated": "2026-11-27T14:39:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -509,25 +509,25 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "POCO X8s",
    "launch_my": "2026-11-10",
-   "price_myr": 1399,
+   "price_myr": 1599,
    "status": "在售",
-   "price_note": "mi.com 11 月 26 日仍显示优惠价 RM1,399（8+256GB）/ RM1,699（12+512GB），原价 RM1,899 / RM2,099，结束日期未公布；目前缺货",
+   "price_note": "mi.com 现价 RM1,599（8+256GB）/ RM1,799（12+512GB），划线价 RM1,699 / RM1,899；多数颜色缺货",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_myr": 1399,
-     "price_date": "2026-11-26",
-     "price_old": 1899
+     "price_myr": 1599,
+     "price_date": "2026-11-27",
+     "price_old": 1699
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_myr": 1699,
-     "price_date": "2026-11-26",
-     "price_old": 2099
+     "price_myr": 1799,
+     "price_date": "2026-11-27",
+     "price_old": 1899
     }
    ],
    "specs": {
@@ -4432,7 +4432,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a27-5g.png",
-   "price_note": "",
+   "price_note": "三星官网新增 8+256GB 版 RM1,699；8+128GB 版目前缺货、未显示价格",
    "variants": [
     {
      "label": "8+128GB",
@@ -4441,6 +4441,13 @@ window.RADAR_DATA = {
      "price_date": "2026-09-14",
      "ram_gb": 8,
      "storage_gb": 128
+    },
+    {
+     "label": "8+256GB",
+     "price_myr": 1699,
+     "price_date": "2026-11-27",
+     "ram_gb": 8,
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -5744,16 +5751,16 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11x 5G",
    "launch_my": "2026-05",
-   "price_myr": 999,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网限时闪购至 11 月 30 日：8+128GB 银色 RM999（其他颜色 RM1,269）",
+   "price_note": "vivo 官网闪购价至 11 月 30 日：8+128GB RM1,399（原价 RM1,499）；8+256GB RM1,299（原价 RM1,599）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 999,
+     "price_myr": 1399,
      "price_old": 1499,
-     "price_date": "2026-11-19",
+     "price_date": "2026-11-27",
      "ram_gb": 8,
      "storage_gb": 128,
      "promo_until": "2026-11-30"
@@ -6721,10 +6728,10 @@ window.RADAR_DATA = {
      "storage_gb": 512
     },
     {
-     "label": "12+1TB",
+     "label": "16+1TB",
      "price_myr": 7799,
      "price_date": "2026-09-21",
-     "ram_gb": 12,
+     "ram_gb": 16,
      "storage_gb": 1024
     }
    ],
@@ -9181,15 +9188,14 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "Y11d",
    "launch_my": "2026-02",
-   "price_myr": 759,
+   "price_myr": 799,
    "status": "在售",
    "price_note": "",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 759,
-     "price_old": 899,
-     "price_date": "2026-10-05",
+     "price_myr": 899,
+     "price_date": "2026-11-27",
      "ram_gb": 6,
      "storage_gb": 128
     },
@@ -14558,9 +14564,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Legion Tab Gen 5 (8.8″)",
    "launch_my": "2026-11-03",
-   "price_myr": 3279,
+   "price_myr": 3179,
    "status": "在售",
-   "price_note": "联想官网黑五价 RM3,279（标价 RM3,399，含保护套与贴膜）；截止日期未公布",
+   "price_note": "联想官网现价 RM3,179（此前 RM3,279，标价 RM3,399，含保护套与贴膜）；截止日期未公布",
    "specs": {
     "display_size_in": 8.8,
     "display_type": "IPS LCD",
@@ -14595,7 +14601,8 @@ window.RADAR_DATA = {
     "https://www.lenovo.com/my/en/tablets/"
    ],
    "image": "img/tablet/legion-tab-gen5.png",
-   "price_old": 3399
+   "price_old": 3399,
+   "price_date": "2026-11-27"
   },
   {
    "id": "oppo-pad-mini",
@@ -16142,9 +16149,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1399,
-     "price_old": 1599,
-     "price_date": "2026-10-05",
+     "price_myr": 1599,
+     "price_date": "2026-11-27",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -20419,10 +20425,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "CHOICE Earbuds X7e",
    "launch_my": null,
-   "price_myr": 99,
+   "price_myr": 199,
    "status": "在售",
    "image": "img/earbuds/honor-choice-earbuds-x7e.png",
-   "price_note": "",
+   "price_note": "HONOR 官网现价 RM199（此前 RM99），目前缺货",
    "specs": {
     "driver": "双磁动圈单元, 12.4mm",
     "codecs": "AAC, SBC",
@@ -20447,7 +20453,8 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_date": "2026-11-27"
   },
   {
    "id": "honor-choice-headphones-pro",
@@ -20505,10 +20512,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds 6i",
    "launch_my": null,
-   "price_myr": 199,
+   "price_myr": 399,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-6i.png",
-   "price_note": "",
+   "price_note": "华为官网标价 RM399（此前 RM199），目前缺货",
    "specs": {
     "weight_total_g": 44.8,
     "driver": "11mm",
@@ -20526,7 +20533,8 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_date": "2026-11-27"
   },
   {
    "id": "huawei-freebuds-7i",
@@ -23850,10 +23858,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11",
    "launch_my": "2026-03",
-   "price_myr": 139,
+   "price_myr": 189,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM189（此前 RM139）",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -23877,7 +23885,8 @@ window.RADAR_DATA = {
     "脉搏波心律失常分析"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_date": "2026-11-27"
   },
   {
    "id": "huawei-band-11-pro",
@@ -23885,10 +23894,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11 Pro",
    "launch_my": "2026-03",
-   "price_myr": 229,
+   "price_myr": 269,
    "status": "在售",
    "image": "img/watch/huawei-band-11-pro.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM269（此前 RM229）",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -23907,7 +23916,8 @@ window.RADAR_DATA = {
     "心率"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_date": "2026-11-27"
   },
   {
    "id": "xiaomi-watch-5",
@@ -26377,20 +26387,19 @@ window.RADAR_DATA = {
    "category": "phone",
    "brand": "Xiaomi",
    "model": "Xiaomi 18 Pro",
-   "launch_my": "2026-11-18",
-   "price_myr": 3999,
-   "status": "预购",
+   "launch_my": "2026-11-27",
+   "price_myr": 4299,
+   "status": "在售",
    "image": "img/phone/xiaomi-18-pro.png",
-   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM4,799（12+256GB） / RM5,299（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 12+256GB 目前显示「到货通知」，12+512GB 可下单",
+   "price_note": "11 月 27 日起正式开卖；mi.com 现价 RM4,299（12+256GB）/ RM4,999（12+512GB），原价 RM4,799 / RM5,299，优惠结束日期未公布；部分颜色缺货",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 3999,
+     "price_myr": 4299,
      "price_old": 4799,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-26"
+     "price_date": "2026-11-27"
     },
     {
      "label": "12+512GB",
@@ -26398,8 +26407,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 4999,
      "price_old": 5299,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-26"
+     "price_date": "2026-11-27"
     }
    ],
    "specs": {
@@ -26463,11 +26471,11 @@ window.RADAR_DATA = {
    "category": "phone",
    "brand": "Xiaomi",
    "model": "Xiaomi 18 Pro Max",
-   "launch_my": "2026-11-18",
+   "launch_my": "2026-11-27",
    "price_myr": 5499,
-   "status": "预购",
+   "status": "在售",
    "image": "img/phone/xiaomi-18-pro-max.png",
-   "price_note": "预购优惠价至 11 月 26 日，之后恢复 RM5,999（12+256GB） / RM6,499（12+512GB）；mi.com、小米之家及官方 Shopee / Lazada / TikTok Shop；mi.com 两个版本现均可下单",
+   "price_note": "11 月 27 日起正式开卖；mi.com 现价 RM5,499（12+256GB）/ RM5,999（12+512GB），原价 RM5,999 / RM6,499，优惠结束日期未公布；12+512GB 目前缺货",
    "variants": [
     {
      "label": "12+256GB",
@@ -26475,8 +26483,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 5499,
      "price_old": 5999,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-26"
+     "price_date": "2026-11-27"
     },
     {
      "label": "12+512GB",
@@ -26484,8 +26491,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5999,
      "price_old": 6499,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-26"
+     "price_date": "2026-11-27"
     }
    ],
    "specs": {
@@ -27137,10 +27143,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Tab Plus Gen 2",
    "launch_my": "2026-06",
-   "price_myr": 1929,
+   "price_myr": 1829,
    "status": "在售",
    "image": "img/tablet/lenovo-tab-plus-gen2.png",
-   "price_note": "联想官网黑五价 RM1,929（标价 RM2,299，附带肩带收纳包）；截止日期未公布",
+   "price_note": "联想官网现价 RM1,829（此前 RM1,929，标价 RM2,299，附带肩带收纳包）；截止日期未公布",
    "specs": {
     "display_size_in": 12.1,
     "display_type": "LCD · Dolby Vision · HDR10",
@@ -27175,10 +27181,128 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_old": 2299
+   "price_old": 2299,
+   "price_date": "2026-11-27"
   }
  ],
  "news": [
+  {
+   "id": "2026-11-27-xiaomi-18-pro-open-sale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-27",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-18-pro/buy/",
+   "title": "小米 18 Pro / 18 Pro Max 今日正式开卖，18 Pro 起价 RM4,299",
+   "summary": "预购期结束后，小米 18 Pro 系列于 11 月 27 日在马来西亚开卖：mi.com 18 Pro 12+256GB 现价 RM4,299（原价 RM4,799），12+512GB RM4,999；18 Pro Max RM5,499 / RM5,999，优惠结束日期未公布。",
+   "device_ids": [
+    "xiaomi-18-pro",
+    "xiaomi-18-pro-max"
+   ]
+  },
+  {
+   "id": "2026-11-27-poco-x8s-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-27",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/poco-x8s/buy/",
+   "title": "POCO X8s 官网价格调整为 RM1,599 起",
+   "summary": "mi.com 上 POCO X8s 8+256GB 由 RM1,399 调至 RM1,599，12+512GB 由 RM1,699 调至 RM1,799；多数颜色目前缺货。",
+   "device_ids": [
+    "poco-x8s"
+   ]
+  },
+  {
+   "id": "2026-11-27-samsung-a27-256gb-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-27",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a27-5g-blue-256gb-sm-a276bzbhxme/",
+   "title": "三星官网上架 Galaxy A27 5G 8+256GB 版，售价 RM1,699",
+   "summary": "Samsung.com 马来西亚新增 Galaxy A27 5G 8+256GB 版本，三色均有货，售价 RM1,699；原 8+128GB 版目前缺货。未见官方发布消息。",
+   "device_ids": [
+    "samsung-galaxy-a27-5g"
+   ]
+  },
+  {
+   "id": "2026-11-27-vivo-iqoo-price-changes-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-11-27",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/",
+   "title": "vivo 官网：iQOO Z11x 闪购价调整，vivo Y11d 恢复原价",
+   "summary": "vivo E-Store 上 iQOO Z11x 8+128GB 闪购价由 RM999 调为 RM1,399（至 11 月 30 日）；vivo Y11d 6+128GB 优惠结束，恢复 RM899。",
+   "device_ids": [
+    "iqoo-z11x-5g",
+    "vivo-y11d"
+   ]
+  },
+  {
+   "id": "2026-11-27-redmi-pad-2-pro-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-11-27",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/redmi-pad-2-pro/buy/",
+   "title": "Redmi Pad 2 Pro 8+256GB 优惠结束，恢复 RM1,599",
+   "summary": "mi.com 上 Redmi Pad 2 Pro 8+256GB（含键盘套装）由 RM1,399 恢复为 RM1,599；6+128GB 仍为 RM1,299。",
+   "device_ids": [
+    "redmi-pad-2-pro"
+   ]
+  },
+  {
+   "id": "2026-11-27-lenovo-tablets-price-cut-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "优惠",
+   "date": "2026-11-27",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想官网再降价：Tab Plus Gen 2 RM1,829、Legion Tab Gen 5 RM3,179",
+   "summary": "联想马来西亚官网 Lenovo Tab Plus Gen 2（附肩带收纳包）降至 RM1,829，Legion Tab Gen 5（含保护套与贴膜）降至 RM3,179，较此前再便宜 RM100；截止日期未公布。",
+   "device_ids": [
+    "lenovo-tab-plus-gen2",
+    "legion-tab-gen5"
+   ]
+  },
+  {
+   "id": "2026-11-27-huawei-wearables-price-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-11-27",
+   "source": "Huawei Store Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/band11-buy/",
+   "title": "华为官网 Band 11 / Band 11 Pro 价格调整",
+   "summary": "华为马来西亚官网 HUAWEI Band 11 现价 RM189、Band 11 Pro RM269；FreeBuds 6i 标价 RM399，目前缺货。",
+   "device_ids": [
+    "huawei-band-11",
+    "huawei-band-11-pro",
+    "huawei-freebuds-6i"
+   ]
+  },
+  {
+   "id": "2026-11-27-honor-earbuds-x7e-price-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-11-27",
+   "source": "HONOR Malaysia",
+   "url": "https://www.honor.com/my/honor-choice/earbuds-x7e/buy/",
+   "title": "HONOR CHOICE Earbuds X7e 官网价回到 RM199",
+   "summary": "HONOR 马来西亚官网 HONOR CHOICE Earbuds X7e 现标价 RM199（此前 RM99），目前缺货。",
+   "device_ids": [
+    "honor-choice-earbuds-x7e"
+   ]
+  },
   {
    "id": "2026-11-26-iqoo-16-series-prebook-my",
    "region": "MY",

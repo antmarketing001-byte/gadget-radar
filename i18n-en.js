@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "On 26 Nov mi.com still shows the offer price RM1,399 (8+256GB) / RM1,699 (12+512GB), regular RM1,899 / RM2,099; end date not stated; currently out of stock",
+   "price_note": "mi.com price RM1,599 (8+256GB) / RM1,799 (12+512GB), struck-through RM1,699 / RM1,899; most colours out of stock",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -1343,7 +1343,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com adds an 8+256GB version at RM1,699; the 8+128GB version is out of stock with no price shown"
   },
   "samsung-galaxy-z-fold8-ultra": {
    "features": [
@@ -1848,7 +1849,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store flash deal until 30 November: 8+128GB Silver RM999 (other colours RM1,269)"
+   "price_note": "vivo store flash price until 30 November: 8+128GB RM1,399 (regular RM1,499); 8+256GB RM1,299 (regular RM1,599)"
   },
   "oppo-a6c": {
    "features": [
@@ -4843,7 +4844,7 @@ window.RADAR_EN = {
    }
   },
   "legion-tab-gen5": {
-   "price_note": "Lenovo.com Black Friday price RM3,279 (list RM3,399, with folio case and film); end date not announced",
+   "price_note": "Lenovo.com price RM3,179 (was RM3,279; list RM3,399, with folio case and film); end date not announced",
    "ai_features": [
     "Lenovo AI Engine+: game audio boost, call noise reduction, scene-based touch tuning"
    ],
@@ -6675,7 +6676,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "Dual-magnet Driver, 12.4mm"
-   }
+   },
+   "price_note": "HONOR store price RM199 (was RM99), currently out of stock"
   },
   "honor-choice-headphones-pro": {
    "features": [
@@ -6694,7 +6696,8 @@ window.RADAR_EN = {
    "features": [
     "3 mics",
     "10-min charge: 4 Hour"
-   ]
+   ],
+   "price_note": "Huawei Store price RM399 (was RM199), currently out of stock"
   },
   "huawei-freebuds-7i": {
    "features": [
@@ -7944,7 +7947,8 @@ window.RADAR_EN = {
     "Heart Rate Variability (HRV).",
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
-   ]
+   ],
+   "price_note": "Huawei Store price RM189 (was RM139)"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -7955,7 +7959,8 @@ window.RADAR_EN = {
    "health": [
     "Sleep Mode",
     "Heart Rate"
-   ]
+   ],
+   "price_note": "Huawei Store price RM269 (was RM229)"
   },
   "xiaomi-watch-5": {
    "features": [
@@ -9129,7 +9134,7 @@ window.RADAR_EN = {
    "ai_features": []
   },
   "xiaomi-18-pro": {
-   "price_note": "Pre-order price until 26 November, then back to RM4,799 (12+256GB) / RM5,299 (12+512GB); mi.com, Xiaomi Stores and the official Shopee / Lazada / TikTok Shop stores; on mi.com the 12+256GB currently shows \"Notify me\" and the 12+512GB can be ordered",
+   "price_note": "On open sale from 27 November; mi.com price RM4,299 (12+256GB) / RM4,999 (12+512GB), regular RM4,799 / RM5,299, end of offer not announced; some colours out of stock",
    "features": [
     "2.7-inch AMOLED rear display (912×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9161,7 +9166,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-18-pro-max": {
-   "price_note": "Pre-order price until 26 November, then back to RM5,999 (12+256GB) / RM6,499 (12+512GB); mi.com, Xiaomi stores and official Shopee / Lazada / TikTok Shop; both versions can now be ordered on mi.com",
+   "price_note": "On open sale from 27 November; mi.com price RM5,499 (12+256GB) / RM5,999 (12+512GB), regular RM5,999 / RM6,499, end of offer not announced; 12+512GB currently out of stock",
    "features": [
     "2.9-inch AMOLED rear display (976×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9341,7 +9346,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-tab-plus-gen2": {
-   "price_note": "Lenovo.com Black Friday price RM1,929 (list RM2,299, with shoulder-strap sleeve); end date not announced",
+   "price_note": "Lenovo.com price RM1,829 (was RM1,929; list RM2,299, with shoulder-strap sleeve); end date not announced",
    "features": [
     "360° rotating kickstand",
     "Bluetooth speaker mode",
@@ -9844,6 +9849,38 @@ window.RADAR_EN = {
   "2026-11-26-oppo-reno16-f-128gb-my": {
    "title": "OPPO Reno16 F 5G adds an 8+128GB version at RM1,799",
    "summary": "The OPPO Store adds an 8+128GB Reno16 F 5G at RM1,799 (regular RM1,999); the Reno16 5G 12+512GB is now RM3,199 and the OPPO Pad SE LTE RM1,199."
+  },
+  "2026-11-27-xiaomi-18-pro-open-sale-my": {
+   "title": "Xiaomi 18 Pro / 18 Pro Max go on open sale today, 18 Pro from RM4,299",
+   "summary": "After pre-orders closed, the Xiaomi 18 Pro series went on sale in Malaysia on 27 November: on mi.com the 18 Pro 12+256GB is RM4,299 (regular RM4,799) and 12+512GB RM4,999; the 18 Pro Max is RM5,499 / RM5,999, with no end date given for the offer."
+  },
+  "2026-11-27-poco-x8s-price-my": {
+   "title": "POCO X8s now from RM1,599 on mi.com",
+   "summary": "On mi.com the POCO X8s 8+256GB moved from RM1,399 to RM1,599 and the 12+512GB from RM1,699 to RM1,799; most colours are out of stock."
+  },
+  "2026-11-27-samsung-a27-256gb-my": {
+   "title": "Samsung.com lists Galaxy A27 5G 8+256GB at RM1,699",
+   "summary": "Samsung.com Malaysia now sells an 8+256GB Galaxy A27 5G in three colours at RM1,699; the 8+128GB version is out of stock. No official announcement was seen."
+  },
+  "2026-11-27-vivo-iqoo-price-changes-my": {
+   "title": "vivo store: iQOO Z11x flash price changes, vivo Y11d back to regular price",
+   "summary": "On the vivo E-Store the iQOO Z11x 8+128GB flash price changed from RM999 to RM1,399 (until 30 November); the vivo Y11d 6+128GB offer ended and it is back to RM899."
+  },
+  "2026-11-27-redmi-pad-2-pro-price-my": {
+   "title": "Redmi Pad 2 Pro 8+256GB back to RM1,599",
+   "summary": "On mi.com the Redmi Pad 2 Pro 8+256GB (keyboard bundle) is back to RM1,599 from RM1,399; the 6+128GB stays at RM1,299."
+  },
+  "2026-11-27-lenovo-tablets-price-cut-my": {
+   "title": "Lenovo.com cuts prices again: Tab Plus Gen 2 RM1,829, Legion Tab Gen 5 RM3,179",
+   "summary": "Lenovo Malaysia's store now sells the Lenovo Tab Plus Gen 2 (with sleeve) at RM1,829 and the Legion Tab Gen 5 (with folio case and film) at RM3,179, RM100 less than before; no end date given."
+  },
+  "2026-11-27-huawei-wearables-price-my": {
+   "title": "Huawei Store updates Band 11 / Band 11 Pro prices",
+   "summary": "Huawei Malaysia's store now lists the HUAWEI Band 11 at RM189 and the Band 11 Pro at RM269; the FreeBuds 6i is listed at RM399 and is out of stock."
+  },
+  "2026-11-27-honor-earbuds-x7e-price-my": {
+   "title": "HONOR CHOICE Earbuds X7e back to RM199 on the HONOR store",
+   "summary": "The HONOR Malaysia store now lists the HONOR CHOICE Earbuds X7e at RM199 (was RM99); it is currently out of stock."
   }
  }
 };
