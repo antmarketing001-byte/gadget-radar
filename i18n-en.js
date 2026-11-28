@@ -1850,7 +1850,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo store flash price until 30 November: 8+128GB RM1,399 (regular RM1,499); 8+256GB RM1,299 (regular RM1,599)"
+   "price_note": "vivo E-Store: 8+128GB flash price RM1,399 (regular RM1,499, until 30 Nov); 8+256GB RM1,299 (struck-through RM1,599, no countdown, currently out of stock in both colours)"
   },
   "oppo-a6c": {
    "features": [

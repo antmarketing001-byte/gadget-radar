@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-28T12:12:00+08:00",
+ "updated": "2026-11-28T12:14:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -5755,13 +5755,13 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网闪购价至 11 月 30 日：8+128GB RM1,399（原价 RM1,499）；8+256GB RM1,299（原价 RM1,599）",
+   "price_note": "vivo 官网：8+128GB 限时快闪价 RM1,399（原价 RM1,499，至 11 月 30 日）；8+256GB 现价 RM1,299（划线价 RM1,599，无倒计时，目前两种颜色均缺货）",
    "variants": [
     {
      "label": "8+128GB",
      "price_myr": 1399,
      "price_old": 1499,
-     "price_date": "2026-11-27",
+     "price_date": "2026-11-28",
      "ram_gb": 8,
      "storage_gb": 128,
      "promo_until": "2026-11-30"
@@ -5770,7 +5770,7 @@ window.RADAR_DATA = {
      "label": "8+256GB",
      "price_myr": 1299,
      "price_old": 1599,
-     "price_date": "2026-11-15",
+     "price_date": "2026-11-28",
      "ram_gb": 8,
      "storage_gb": 256
     }
