@@ -1184,7 +1184,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,599"
   },
   "oppo-reno16-5g": {
    "features": [
@@ -2010,7 +2011,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM2,199"
   },
   "honor-500-smart-5g": {
    "features": [
@@ -3378,7 +3380,7 @@ window.RADAR_EN = {
    }
   },
   "nothing-phone-3": {
-   "price_note": "12GB+256GB RM2,599 · 16GB+512GB RM2,999 (cut on 25 Sept 2026 from RM2,999 / RM3,499)",
+   "price_note": "12+256GB RM2,399 / 16+512GB RM2,799 (regular RM2,599 / RM2,999), Nothing.tech Black Friday price, no end date shown",
    "features": [
     "Glyph Matrix rear display",
     "Glyph Toys",
@@ -3758,7 +3760,8 @@ window.RADAR_EN = {
     "dimming": "PWM 90 Hz · DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,499"
   },
   "nothing-phone-3a-lite": {
    "features": [
@@ -3778,7 +3781,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "speakers": "Single speaker"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,199"
   },
   "nothing-phone-3a-pro": {
    "features": [
@@ -4833,7 +4837,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "Lenovo.com Black Friday price RM3,699 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
+   "price_note": "Lenovo.com now RM3,599 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -5426,7 +5430,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
-   }
+   },
+   "price_note": "Huawei Store now RM1,299 (struck-through RM1,599, keyboard included), no end date shown"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5447,7 +5452,8 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
-   }
+   },
+   "price_note": "Huawei Store now RM1,599 (struck-through RM1,899, keyboard included), no end date shown"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -6124,7 +6130,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10mm Dynamic Driver Unit, 20 Hz - 20 kHz"
    },
-   "price_note": "Introductory price RM159, official retail price RM249 (end date not announced)"
+   "price_note": "Huawei Store now RM154 (official retail price RM249, end date not announced)"
   },
   "nothing-headphone-1-pro": {
    "features": [
@@ -6136,7 +6142,8 @@ window.RADAR_EN = {
     "24-bit/192 kHz",
     "Hi-Res AUX",
     "10-min charge: 4 Hour"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,499"
   },
   "huawei-freebuds-neo": {
    "features": [
@@ -6156,7 +6163,8 @@ window.RADAR_EN = {
     "LDAC Hi-Res",
     "LED",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM399"
   },
   "oppo-enco-buds3s": {
    "features": [
@@ -6429,7 +6437,8 @@ window.RADAR_EN = {
    "specs": {
     "driver": "40mm, RF 20 Hz 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC HI-RES"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM699"
   },
   "oppo-enco-clip2-open-earbuds": {
    "features": [
@@ -6590,7 +6599,8 @@ window.RADAR_EN = {
     "Super Mic calls (3 mics per bud + bone conduction)",
     "Up to 45dB real-time adaptive ANC",
     "10-minute charge for 10 hours"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM759"
   },
   "airpods-pro-3": {
    "specs": {
@@ -6802,7 +6812,8 @@ window.RADAR_EN = {
    "features": [
     "3 mics",
     "10-min charge: 4 Hour"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM299"
   },
   "nothing-cmf-buds-2-plus": {
    "features": [
@@ -6831,7 +6842,8 @@ window.RADAR_EN = {
     "GOOGLE FAST PAIR AND MICROSOFT SWIFT PAIR",
     "LOW LATENCY FOR RESPONSIVE USER EXPERIENCE",
     "LED"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM429"
   },
   "nothing-ear": {
    "features": [
@@ -6855,7 +6867,8 @@ window.RADAR_EN = {
    "features": [
     "3-Mic mic",
     "10-min charge: 10 Hour"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,099"
   },
   "nubia-liveclip": {
    "features": [
@@ -7021,7 +7034,8 @@ window.RADAR_EN = {
     "AI Face to Face Translator",
     "Seamless switching across 3 devices",
     "Find My Earbuds"
-   ]
+   ],
+   "price_note": "Launched in Malaysia in April 2026 with the realme 16 Pro series as an online exclusive at RM199; the Buy Now button on realme.com links to the official Shopee / Lazada / TikTok Shop"
   },
   "redmagic-cyberbuds-dao-tws": {
    "features": [
@@ -7308,7 +7322,7 @@ window.RADAR_EN = {
    ]
   },
   "huawei-watch-6-pro": {
-   "price_note": "Ceramic / Space Edition from RM2,699; per-size prices not yet verified",
+   "price_note": "43mm Ceramic Edition and 46mm Space Edition are both RM2,699 on the Huawei Store",
    "features": [
     "Speaker: Supported",
     "Microphone supported",
@@ -7696,7 +7710,8 @@ window.RADAR_EN = {
    "health": [
     "Emotion",
     "Heart Rate"
-   ]
+   ],
+   "price_note": "Huawei Store now RM1,299 (previously RM1,599)"
   },
   "vivo-watch-gt-2": {
    "features": [
@@ -8009,7 +8024,8 @@ window.RADAR_EN = {
    ],
    "ai_features": [
     "ChatGPT voice assistant"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM419"
   },
   "huawei-watch-gt6-pro": {
    "specs": {
@@ -8188,7 +8204,8 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode",
     "Blood Oxygen"
-   ]
+   ],
+   "price_note": "Huawei Store now RM499 (fluoroelastomer strap; nylon strap RM599)"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8336,7 +8353,8 @@ window.RADAR_EN = {
     "Blood Oxygen",
     "Sleep Mode",
     "Stress Mode"
-   ]
+   ],
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM339"
   },
   "oneplus-watch-lite": {
    "features": [
@@ -8941,7 +8959,7 @@ window.RADAR_EN = {
    }
   },
   "vivo-v80-5g": {
-   "price_note": "Pre-orders 19–27 November: RM2,399 / RM2,699 / RM3,299 on the official store (regular RM2,599 / RM2,899 / RM3,499), plus an RM200 rebate, gift set and 2 years of vivo Care (worth up to RM2,042); vivo E-Store and official Shopee / Lazada / TikTok Shop",
+   "price_note": "Pre-orders have ended; on open sale on the vivo E-Store from 28 Nov at RM2,499 / RM2,799 / RM3,399 (struck-through RM2,599 / RM2,899 / RM3,499), no end date shown",
    "features": [
     "3D Stellar Design (Starwish Purple)",
     "50MP ZEISS OIS main camera (LYTIA 700V)",
@@ -9014,7 +9032,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "10.8mm dual-magnet dynamic driver"
-   }
+   },
+   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM359"
   },
   "realme-16-pro-5g-harry-potter-edition": {
    "features": [
@@ -9318,7 +9337,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-yoga-tab-gen2": {
-   "price_note": "Lenovo.com Black Friday price RM2,659 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
+   "price_note": "Lenovo.com now RM2,559 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
    "features": [
     "Detachable 2-in-1 keyboard",
     "microSD up to 2TB",
@@ -9495,6 +9514,37 @@ window.RADAR_EN = {
   },
   "iqoo-16s": {
    "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian price and specs not announced yet; no official announcement seen"
+  },
+  "oppo-watch-5": {
+   "price_note": "Blind pre-orders open in Malaysia: RM50 deposit with a free Pingu tumbler (worth RM159) and an RM50 rebate, until 4 December; Malaysian price not announced yet",
+   "specs": {
+    "gps": "Bluetooth 5.2, Beidou, GPS, Galileo, GLONASS, QZSS"
+   },
+   "features": [
+    "Aluminium alloy case and bezel",
+    "GG5 glass",
+    "Fluororubber strap + stainless steel buckle",
+    "Bluetooth answering",
+    "Bluetooth dialing",
+    "Bluetooth calling",
+    "NFC",
+    "400+ watch faces",
+    "Fluid Cloud",
+    "Camera Remote",
+    "ColorOS Watch 17"
+   ],
+   "health": [
+    "Sleep tracking and sleep score",
+    "Sleep respiratory rate",
+    "Heart rate monitoring with high/low alerts",
+    "All-day SpO₂ tracking with low SpO₂ alerts",
+    "Breathing exercises",
+    "Cycle Tracker",
+    "Wrist temperature",
+    "UltraBurn Mode",
+    "100+ sports modes",
+    "Running coach guidance"
+   ]
   }
  },
  "news": {
@@ -9881,6 +9931,30 @@ window.RADAR_EN = {
   "2026-11-27-honor-earbuds-x7e-price-my": {
    "title": "HONOR CHOICE Earbuds X7e back to RM199 on the HONOR store",
    "summary": "The HONOR Malaysia store now lists the HONOR CHOICE Earbuds X7e at RM199 (was RM99); it is currently out of stock."
+  },
+  "2026-11-28-vivo-v80-open-sale-my": {
+   "title": "vivo V80 pre-orders end, on sale on the Malaysian E-Store from RM2,499",
+   "summary": "From 28 November the vivo V80 5G is on open sale on the vivo E-Store: 8+128GB RM2,499, 8+256GB RM2,799 and 8+512GB RM3,399 (struck-through RM2,599 / RM2,899 / RM3,499), RM100 more than the pre-order prices."
+  },
+  "2026-11-28-oppo-watch-5-prebook-my": {
+   "title": "OPPO Watch 5 coming to Malaysia, RM50 blind pre-orders open",
+   "summary": "The OPPO Watch 5 (1.85-inch AMOLED, IP69, up to 10 days of battery) has no Malaysian price yet; an RM50 blind pre-order deposit is open with a free Pingu tumbler and an RM50 rebate until 4 December."
+  },
+  "2026-11-28-nothing-black-friday-my": {
+   "title": "Nothing Malaysia Black Friday: Phone (4a) RM1,999, Phone (3) from RM2,399",
+   "summary": "Black Friday prices on nothing.tech: Phone (4a) RM1,999, Phone (4b) RM1,449, Phone (3) from RM2,399, Headphone (1) RM899, Ear (3) RM629, CMF Buds 2 RM149 and more; no end date is shown."
+  },
+  "2026-11-28-huawei-matepad-11-5-price-my": {
+   "title": "Huawei MatePad 11.5 (2025) RM300 cheaper on the official store, from RM1,299",
+   "summary": "On the Huawei Store the MatePad 11.5 (2025) Standard 8+128GB is now RM1,299 (was RM1,599) and the PaperMatte 8+256GB RM1,599 (was RM1,899), both with keyboard; the Watch Kids X1 Pro is also down to RM1,299."
+  },
+  "2026-11-28-lenovo-yoga-tabs-price-my": {
+   "title": "Lenovo Yoga Tab bundles another RM100 cheaper on Lenovo.com",
+   "summary": "On Lenovo Malaysia's site the Yoga Tab Plus Gen 2 bundle is now RM3,599 (list RM3,999) and the Yoga Tab Gen 2 bundle RM2,559 (list RM2,899), both RM100 lower than last week."
+  },
+  "2026-11-27-galaxy-s27-cases-video": {
+   "title": "Hands-on video of Galaxy S27 series cases appears",
+   "summary": "Case maker Thinborne posted a video on X of what may be its cases for the Galaxy S27 series, matching renders that leaked in August; the series is expected early next year."
   }
  }
 };

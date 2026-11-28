@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-27T14:39:00+08:00",
+ "updated": "2026-11-28T12:12:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -4039,16 +4039,16 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Phone (4b)",
    "launch_my": "2026-07",
-   "price_myr": 1499,
+   "price_myr": 1449,
    "status": "在售",
    "image": "img/phone/nothing-phone-4b.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,599",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1499,
+     "price_myr": 1449,
      "price_old": 1599,
-     "price_date": "2026-09-21",
+     "price_date": "2026-11-28",
      "ram_gb": 8,
      "storage_gb": 128
     }
@@ -4085,7 +4085,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/phone/nothing-phone-4b"
+    "https://nanoreview.net/en/phone/nothing-phone-4b",
+    "https://my.nothing.tech/collections/sale"
    ]
   },
   {
@@ -6322,17 +6323,18 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Phone (4a)",
    "launch_my": "2026-04-04",
-   "price_myr": 2199,
+   "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/nothing-phone-4a.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM2,199",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2199,
-     "price_date": "2026-09-14",
+     "price_myr": 1999,
+     "price_date": "2026-11-28",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 2199
     }
    ],
    "specs": {
@@ -6372,7 +6374,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.lowyat.net/2026/388060/nothing-phone-4a-series-malaysia/",
     "https://my.priceshop.com/en/news/nothing-phone-4a-snapdragon-7s-gen-4-midranger-with-glyph-bar-priced-at-rm1999",
-    "https://nanoreview.net/en/phone/nothing-phone-4a"
+    "https://nanoreview.net/en/phone/nothing-phone-4a",
+    "https://my.nothing.tech/collections/sale"
    ]
   },
   {
@@ -10399,23 +10402,25 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Phone (3)",
    "launch_my": "2025-07",
-   "price_myr": 2599,
+   "price_myr": 2399,
    "status": "在售",
-   "price_note": "12GB+256GB RM2,599 · 16GB+512GB RM2,999（2026 年 9 月 25 日起降价，原价 RM2,999 / RM3,499）",
+   "price_note": "12+256GB RM2,399 / 16+512GB RM2,799（原价 RM2,599 / RM2,999），Nothing 官网黑色星期五优惠价，截止日期未注明",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2599,
-     "price_old": 2999,
+     "price_myr": 2399,
+     "price_old": 2599,
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_date": "2026-11-28"
     },
     {
      "label": "16+512GB",
-     "price_myr": 2999,
-     "price_old": 3499,
+     "price_myr": 2799,
+     "price_old": 2999,
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_date": "2026-11-28"
     }
    ],
    "specs": {
@@ -10459,7 +10464,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://soyacincau.com/2026/09/25/nothing-phone-3-malaysia-price-cut/",
     "https://productnation.co/my/31968/nothing-phone-3-new-price-malaysia-HTw9/",
-    "https://nanoreview.net/en/phone/nothing-phone-3"
+    "https://nanoreview.net/en/phone/nothing-phone-3",
+    "https://my.nothing.tech/collections/sale"
    ],
    "image": "img/phone/nothing-phone-3.png"
   },
@@ -11465,16 +11471,16 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Phone (3a)",
    "launch_my": null,
-   "price_myr": 1499,
+   "price_myr": 1349,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,499",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1499,
-     "price_old": 1699,
-     "price_date": "2026-07-06",
+     "price_myr": 1349,
+     "price_old": 1499,
+     "price_date": "2026-11-28",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -11511,7 +11517,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/phone/nothing-phone-3a"
+    "https://nanoreview.net/en/phone/nothing-phone-3a",
+    "https://my.nothing.tech/collections/sale"
    ]
   },
   {
@@ -11520,17 +11527,18 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Phone (3a) Lite",
    "launch_my": null,
-   "price_myr": 1199,
+   "price_myr": 1070,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a-lite.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,199",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1199,
-     "price_date": "2026-05-04",
+     "price_myr": 1070,
+     "price_date": "2026-11-28",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1199
     }
    ],
    "specs": {
@@ -11571,7 +11579,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/phone/nothing-phone-3a-lite"
+    "https://nanoreview.net/en/phone/nothing-phone-3a-lite",
+    "https://my.nothing.tech/collections/sale"
    ]
   },
   {
@@ -14519,9 +14528,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Plus Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 3699,
+   "price_myr": 3599,
    "status": "在售",
-   "price_note": "联想官网黑五价 RM3,699（标价 RM3,999，含翻盖键盘与 Tab Pen Pro 2）；截止日期未公布",
+   "price_note": "联想官网现价 RM3,599（标价 RM3,999，含翻盖键盘与 Tab Pen Pro 2）；截止日期未公布",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro",
@@ -15238,12 +15247,12 @@ window.RADAR_DATA = {
    "price_note": "",
    "variants": [
     {
-     "label": "12+256GB",
+     "label": "12+512GB",
      "price_myr": 4999,
      "price_old": 5999,
-     "price_date": "2026-10-05",
+     "price_date": "2026-11-28",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -16516,16 +16525,16 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025",
    "launch_my": null,
-   "price_myr": 1599,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM1,299（划线价 RM1,599，含键盘），优惠截止日期未注明",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1599,
-     "price_old": 1798,
-     "price_date": "2026-09-14",
+     "price_myr": 1299,
+     "price_old": 1599,
+     "price_date": "2026-11-28",
      "ram_gb": 8,
      "storage_gb": 128
     }
@@ -16577,16 +16586,16 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025 PaperMatte Edition",
    "launch_my": null,
-   "price_myr": 1899,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM1,599（划线价 RM1,899，含键盘），优惠截止日期未注明",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1899,
-     "price_old": 2098,
-     "price_date": "2026-09-14",
+     "price_myr": 1599,
+     "price_old": 1899,
+     "price_date": "2026-11-28",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -16698,22 +16707,18 @@ window.RADAR_DATA = {
    "price_note": "",
    "variants": [
     {
-     "label": "8+128GB · LTE",
+     "label": "4+128GB · Wi-Fi",
      "price_myr": 999,
-     "price_date": "2026-10-12",
-     "ram_gb": 8,
-     "storage_gb": 128,
-     "specs": {
-      "display_type": "IPS",
-      "cellular": true
-     }
+     "price_old": 1099,
+     "price_date": "2026-11-28",
+     "ram_gb": 4,
+     "storage_gb": 128
     },
     {
-     "label": "4+128GB",
-     "price_myr": 1049,
-     "price_old": 1099,
-     "price_date": "2026-10-12",
-     "ram_gb": 4,
+     "label": "8+128GB · Wi-Fi",
+     "price_myr": 1199,
+     "price_date": "2026-11-28",
+     "ram_gb": 8,
      "storage_gb": 128
     }
    ],
@@ -18718,10 +18723,10 @@ window.RADAR_DATA = {
    "price_note": "",
    "variants": [
     {
-     "label": "6+128GB",
+     "label": "8+128GB",
      "price_myr": 1299,
      "price_date": "2026-08-03",
-     "ram_gb": 6,
+     "ram_gb": 8,
      "storage_gb": 128
     },
     {
@@ -19157,10 +19162,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds SE 5 Max",
    "launch_my": "2026-11-03",
-   "price_myr": 159,
+   "price_myr": 154,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-5-max.png",
-   "price_note": "首发优惠价 RM159，官方原价 RM249（截止日期未公布）",
+   "price_note": "华为官网现价 RM154（官方原价 RM249，截止日期未公布）",
    "specs": {
     "driver": "10mm 动圈单元, 20 Hz - 20 kHz",
     "codecs": "LDAC, AAC, SBC, mSBC, Certified Hi-Res Audio Wireless",
@@ -19197,10 +19202,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Headphone (1) Pro",
    "launch_my": "2026-10",
-   "price_myr": 1499,
+   "price_myr": 1399,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-1-pro.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,499",
    "specs": {
     "driver": "40mm, 13 × 8 mm, 3.2 × 6.0 × 1.15 mm, 20 Hz - 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LC3",
@@ -19225,7 +19230,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 1499,
+   "price_date": "2026-11-28"
   },
   {
    "id": "huawei-freebuds-neo",
@@ -19263,10 +19272,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Ear (3a)",
    "launch_my": "2026-09",
-   "price_myr": 399,
+   "price_myr": 339,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3a.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM399",
    "specs": {
     "driver": "12mm, 20 Hz - 40000 Hz, PMI+TPU",
     "codecs": "LDAC, SBC, AAC",
@@ -19290,7 +19299,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 399,
+   "price_date": "2026-11-28"
   },
   {
    "id": "oppo-enco-buds3s",
@@ -19838,10 +19851,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Headphone (a)",
    "launch_my": "2026-04",
-   "price_myr": 699,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-a.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM699",
    "specs": {
     "driver": "40mm, RF 20 Hz 到 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC 與 HI-RES 認證",
@@ -19867,7 +19880,11 @@ window.RADAR_DATA = {
     "10-min charge: 充電 5 分鐘，可播放 8 小時"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 699,
+   "price_date": "2026-11-28"
   },
   {
    "id": "oppo-enco-clip2-open-earbuds",
@@ -20220,10 +20237,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Ear (3)",
    "launch_my": "2025-10-06",
-   "price_myr": 759,
+   "price_myr": 629,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM759",
    "specs": {
     "anc": true,
     "driver": "12mm 动圈",
@@ -20246,8 +20263,11 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://soyacincau.com/2025/09/19/nothing-ear-3-launched-rm-759-in-malaysia-features-super-mic-45db-anc-and-longer-battery-life/",
-    "https://productnation.co/my/31143/nothing-ear-3-launch-RM759-release-malaysia"
-   ]
+    "https://productnation.co/my/31143/nothing-ear-3-launch-RM759-release-malaysia",
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 759,
+   "price_date": "2026-11-28"
   },
   {
    "id": "airpods-pro-3",
@@ -20849,10 +20869,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Buds 2",
    "launch_my": null,
-   "price_myr": 299,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-buds-2.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM299",
    "specs": {
     "weight_total_g": 50.5,
     "driver": "11mm",
@@ -20870,7 +20890,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 299,
+   "price_date": "2026-11-28"
   },
   {
    "id": "nothing-cmf-buds-2-plus",
@@ -20970,10 +20994,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Headphone Pro",
    "launch_my": null,
-   "price_myr": 429,
+   "price_myr": 359,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-headphone-pro.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM429",
    "specs": {
     "driver": "40mm, 20 Hz – 20 kHz",
     "codecs": "AAC、SBC、LDAC, Hi-Res",
@@ -20996,7 +21020,11 @@ window.RADAR_DATA = {
     "尋找我的耳機"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 429,
+   "price_date": "2026-11-28"
   },
   {
    "id": "nothing-ear",
@@ -21091,10 +21119,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "Headphone (1)",
    "launch_my": null,
-   "price_myr": 1099,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-1.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,099",
    "specs": {
     "weight_total_g": 329,
     "driver": "40mm",
@@ -21113,7 +21141,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 10 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 1099,
+   "price_date": "2026-11-28"
   },
   {
    "id": "nubia-liveclip",
@@ -21640,11 +21672,11 @@ window.RADAR_DATA = {
    "category": "earbuds",
    "brand": "realme",
    "model": "Buds T500 Pro",
-   "launch_my": null,
-   "price_myr": null,
-   "status": "即将上市",
+   "launch_my": "2026-04",
+   "price_myr": 199,
+   "status": "在售",
    "image": "img/earbuds/realme-buds-t500-pro.png",
-   "price_note": "",
+   "price_note": "2026 年 4 月随 realme 16 Pro 系列在大马推出，网上独家，首发价 RM199；realme 官网「Buy Now」跳转官方 Shopee / Lazada / TikTok Shop",
    "specs": {
     "driver": "12.4mm",
     "codecs": "Hi-Res Audio with LHDC 5.0, Up to 1000kbps Full-Bandwidth Transmission",
@@ -21666,7 +21698,9 @@ window.RADAR_DATA = {
     "查找我的耳机"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lowyat.net/2026/388609/realme-buds-t500-pro-buds-air-8-from-rm199/"
+   ]
   },
   {
    "id": "redmagic-cyberbuds-dao-tws",
@@ -22580,16 +22614,16 @@ window.RADAR_DATA = {
    "variants": [
     {
      "label": "42mm",
-     "price_myr": null,
-     "price_date": "2026-11-03",
+     "price_myr": 1799,
+     "price_date": "2026-11-28",
      "specs": {
       "case_mm": 42
      }
     },
     {
      "label": "46mm",
-     "price_myr": null,
-     "price_date": "2026-11-03",
+     "price_myr": 1799,
+     "price_date": "2026-11-28",
      "specs": {
       "case_mm": 46,
       "display_size_in": 1.5,
@@ -22658,20 +22692,20 @@ window.RADAR_DATA = {
    "launch_my": "2026-11-03",
    "price_myr": 2699,
    "status": "在售",
-   "price_note": "陶瓷版 / 太空版 RM2,699 起；各尺寸单独售价待核实",
+   "price_note": "43mm 陶瓷版与 46mm 太空版华为官网均为 RM2,699",
    "variants": [
     {
-     "label": "42mm",
-     "price_myr": null,
-     "price_date": "2026-11-03",
+     "label": "43mm",
+     "price_myr": 2699,
+     "price_date": "2026-11-28",
      "specs": {
-      "case_mm": 42
+      "case_mm": 43
      }
     },
     {
      "label": "46mm",
-     "price_myr": null,
-     "price_date": "2026-11-03",
+     "price_myr": 2699,
+     "price_date": "2026-11-28",
      "specs": {
       "case_mm": 46,
       "display_size_in": 1.5,
@@ -23390,10 +23424,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH KIDS X1 Pro",
    "launch_my": "2026-06",
-   "price_myr": 1599,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-kids-x1-pro.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM1,299（此前 RM1,599）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED",
@@ -23421,7 +23455,8 @@ window.RADAR_DATA = {
     "心率"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 1599
   },
   {
    "id": "vivo-watch-gt-2",
@@ -23973,10 +24008,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Watch 3 Pro",
    "launch_my": "2025-09-08",
-   "price_myr": 419,
+   "price_myr": 349,
    "status": "在售",
    "image": "img/watch/cmf-watch-3-pro.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM419",
    "specs": {
     "display_size_in": 1.43,
     "case_mm": null,
@@ -24009,8 +24044,11 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://soyacincau.com/2025/09/08/cmf-watch-3-pro-malaysia-price-specs-features/",
-    "https://www.lowyat.net/2025/365287/cmf-watch-3-pro-lands-in-malaysia/"
-   ]
+    "https://www.lowyat.net/2025/365287/cmf-watch-3-pro-lands-in-malaysia/",
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 419,
+   "price_date": "2026-11-28"
   },
   {
    "id": "huawei-watch-gt6-pro",
@@ -24368,10 +24406,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4",
    "launch_my": null,
-   "price_myr": 449,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM499（氟橡胶表带；尼龙表带 RM599）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24683,10 +24721,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Watch Pro 2",
    "launch_my": null,
-   "price_myr": 259,
+   "price_myr": 229,
    "status": "在售",
    "image": "img/watch/nothing-cmf-watch-pro-2.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM339",
    "specs": {
     "display_size_in": 1.32,
     "display_type": "AMOLED, 466x466",
@@ -24708,7 +24746,11 @@ window.RADAR_DATA = {
     "压力模式"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 339,
+   "price_date": "2026-11-28"
   },
   {
    "id": "oneplus-watch-lite",
@@ -26125,11 +26167,11 @@ window.RADAR_DATA = {
    "category": "phone",
    "brand": "vivo",
    "model": "V80 5G",
-   "launch_my": "2026-11",
-   "price_myr": 2399,
-   "status": "预购",
+   "launch_my": "2026-11-28",
+   "price_myr": 2499,
+   "status": "在售",
    "image": "img/phone/vivo-v80-5g.png",
-   "price_note": "11 月 19–27 日正式预购：官网预购价 RM2,399 / RM2,699 / RM3,299（原价 RM2,599 / RM2,899 / RM3,499），另享 RM200 回扣、礼品套装与 2 年 vivo Care 等（总值最高 RM2,042）；vivo 官网与官方 Shopee / Lazada / TikTok Shop",
+   "price_note": "预购期已结束，11 月 28 日起 vivo 官网现货开卖：RM2,499 / RM2,799 / RM3,399（划线价 RM2,599 / RM2,899 / RM3,499），优惠截止日期未注明",
    "specs": {
     "refresh_hz": 144,
     "tele_mp": 50,
@@ -26187,28 +26229,25 @@ window.RADAR_DATA = {
      "label": "8+128GB",
      "ram_gb": 8,
      "storage_gb": 128,
-     "price_myr": 2399,
+     "price_myr": 2499,
      "price_old": 2599,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-27"
+     "price_date": "2026-11-28"
     },
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_myr": 2699,
+     "price_myr": 2799,
      "price_old": 2899,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-27"
+     "price_date": "2026-11-28"
     },
     {
      "label": "8+512GB",
      "ram_gb": 8,
      "storage_gb": 512,
-     "price_myr": 3299,
+     "price_myr": 3399,
      "price_old": 3499,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-11-27"
+     "price_date": "2026-11-28"
     }
    ]
   },
@@ -26354,10 +26393,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Clip Pro",
    "launch_my": "2026-10-19",
-   "price_myr": 359,
+   "price_myr": 290,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-clip-pro.png",
-   "price_note": "",
+   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM359",
    "specs": {
     "anc": false,
     "driver": "10.8mm 双磁动圈单元",
@@ -26379,8 +26418,11 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://www.lowyat.net/2026/407735/cmf-clip-pro-buds-neo-malaysia/",
-    "https://technave.com/gadget/CMF-Clip-Pro-and-Buds-Neo-Malaysia-launch-starting-price-at-RM129-47667.html"
-   ]
+    "https://technave.com/gadget/CMF-Clip-Pro-and-Buds-Neo-Malaysia-launch-starting-price-at-RM129-47667.html",
+    "https://my.nothing.tech/collections/sale"
+   ],
+   "price_old": 359,
+   "price_date": "2026-11-28"
   },
   {
    "id": "xiaomi-18-pro",
@@ -27046,10 +27088,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2659,
+   "price_myr": 2559,
    "status": "在售",
    "image": "img/tablet/lenovo-yoga-tab-gen2.png",
-   "price_note": "联想官网黑五价 RM2,659（标价 RM2,899，含二合一键盘套装与 Tab Pen Pro 2）；截止日期未公布",
+   "price_note": "联想官网现价 RM2,559（标价 RM2,899，含二合一键盘套装与 Tab Pen Pro 2）；截止日期未公布",
    "specs": {
     "display_size_in": 11,
     "display_type": "PureSight Pro",
@@ -27183,9 +27225,160 @@ window.RADAR_DATA = {
    ],
    "price_old": 2299,
    "price_date": "2026-11-27"
+  },
+  {
+   "id": "oppo-watch-5",
+   "category": "watch",
+   "brand": "OPPO",
+   "model": "Watch 5",
+   "launch_my": "2026-11",
+   "price_myr": null,
+   "status": "预购",
+   "image": "img/watch/oppo-watch-5.png",
+   "price_note": "大马盲订已开放：付 RM50 订金，送 Pingu 保温杯（价值 RM159）与 RM50 回扣，预订期至 12 月 4 日；马来西亚售价尚未公布",
+   "specs": {
+    "display_size_in": 1.85,
+    "display_type": "AMOLED, 390 × 450, 322 PPI",
+    "brightness_nits": 3000,
+    "storage_gb": 4,
+    "battery_mah": 351,
+    "battery_days": 10,
+    "water": "5ATM, IP69, IP69K",
+    "gps": "Bluetooth 5.2, Beidou, GPS, Galileo, GLONASS, QZSS",
+    "weight_g": 25,
+    "os": "ColorOS Watch 17",
+    "chipset": "BES2710IBP"
+   },
+   "features": [
+    "铝合金表壳与表圈",
+    "GG5 玻璃",
+    "氟橡胶表带 + 不锈钢表扣",
+    "蓝牙接听",
+    "蓝牙拨号",
+    "蓝牙通话",
+    "NFC",
+    "400+ 表盘",
+    "流体云",
+    "相机遥控",
+    "ColorOS Watch 17"
+   ],
+   "health": [
+    "睡眠追踪与睡眠评分",
+    "睡眠呼吸率",
+    "心率监测与高低心率提醒",
+    "全天血氧监测与低血氧提醒",
+    "呼吸训练",
+    "生理周期追踪",
+    "手腕温度",
+    "UltraBurn 燃脂模式",
+    "100+ 运动模式",
+    "跑步教练指导"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://www.oppo.com/en/accessories/watch-5/specs/",
+    "https://www.lowyat.net/2026/410548/oppo-watch-5-pre-orders-malaysia/",
+    "https://www.oppo.com/my/product/oppo-watch-5-deal-pack.P.P1101403"
+   ]
   }
  ],
  "news": [
+  {
+   "id": "2026-11-28-vivo-v80-open-sale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-28",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2768",
+   "title": "vivo V80 预购结束，大马官网开卖 RM2,499 起",
+   "summary": "vivo V80 5G 11 月 28 日起在 vivo 官网现货开卖：8+128GB RM2,499、8+256GB RM2,799、8+512GB RM3,399（划线价 RM2,599 / RM2,899 / RM3,499），比预购价各高 RM100。",
+   "device_ids": [
+    "vivo-v80-5g"
+   ]
+  },
+  {
+   "id": "2026-11-28-oppo-watch-5-prebook-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2026-11-28",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410548/oppo-watch-5-pre-orders-malaysia/",
+   "title": "OPPO Watch 5 即将登陆大马，RM50 盲订开放",
+   "summary": "OPPO Watch 5（1.85 吋 AMOLED、IP69、最长 10 天续航）大马售价尚未公布，现可付 RM50 订金盲订，送 Pingu 保温杯与 RM50 回扣，预订期至 12 月 4 日。",
+   "device_ids": [
+    "oppo-watch-5"
+   ]
+  },
+  {
+   "id": "2026-11-28-nothing-black-friday-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-11-28",
+   "source": "Nothing Malaysia",
+   "url": "https://my.nothing.tech/collections/sale",
+   "title": "Nothing 大马官网黑五优惠：Phone (4a) RM1,999、Phone (3) RM2,399 起",
+   "summary": "Nothing 官网黑色星期五降价：Phone (4a) RM1,999、Phone (4b) RM1,449、Phone (3) RM2,399 起、Headphone (1) RM899、Ear (3) RM629、CMF Buds 2 RM149 等，官网未注明截止日期。",
+   "device_ids": [
+    "nothing-phone-4a",
+    "nothing-phone-4b",
+    "nothing-phone-3",
+    "nothing-phone-3a",
+    "nothing-phone-3a-lite",
+    "nothing-headphone-1-pro",
+    "nothing-headphone-1",
+    "nothing-headphone-a",
+    "nothing-ear-3",
+    "nothing-ear-3a",
+    "nothing-cmf-buds-2",
+    "cmf-watch-3-pro"
+   ]
+  },
+  {
+   "id": "2026-11-28-huawei-matepad-11-5-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-11-28",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/tablets/matepad-11-5-2025-buy/",
+   "title": "华为 MatePad 11.5 (2025) 官网降价 RM300，RM1,299 起",
+   "summary": "华为官网 MatePad 11.5 (2025) 标准版 8+128GB 现价 RM1,299（原 RM1,599）、柔光版 8+256GB RM1,599（原 RM1,899），均含键盘；Watch Kids X1 Pro 也降至 RM1,299。",
+   "device_ids": [
+    "huawei-matepad-11-5-2025",
+    "huawei-matepad-11-5-2025-papermatte-edition",
+    "huawei-watch-kids-x1-pro"
+   ]
+  },
+  {
+   "id": "2026-11-28-lenovo-yoga-tabs-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-11-28",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想 Yoga Tab 系列官网再降 RM100",
+   "summary": "联想大马官网 Yoga Tab Plus Gen 2 套装现价 RM3,599（标价 RM3,999）、Yoga Tab Gen 2 套装 RM2,559（标价 RM2,899），均比上周再低 RM100。",
+   "device_ids": [
+    "yoga-tab-plus-gen2",
+    "lenovo-yoga-tab-gen2"
+   ]
+  },
+  {
+   "id": "2026-11-27-galaxy-s27-cases-video",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-11-27",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410501/hands-on-video-cases-samsung-galaxy-s27/",
+   "title": "Galaxy S27 系列保护壳上手视频曝光",
+   "summary": "配件品牌 Thinborne 在 X 上发布疑似 Galaxy S27 系列保护壳的实拍视频，外观与 8 月流出的渲染图一致；S27 系列预计明年初发布。",
+   "device_ids": []
+  },
   {
    "id": "2026-11-27-xiaomi-18-pro-open-sale-my",
    "region": "MY",
