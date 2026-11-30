@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-11-28T12:14:00+08:00",
+ "updated": "2026-11-30T09:53:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -735,7 +735,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-11",
    "price_myr": null,
    "status": "预购",
-   "price_note": "vivo 官网 E-Store 已开放 RM1 预订（iQOO 16 / 16s 系列），马来西亚售价与开卖日期尚未公布；E-Store 列出 12+256GB / 12+512GB / 16+512GB 三个版本",
+   "price_note": "vivo 官网 E-Store 已开放 RM1 预订（iQOO 16 / 16s 系列），12 月 8 日大马发布，马来西亚售价尚未公布；E-Store 列出 12+256GB / 12+512GB / 16+512GB 三个版本",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
@@ -808,7 +808,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-11",
    "price_myr": null,
    "status": "预购",
-   "price_note": "vivo 官网 E-Store 已开放 RM1 预订，列出 8+256GB / 12+256GB 两个版本（Vector Grey / Shadow Black），马来西亚售价与规格尚未公布；未见官方发布消息",
+   "price_note": "vivo 官网 E-Store 已开放 RM1 预订，列出 8+256GB / 12+256GB 两个版本（Vector Grey / Shadow Black）；12 月 8 日大马发布，马来西亚售价与规格尚未公布",
    "variants": [
     {
      "label": "8+256GB",
@@ -4639,23 +4639,25 @@ window.RADAR_DATA = {
    "price_myr": 6999,
    "status": "在售",
    "image": "img/phone/honor-magic-v6.png",
-   "price_note": "",
+   "price_note": "官网限时价至 11 月 30 日，之后恢复 RM7,699（16+512GB）/ RM8,899（16+1TB）",
    "variants": [
     {
      "label": "16+512GB",
      "price_myr": 6999,
-     "price_old": 10296,
-     "price_date": "2026-09-14",
+     "price_old": 7699,
+     "price_date": "2026-11-30",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "16+1TB",
      "price_myr": 8199,
-     "price_old": 11496,
-     "price_date": "2026-09-14",
+     "price_old": 8899,
+     "price_date": "2026-11-30",
      "ram_gb": 16,
-     "storage_gb": 1024
+     "storage_gb": 1024,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -6387,15 +6389,16 @@ window.RADAR_DATA = {
    "price_myr": 999,
    "status": "在售",
    "image": "img/phone/honor-500-smart-5g.png",
-   "price_note": "",
+   "price_note": "官网限时价 RM999 至 11 月 30 日，之后恢复 RM1,299",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 999,
      "price_old": 1299,
-     "price_date": "2026-09-14",
+     "price_date": "2026-11-30",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -9397,15 +9400,16 @@ window.RADAR_DATA = {
    "price_myr": 6688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM6,688 至 11 月 30 日，原价 RM8,688",
    "variants": [
     {
      "label": "16+512GB",
      "price_myr": 6688,
      "price_old": 8688,
-     "price_date": "2026-05-25",
+     "price_date": "2026-11-30",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -10850,15 +10854,16 @@ window.RADAR_DATA = {
    "price_myr": 4999,
    "status": "在售",
    "image": "img/phone/honor-magic-v5.png",
-   "price_note": "",
+   "price_note": "官网限时价 RM4,999 至 11 月 30 日，之后恢复 RM6,999",
    "variants": [
     {
      "label": "16+512GB",
      "price_myr": 4999,
-     "price_old": 9197,
-     "price_date": "2026-11-02",
+     "price_old": 6999,
+     "price_date": "2026-11-30",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -15484,15 +15489,16 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-s-2026.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价至 11 月 30 日，原价 RM2,199",
    "variants": [
     {
      "label": "12+256GB",
      "price_myr": 1999,
      "price_old": 2199,
-     "price_date": "2026-05-04",
+     "price_date": "2026-11-30",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -15541,15 +15547,16 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-mini-papermatte-edition.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM1,999 至 11 月 30 日，原价 RM2,399",
    "variants": [
     {
      "label": "12+256GB",
      "price_myr": 1999,
-     "price_old": 2798,
-     "price_date": "2026-09-14",
+     "price_old": 2399,
+     "price_date": "2026-11-30",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16329,26 +16336,28 @@ window.RADAR_DATA = {
    "price_myr": 1699,
    "status": "在售",
    "image": "img/tablet/honor-pad-10.png",
-   "price_note": "",
+   "price_note": "官网限时价至 11 月 30 日，之后恢复 RM1,999（Wi-Fi）/ RM2,199（5G）",
    "variants": [
     {
      "label": "8+256GB · Wi-Fi",
      "price_myr": 1699,
-     "price_old": 2697,
-     "price_date": "2026-11-02",
+     "price_old": 1999,
+     "price_date": "2026-11-30",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "8+256GB · 5G",
      "price_myr": 2099,
-     "price_old": 2897,
-     "price_date": "2026-09-14",
+     "price_old": 2199,
+     "price_date": "2026-11-30",
      "ram_gb": 8,
      "storage_gb": 256,
      "specs": {
       "cellular": true
-     }
+     },
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16458,7 +16467,7 @@ window.RADAR_DATA = {
    "price_myr": 1499,
    "status": "在售",
    "image": "img/tablet/honor-pad-x9a.png",
-   "price_note": "",
+   "price_note": "LTE 版官网限时价 RM1,499 至 11 月 30 日，之后恢复 RM1,699",
    "variants": [
     {
      "label": "8+128GB",
@@ -16470,14 +16479,15 @@ window.RADAR_DATA = {
     {
      "label": "8+256GB · LTE",
      "price_myr": 1499,
-     "price_old": 2297,
-     "price_date": "2026-09-14",
+     "price_old": 1699,
+     "price_date": "2026-11-30",
      "ram_gb": 8,
      "storage_gb": 256,
      "specs": {
       "weight_g": 475,
       "cellular": true
-     }
+     },
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16528,15 +16538,16 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网现价 RM1,299（划线价 RM1,599，含键盘），优惠截止日期未注明",
+   "price_note": "华为官网优惠价至 11 月 30 日，原价 RM1,599",
    "variants": [
     {
      "label": "8+128GB",
      "price_myr": 1299,
      "price_old": 1599,
-     "price_date": "2026-11-28",
+     "price_date": "2026-11-30",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16589,15 +16600,16 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网现价 RM1,599（划线价 RM1,899，含键盘），优惠截止日期未注明",
+   "price_note": "华为官网优惠价至 11 月 30 日，原价 RM1,899",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 1599,
      "price_old": 1899,
-     "price_date": "2026-11-28",
+     "price_date": "2026-11-30",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16650,15 +16662,16 @@ window.RADAR_DATA = {
    "price_myr": 2199,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-12-x-papermatte-edition.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价至 11 月 30 日，原价 RM2,499",
    "variants": [
     {
      "label": "12+256GB",
      "price_myr": 2199,
      "price_old": 2499,
-     "price_date": "2026-07-27",
+     "price_date": "2026-11-30",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -16704,22 +16717,25 @@ window.RADAR_DATA = {
    "price_myr": 999,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价至 11 月 30 日，之后恢复 RM1,099（4+128GB）/ RM1,299（8+128GB）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
      "price_myr": 999,
      "price_old": 1099,
-     "price_date": "2026-11-28",
+     "price_date": "2026-11-30",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-11-30"
     },
     {
      "label": "8+128GB · Wi-Fi",
      "price_myr": 1199,
-     "price_date": "2026-11-28",
+     "price_date": "2026-11-30",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 1299,
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -19005,7 +19021,7 @@ window.RADAR_DATA = {
    "price_myr": 49,
    "status": "在售",
    "image": "img/earbuds/honor-earbuds-x10-play.png",
-   "price_note": "官网限时减 RM10 至 11 月 30 日，原价 RM59；目前显示「到货通知」（缺货）",
+   "price_note": "官网限时减 RM10 至 11 月 30 日，原价 RM59；部分颜色已有货",
    "specs": {
     "driver": "13mm 强劲单元, 20 Hz - 20 kHz",
     "codecs": "AAC, SBC, HONOR Lab EQ Preset Optimization Configuration",
@@ -20168,7 +20184,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM699 至 11 月 30 日，原价 RM749",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20193,7 +20209,10 @@ window.RADAR_DATA = {
     "充电 10 分钟听 3 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 749,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -20565,7 +20584,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM299 至 11 月 30 日，原价 RM329",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -20592,7 +20611,10 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 329,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -20603,7 +20625,7 @@ window.RADAR_DATA = {
    "price_myr": 159,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-4-anc.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM159 至 11 月 30 日，原价 RM249",
    "specs": {
     "driver": "10mm, 20-20KHz",
     "codecs": "AAC, SBC, mSBC",
@@ -20617,7 +20639,10 @@ window.RADAR_DATA = {
     "充电 10 分钟听 4 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 249,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "huawei-freeclip",
@@ -20627,7 +20652,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 459,
    "status": "在售",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM459 至 11 月 30 日，原价 RM899",
    "specs": {
     "weight_total_g": 55.7,
     "driver": "10.8mm",
@@ -20642,7 +20667,10 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "image": "img/earbuds/huawei-freeclip.png"
+   "image": "img/earbuds/huawei-freeclip.png",
+   "price_old": 899,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "infinix-ai-buds",
@@ -23549,16 +23577,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Watch S5",
    "launch_my": "2026-06",
-   "price_myr": 719,
+   "price_myr": 659,
    "status": "在售",
    "image": "img/watch/xiaomi-watch-s5.png",
-   "price_note": "",
+   "price_note": "mi.com 现价：黑色 / 银色 RM659（划线 RM799）；陶瓷蓝 / 丛林绿 RM719（划线 RM899）",
    "variants": [
     {
      "label": "46mm",
-     "price_myr": 719,
-     "price_old": 899,
-     "price_date": "2026-11-19",
+     "price_myr": 659,
+     "price_old": 799,
+     "price_date": "2026-11-30",
      "specs": {
       "case_mm": 46
      }
@@ -23774,16 +23802,17 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM1,099 至 11 月 30 日，原价 RM1,499",
    "variants": [
     {
      "label": "43mm",
      "price_myr": 1099,
      "price_old": 1499,
-     "price_date": "2026-11-02",
+     "price_date": "2026-11-30",
      "specs": {
       "case_mm": 43
-     }
+     },
+     "promo_until": "2026-11-30"
     }
    ],
    "specs": {
@@ -24224,7 +24253,7 @@ window.RADAR_DATA = {
    "price_myr": 99,
    "status": "在售",
    "image": "img/watch/honor-band-10.png",
-   "price_note": "",
+   "price_note": "官网限时价 RM99 至 11 月 30 日，原价 RM199",
    "specs": {
     "display_size_in": 1.57,
     "display_type": "AMOLED, 256 x 402, 302PPI",
@@ -24247,7 +24276,10 @@ window.RADAR_DATA = {
     "压力模式"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 199,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "honor-choice-watch-2i",
@@ -24297,7 +24329,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/honor-watch-5.png",
-   "price_note": "",
+   "price_note": "官网限时价 RM499 至 11 月 30 日，原价 RM599",
    "specs": {
     "display_size_in": 1.85,
     "display_type": "AMOLED, 450 x 390, 322PPI",
@@ -24328,7 +24360,10 @@ window.RADAR_DATA = {
     "健康快检"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 599,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "honor-watch-fit",
@@ -24374,7 +24409,7 @@ window.RADAR_DATA = {
    "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "",
+   "price_note": "华为官网优惠价 RM1,499 至 11 月 30 日，原价 RM1,999",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24398,7 +24433,10 @@ window.RADAR_DATA = {
     "压力模式"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 1999,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -24409,7 +24447,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网现价 RM499（氟橡胶表带；尼龙表带 RM599）",
+   "price_note": "华为官网优惠价 RM499 至 11 月 30 日，原价 RM599",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24434,7 +24472,10 @@ window.RADAR_DATA = {
     "血氧"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 599,
+   "promo_until": "2026-11-30",
+   "price_date": "2026-11-30"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -25949,7 +25990,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/tablet/honor-pad-x7b.png",
-   "price_note": "首发送原价 RM159 的翻盖保护套；官网目前显示「到货通知」（缺货）",
+   "price_note": "首发送原价 RM159 的翻盖保护套；官网已恢复有货",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
@@ -27134,10 +27175,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Idea Tab Pro Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 1949,
+   "price_myr": 1849,
    "status": "在售",
    "image": "img/tablet/lenovo-idea-tab-pro-gen2.png",
-   "price_note": "联想官网黑五价：入门套装 RM1,949（标价 RM2,299）、高配套装 RM2,559（标价 RM2,899），均含二合一键盘与 Tab Pen Plus；截止日期未公布",
+   "price_note": "联想官网 Cyber Monday 价：入门套装 RM1,849（标价 RM2,299）、高配套装 RM2,459（标价 RM2,899），均含二合一键盘与 Tab Pen Plus；截止日期未公布",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro · Dolby Vision",
@@ -27177,7 +27218,8 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_old": 2299
+   "price_old": 2299,
+   "price_date": "2026-11-30"
   },
   {
    "id": "lenovo-tab-plus-gen2",
@@ -27283,6 +27325,84 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-11-30-lenovo-idea-tab-pro-gen2-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-11-30",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想 Idea Tab Pro Gen 2 官网再降：Cyber Monday 套装 RM1,849 起",
+   "summary": "联想大马官网 Cyber Monday 价：Idea Tab Pro Gen 2 入门套装 RM1,849（此前 RM1,949，标价 RM2,299）、高配套装 RM2,459（此前 RM2,559），均含二合一键盘与 Tab Pen Plus。",
+   "device_ids": [
+    "lenovo-idea-tab-pro-gen2"
+   ]
+  },
+  {
+   "id": "2026-11-30-xiaomi-watch-s5-price-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-11-30",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-watch-s5-46mm/buy/",
+   "title": "Xiaomi Watch S5 46mm 黑 / 银色降至 RM659",
+   "summary": "mi.com 上 Xiaomi Watch S5（46mm）黑色与银色现价 RM659（划线 RM799），陶瓷蓝与丛林绿仍为 RM719（划线 RM899）。",
+   "device_ids": [
+    "xiaomi-watch-s5"
+   ]
+  },
+  {
+   "id": "2026-11-30-huawei-promos-end-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "优惠",
+   "date": "2026-11-30",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/",
+   "title": "华为官网多款平板、耳机、手表优惠今天（11 月 30 日）截止",
+   "summary": "华为大马官网 Mate X7 RM6,688、MatePad Mini RM1,999、WATCH D2 RM1,499、WATCH GT Runner 2 RM1,099、FreeClip RM459 等优惠价均标明 11 月 30 日结束，之后恢复原价。",
+   "device_ids": [
+    "huawei-mate-x7",
+    "huawei-matepad-mini-papermatte-edition",
+    "huawei-watch-d2",
+    "huawei-watch-gt-runner-2",
+    "huawei-freeclip",
+    "huawei-matepad-11-5-s-2026"
+   ]
+  },
+  {
+   "id": "2026-11-30-honor-promos-end-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-11-30",
+   "source": "HONOR Malaysia",
+   "url": "https://www.honor.com/my/phones/honor-magic-v5/buy/",
+   "title": "荣耀官网限时价今天截止：Magic V5 RM4,999、Magic V6 RM6,999 起",
+   "summary": "荣耀大马官网限时价 11 月 30 日结束：Magic V5 RM4,999（原价 RM6,999）、Magic V6 RM6,999 / RM8,199（原价 RM7,699 / RM8,899）、HONOR Pad 10 RM1,699 起、500 Smart 5G RM999、Band 10 RM99、Watch 5 RM499。",
+   "device_ids": [
+    "honor-magic-v5",
+    "honor-magic-v6",
+    "honor-pad-10",
+    "honor-500-smart-5g",
+    "honor-band-10",
+    "honor-watch-5"
+   ]
+  },
+  {
+   "id": "2026-11-29-telegram-ios-update-warning",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "系统",
+   "date": "2026-11-29",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410573/telegram-iphone-outdated-ios-versions/",
+   "title": "Telegram 提醒 iPhone 用户尽快更新 iOS，防范大规模入侵",
+   "summary": "Telegram 因担心针对旧版 iOS 的大规模入侵，呼吁仍在使用过时系统的 iPhone 用户尽快更新到最新 iOS。",
+   "device_ids": []
+  },
   {
    "id": "2026-11-28-vivo-v80-open-sale-my",
    "region": "MY",
