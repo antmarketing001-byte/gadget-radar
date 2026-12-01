@@ -93,7 +93,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Promo over on the vivo E-Store: back to RM5,999"
   },
   "vivo-x500": {
    "features": [
@@ -193,7 +194,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM829 (6+128GB) / RM999 (8+256GB), struck-through RM999 / RM1,199"
   },
   "redmi-17c-5g": {
    "features": [
@@ -219,7 +221,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM849, struck-through RM1,099"
   },
   "samsung-galaxy-a18": {
    "features": [
@@ -236,7 +239,7 @@ window.RADAR_EN = {
    }
   },
   "vivo-x-fold6": {
-   "price_note": "Official price RM8,699; RM8,299 promo on the vivo online store",
+   "price_note": "Promo over on the vivo E-Store; back to the official RM8,699",
    "features": [
     "Dual-Screen Fingerprint Sensors",
     "IR Blaster",
@@ -298,7 +301,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Promo over on the vivo E-Store: back to RM6,399 (12+256GB) / RM6,999 (12+512GB)"
   },
   "iphone-18-pro-max": {
    "features": [
@@ -459,7 +463,7 @@ window.RADAR_EN = {
     "AI Recompose",
     "AI Eraser 2.0"
    ],
-   "price_note": "RM999 on the OPPO online store (struck-through price RM1,099)"
+   "price_note": "Back to RM1,099 on the OPPO Store"
   },
   "oppo-a7-pro-5g": {
    "features": [
@@ -494,7 +498,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber 4,300 mm²",
     "certs": "MIL-STD-810H military-grade"
-   }
+   },
+   "price_note": "Promo over on the OPPO Store: back to RM1,699 (6+256GB) / RM1,899 (8+256GB)"
   },
   "oppo-a7-pro-max-5g": {
    "features": [
@@ -528,7 +533,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 5,000 mm²",
     "speakers": "Stereo speakers",
     "certs": "MIL-STD-810H military-grade"
-   }
+   },
+   "price_note": "Promo over on the OPPO Store: back to RM2,499"
   },
   "poco-f9-pro": {
    "features": [
@@ -552,7 +558,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "Promotion over; mi.com back to RM3,299 (12+256GB) / RM3,499 (12+512GB)"
+   "price_note": "Cut again on mi.com: RM2,899 (12+256GB) / RM3,299 (12+512GB), struck-through RM3,299 / RM3,499; end date not announced"
   },
   "poco-f9-ultra": {
    "features": [
@@ -615,7 +621,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV SÜD 5-star battery · TÜV SÜD 5-star mechanical damage resistance · TÜV SÜD water-resistance endurance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com now RM1,459 (8+256GB, was RM1,299) / RM1,599 (12+256GB), list price RM1,499 / RM1,699"
+   "price_note": "mi.com price RM1,559 (8+256GB) / RM1,749 (12+256GB), struck-through RM1,599 / RM1,799"
   },
   "redmi-note-17": {
    "features": [
@@ -806,7 +812,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber 3,800 mm²",
     "certs": "MIL-STD-810H military-grade · SGS 5-star sunlight-readable display · SGS Low Blue Light · SGS Low Flicker"
-   }
+   },
+   "price_note": "vivo E-Store: 6+128GB from RM1,399 and 6+256GB from RM1,699 (depending on colour); 8+256GB back to RM1,999"
   },
   "pixel-11-pro": {
    "features": [
@@ -869,7 +876,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
    },
-   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
+   "price_note": "Samsung.com still shows the discounted price after Black Friday (30 November); new end date not announced"
   },
   "galaxy-z-flip8": {
    "features": [
@@ -892,7 +899,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
    },
-   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
+   "price_note": "Samsung.com still shows the discounted price after Black Friday (30 November); new end date not announced"
   },
   "google-pixel-11-pro-fold": {
    "features": [
@@ -1149,7 +1156,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "HUAWEI Store price RM2,999 (struck-through RM3,699); end date not announced"
   },
   "huawei-pura-90s-pro-max": {
    "features": [
@@ -1220,7 +1228,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Promo over on the OPPO Store: back to RM2,699 (8+256GB) / RM2,999 (12+256GB) / RM3,499 (12+512GB)"
   },
   "oppo-reno16-f-5g": {
    "features": [
@@ -1255,7 +1264,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "OPPO Store 8+256GB limited-time price until 30 November, then RM2,299; new 8+128GB version RM1,799 (regular RM1,999)"
+   "price_note": "Limited-time price ended on 30 November; back to RM1,999 (8+128GB) / RM2,299 (8+256GB) on the OPPO Store"
   },
   "oppo-reno16-f-5g-eco-edition": {
    "features": [
@@ -1291,7 +1300,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "OPPO Store price moved from RM1,549 to RM1,699 (limited-time offer until 30 November), then back to RM1,899 (8+128GB)"
+   "price_note": "Limited-time price ended on 30 November; back to RM1,899 on the OPPO Store"
   },
   "oppo-reno16-pro-5g": {
    "features": [
@@ -1369,7 +1378,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
    },
-   "price_note": "Samsung.com Black Friday price (9–30 November), regular price afterwards"
+   "price_note": "Samsung.com still shows the discounted price after Black Friday (30 November); new end date not announced"
   },
   "honor-600-pro-molly-limited-edition": {
    "features": [
@@ -1429,7 +1438,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS foldable durability"
    },
-   "price_note": "Limited-time price on the official store until 30 November, then back to RM7,699 (16+512GB) / RM8,899 (16+1TB)"
+   "price_note": "Limited-time price ended on 30 November; back to RM7,699 (16+512GB) / RM8,899 (16+1TB) on the official store"
   },
   "honor-x7b-5g": {
    "features": [
@@ -1704,7 +1713,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store flash deal until 30 November: 6+128GB Purple RM939 (Black RM999)"
+   "price_note": "After 30 November the vivo E-Store still lists the 6+128GB in purple at RM939 (black RM999); end date not announced"
   },
   "xiaomi-17t": {
    "features": [
@@ -1851,7 +1860,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 8+128GB flash price RM1,399 (regular RM1,499, until 30 Nov); 8+256GB RM1,299 (struck-through RM1,599, no countdown, currently out of stock in both colours)"
+   "price_note": "vivo E-Store: 8+128GB RM1,399 (regular RM1,499), 8+256GB RM1,299 (struck-through RM1,599); end date not announced"
   },
   "oppo-a6c": {
    "features": [
@@ -1886,7 +1895,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Single speaker",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM699 (4+128GB) / RM799 (4+256GB), no struck-through price"
   },
   "poco-m8s-5g": {
    "features": [
@@ -1966,7 +1976,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 5,800 mm²",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free"
-   }
+   },
+   "price_note": "Promo over on the vivo E-Store: back to RM6,799 (16+512GB) / RM7,799 (16+1TB)"
   },
   "realme-16-pro-plus": {
    "specs": {
@@ -2027,7 +2038,7 @@ window.RADAR_EN = {
     "AI Object Recognition",
     "AI Clarity Enhancement"
    ],
-   "price_note": "Limited-time price RM999 on the official store until 30 November, then back to RM1,299"
+   "price_note": "Limited-time price ended on 30 November; back to RM1,299"
   },
   "honor-600": {
    "features": [
@@ -3059,7 +3070,7 @@ window.RADAR_EN = {
     "dimming": "PWM 1440 Hz",
     "cooling": "Vapor chamber 3,550 mm²"
    },
-   "price_note": "HUAWEI Store promo price RM6,688 until 30 November, regular price RM8,688"
+   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "oppo-a6x": {
    "features": [
@@ -3294,7 +3305,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM2,699 (12+256GB) / RM2,799 (12+512GB), struck-through RM2,899 / RM3,099"
   },
   "poco-f8-ultra": {
    "features": [
@@ -3331,7 +3343,8 @@ window.RADAR_EN = {
     "cooling": "IceLoop cooling 6,700 mm²",
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM3,199 (12+256GB) / RM3,549 (16+512GB), struck-through RM3,299 / RM3,599; end date not announced"
   },
   "oppo-find-x9-pro": {
    "features": [
@@ -3569,7 +3582,7 @@ window.RADAR_EN = {
     "dimming": "PWM 4320 Hz · DC dimming",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Limited-time price RM4,999 on the official store until 30 November, then back to RM6,999"
+   "price_note": "Limited-time price ended on 30 November; back to RM6,999 on the official store"
   },
   "honor-x9d-5g": {
    "features": [
@@ -3765,7 +3778,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,499"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM1,499"
   },
   "nothing-phone-3a-lite": {
    "features": [
@@ -3786,7 +3799,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Single speaker"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,199"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM1,199"
   },
   "nothing-phone-3a-pro": {
    "features": [
@@ -4123,7 +4136,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Black Friday flash-sale price of RM2,499 on the OPPO online store (regular RM3,299); end date not stated"
+   "price_note": "Black Friday flash price over; back to RM3,299 on the OPPO Store"
   },
   "poco-c71": {
    "features": [
@@ -4137,7 +4150,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker"
-   }
+   },
+   "price_note": "Promo over on mi.com: now RM659 (4+64GB) / RM699 (4+128GB)"
   },
   "poco-c85": {
    "features": [
@@ -4175,7 +4189,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com price RM899 (6+128GB) / RM1,099 (8+256GB)"
   },
   "realme-15-5g": {
    "features": [
@@ -4841,7 +4856,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "Lenovo.com now RM3,599 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
+   "price_note": "Cyber Monday over; Lenovo.com price RM3,699 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -4852,7 +4867,7 @@ window.RADAR_EN = {
    }
   },
   "legion-tab-gen5": {
-   "price_note": "Lenovo.com price RM3,179 (was RM3,279; list RM3,399, with folio case and film); end date not announced",
+   "price_note": "Cyber Monday over; Lenovo.com price RM3,279 (list RM3,399, with folio case and film); end date not announced",
    "ai_features": [
     "Lenovo AI Engine+: game audio boost, call noise reduction, scene-based touch tuning"
    ],
@@ -5092,7 +5107,8 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "Promo over on mi.com: now RM699 (4+64GB) / RM849 (6+128GB)"
   },
   "tecno-megapad-pro": {
    "specs": {
@@ -5138,7 +5154,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "TÜV Rheinland Flicker Free"
    },
-   "price_note": "HUAWEI Store promo price until 30 November, regular price RM2,199"
+   "price_note": "Promo ended on 30 November; back to RM2,199 on the HUAWEI Store"
   },
   "huawei-matepad-mini-papermatte-edition": {
    "features": [
@@ -5155,7 +5171,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store promo price RM1,999 until 30 November, regular price RM2,399"
+   "price_note": "Promo ended on 30 November; back to RM2,399 on the HUAWEI Store"
   },
   "redmi-pad-2-9-7": {
    "features": [
@@ -5196,7 +5212,8 @@ window.RADAR_EN = {
     "dimming": "No PWM flicker",
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "mi.com 8+256GB now RM2,699 (struck-through RM2,799); 12+512GB RM2,999 (out of stock)"
   },
   "ipad-air-m4-11": {
    "price_note": "128GB RM3,499 · 256GB RM3,899 · 512GB RM4,799 · 1TB RM6,099 · 13″ from RM4,399",
@@ -5274,7 +5291,8 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "Promo over on mi.com: now RM1,799 (8+128GB) / RM2,099 (8+256GB)"
   },
   "poco-pad-m1": {
    "features": [
@@ -5381,7 +5399,7 @@ window.RADAR_EN = {
     "speakers": "Six speakers",
     "certs": "TÜV Rheinland Eye Comfort · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Limited-time price on the official store until 30 November, then back to RM1,999 (Wi-Fi) / RM2,199 (5G)"
+   "price_note": "Limited-time price ended on 30 November; back to RM1,999 (Wi-Fi) / RM2,199 (5G)"
   },
   "honor-pad-x8a": {
    "features": [
@@ -5416,7 +5434,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "LTE version at a limited-time RM1,499 on the official store until 30 November, then back to RM1,699"
+   "price_note": "LTE version limited-time price ended on 30 November; back to RM1,699"
   },
   "huawei-matepad-11-5-2025": {
    "features": [
@@ -5439,7 +5457,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
    },
-   "price_note": "HUAWEI Store promo price until 30 November, regular price RM1,599"
+   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5477,7 +5495,7 @@ window.RADAR_EN = {
     "speakers": "Six speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store promo price until 30 November, regular price RM2,499"
+   "price_note": "Promo ended on 30 November; back to RM2,499 on the HUAWEI Store"
   },
   "huawei-matepad-se-11": {
    "features": [
@@ -5492,7 +5510,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store promo price until 30 November, then back to RM1,099 (4+128GB) / RM1,299 (8+128GB)"
+   "price_note": "HUAWEI Store cut the 4+128GB again to RM949 (regular RM1,099); 8+128GB price not checked separately; end date not announced"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -5622,7 +5640,8 @@ window.RADAR_EN = {
     "AI Reflection Remover",
     "AI Unblur",
     "AI Clarity Enhancer"
-   ]
+   ],
+   "price_note": "OPPO Store price now RM1,999"
   },
   "oppo-pad-3-pro": {
    "features": [
@@ -6010,7 +6029,8 @@ window.RADAR_EN = {
     "dimming": "No PWM flicker",
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "mi.com 8+256GB now RM2,299 (struck-through RM2,499); 12+512GB partly out of stock"
   },
   "xiaomi-pad-mini": {
    "features": [
@@ -6049,7 +6069,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12mm Dynamic driver"
    },
-   "price_note": "RM50 off on the official store until 30 November; regular price RM149"
+   "price_note": "Limited-time offer ended on 30 November; back to RM149"
   },
   "honor-earbuds-x10-play": {
    "features": [
@@ -6068,7 +6088,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "13mm Energetic Driver, 20 Hz - 20 kHz"
    },
-   "price_note": "RM10 off on the official store until 30 November, regular price RM59; some colours back in stock"
+   "price_note": "Limited-time offer ended on 30 November; back to RM59"
   },
   "vivo-buds-clip": {
    "features": [
@@ -6140,7 +6160,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10mm Dynamic Driver Unit, 20 Hz - 20 kHz"
    },
-   "price_note": "Huawei Store now RM154 (official retail price RM249, end date not announced)"
+   "price_note": "HUAWEI Store price RM144 (official price RM249, end date not announced)"
   },
   "nothing-headphone-1-pro": {
    "features": [
@@ -6153,7 +6173,7 @@ window.RADAR_EN = {
     "Hi-Res AUX",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,499"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM1,499"
   },
   "huawei-freebuds-neo": {
    "features": [
@@ -6164,7 +6184,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "11 mm multi-hole equalization dynamic driver, 20–40000 Hz"
-   }
+   },
+   "price_note": "HUAWEI Store price RM399 (struck-through RM499)"
   },
   "nothing-ear-3a": {
    "features": [
@@ -6174,7 +6195,7 @@ window.RADAR_EN = {
     "LED",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM399"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM399"
   },
   "oppo-enco-buds3s": {
    "features": [
@@ -6193,7 +6214,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "Black Friday flash-sale price of RM129 on the OPPO online store (regular RM249); end date not stated"
+   "price_note": "Black Friday flash price over; back to RM249 on the OPPO Store"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6254,7 +6275,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "12 mm dynamic driver, 20Hz~20KHz, 122 dB@1kHz"
-   }
+   },
+   "price_note": "OPPO Store price now RM299"
   },
   "honor-choice-earbuds-clip-2-pro": {
    "features": [
@@ -6448,7 +6470,7 @@ window.RADAR_EN = {
     "driver": "40mm, RF 20 Hz 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC HI-RES"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM699"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM699"
   },
   "oppo-enco-clip2-open-earbuds": {
    "features": [
@@ -6463,7 +6485,7 @@ window.RADAR_EN = {
     "AI large-model clear call algorithm",
     "Slide Volume Control"
    ],
-   "price_note": "OPPO Store RM699 (was RM799)"
+   "price_note": "Back to RM799 on the OPPO Store"
   },
   "redmi-buds-8-active": {
    "features": [
@@ -6583,7 +6605,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM699 until 30 November, regular price RM749"
+   "price_note": "HUAWEI Store promo price RM699, regular price RM749 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "redmi-buds-8-lite": {
    "features": [
@@ -6737,20 +6759,20 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm quad-magnet dynamic driver unit, 20 Hz to 40 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM299 until 30 November, regular price RM329"
+   "price_note": "HUAWEI Store promo price RM299, regular price RM329 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "huawei-freebuds-se-4-anc": {
    "features": [
     "10-min charge: 4 Hour"
    ],
-   "price_note": "HUAWEI Store promo price RM159 until 30 November, regular price RM249"
+   "price_note": "HUAWEI Store promo price RM159, regular price RM249 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "huawei-freeclip": {
    "features": [
     "2 mics",
     "10-min charge: 3 Hour"
    ],
-   "price_note": "HUAWEI Store promo price RM459 until 30 November, regular price RM899"
+   "price_note": "HUAWEI Store promo price RM459, regular price RM899 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "infinix-ai-buds": {
    "features": [
@@ -6845,7 +6867,8 @@ window.RADAR_EN = {
    "features": [
     "3 mics",
     "10-min charge: 3 Hour"
-   ]
+   ],
+   "price_note": "Nothing store promo price, end date not stated; regular price RM299"
   },
   "nothing-cmf-headphone-pro": {
    "features": [
@@ -6857,7 +6880,7 @@ window.RADAR_EN = {
     "LOW LATENCY FOR RESPONSIVE USER EXPERIENCE",
     "LED"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM429"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM429"
   },
   "nothing-ear": {
    "features": [
@@ -6897,7 +6920,7 @@ window.RADAR_EN = {
     "2 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "RM149 on the OPPO online store (struck-through RM249); end date not stated"
+   "price_note": "Back to RM249 on the OPPO Store"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -6917,7 +6940,8 @@ window.RADAR_EN = {
    "features": [
     "Melody",
     "10-min charge: 3 Hour"
-   ]
+   ],
+   "price_note": "Back to RM129 on the OPPO Store"
   },
   "oppo-enco-buds3-pro": {
    "features": [
@@ -7082,7 +7106,8 @@ window.RADAR_EN = {
     "Triple tap",
     "Press and hold · dual-device connection · in-ear detection",
     "10-min charge: 4 Hour"
-   ]
+   ],
+   "price_note": "mi.com price RM179, struck-through RM299"
   },
   "redmi-buds-6": {
    "features": [
@@ -7292,7 +7317,8 @@ window.RADAR_EN = {
   "xiaomi-openwear-stereo": {
    "features": [
     "2 mics"
-   ]
+   ],
+   "price_note": "mi.com price RM375 (struck-through RM599); some colours at RM499 out of stock"
   },
   "zte-buds-2": {
    "features": [
@@ -7492,7 +7518,8 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer, Gyroscope, Magnetometer, Optical heart rate, Barometer"
-   }
+   },
+   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199)"
   },
   "huawei-watch-gt-7-pro": {
    "features": [
@@ -7518,7 +7545,8 @@ window.RADAR_EN = {
     "water": "5ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer sensor, Gyroscope sensor, Magnetometer, Optical heart rate"
-   }
+   },
+   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499)"
   },
   "redmi-watch-6-active": {
    "features": [
@@ -7557,7 +7585,8 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS | Galileo | Glonass | BeiDou | QZSS, Built-in GNSS",
     "health_sensors": "Heart rate sensor, Accelerometer, Gyroscope, Ambient light sensor"
-   }
+   },
+   "price_note": "mi.com price RM219, struck-through RM299"
   },
   "xiaomi-smart-band-11-active": {
    "features": [
@@ -7809,7 +7838,7 @@ window.RADAR_EN = {
    "specs": {
     "health_sensors": "Heart rate sensor, Accelerometer, Gyroscope, Ambient light sensor"
    },
-   "price_note": "mi.com price: Black / Silver RM659 (struck-through RM799); Ceramic Blue / Jungle Green RM719 (struck-through RM899)"
+   "price_note": "mi.com price: Black / Silver RM639 (struck-through RM799); ceramic versions RM699 (struck-through RM899)"
   },
   "huawei-watch-fit-5": {
    "features": [
@@ -7831,7 +7860,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
-   }
+   },
+   "price_note": "HUAWEI Store price RM649 (struck-through RM799)"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -7857,7 +7887,8 @@ window.RADAR_EN = {
    "specs": {
     "water": "Mid-frame: Aluminum alloy, Bezel: Titanium alloy, 5 ATM",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
-   }
+   },
+   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099)"
   },
   "huawei-watch-ultimate-design-spring-edition": {
    "features": [
@@ -7926,7 +7957,7 @@ window.RADAR_EN = {
     "water": "5 ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store promo price RM1,099 until 30 November, regular price RM1,499"
+   "price_note": "HUAWEI Store promo price RM1,099, regular price RM1,499 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "oppo-watch-x3": {
    "features": [
@@ -8041,7 +8072,7 @@ window.RADAR_EN = {
    "ai_features": [
     "ChatGPT voice assistant"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM419"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM419"
   },
   "huawei-watch-gt6-pro": {
    "specs": {
@@ -8126,7 +8157,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "Limited-time price RM99 on the official store until 30 November, regular price RM199"
+   "price_note": "Limited-time price ended on 30 November; back to RM199"
   },
   "honor-choice-watch-2i": {
    "features": [
@@ -8175,7 +8206,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS/Glonass/Beidou/GALILEO/QZSS, HONOR AccuTrack Positioning"
    },
-   "price_note": "Limited-time price RM499 on the official store until 30 November, regular price RM599"
+   "price_note": "Limited-time price ended on 30 November; back to RM599 and up"
   },
   "honor-watch-fit": {
    "features": [
@@ -8207,7 +8238,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "HUAWEI Store promo price RM1,499 until 30 November, regular price RM1,999"
+   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "huawei-watch-fit-4": {
    "features": [
@@ -8224,7 +8255,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "HUAWEI Store promo price RM499 until 30 November, regular price RM599"
+   "price_note": "HUAWEI Store promo price RM499, regular price RM599 (still on the HUAWEI Store after 30 November; new end date not announced)"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8426,7 +8457,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "gps": "Bluetooth 5.2, Dual band L1 + L5: Beidou, GPS, Galileo"
-   }
+   },
+   "price_note": "Promo over on the OPPO Store: now RM699"
   },
   "oppo-watch-x2-mini": {
    "features": [
@@ -8551,7 +8583,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "gps": "Built-in five-system GNSS positioning"
-   }
+   },
+   "price_note": "mi.com price RM199, struck-through RM259"
   },
   "samsung-fit3": {
    "features": [
@@ -8580,7 +8613,8 @@ window.RADAR_EN = {
     "Blood Oxygen",
     "Sleep Mode",
     "Stress Mode"
-   ]
+   ],
+   "price_note": "Samsung.com price RM1,199, no longer shown as a discount"
   },
   "techlife-smart-band": {
    "features": [
@@ -9052,7 +9086,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8mm dual-magnet dynamic driver"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM359"
+   "price_note": "Nothing store promo price, end date not stated; regular price RM359"
   },
   "realme-16-pro-5g-harry-potter-edition": {
    "features": [
@@ -9356,7 +9390,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-yoga-tab-gen2": {
-   "price_note": "Lenovo.com now RM2,559 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
+   "price_note": "Cyber Monday over; Lenovo.com price RM2,659 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
    "features": [
     "Detachable 2-in-1 keyboard",
     "microSD up to 2TB",
@@ -9367,7 +9401,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-idea-tab-pro-gen2": {
-   "price_note": "Lenovo.com Cyber Monday price: base bundle RM1,849 (list RM2,299), higher bundle RM2,459 (list RM2,899), both with 2-in-1 keyboard pack and Tab Pen Plus; end date not announced",
+   "price_note": "Cyber Monday over; Lenovo.com price RM1,949 (list RM2,299, base bundle with 2-in-1 keyboard pack and Tab Pen Plus); end date not announced",
    "features": [
     "Optional matte anti-glare display",
     "Smart Key on the keyboard",
@@ -9384,7 +9418,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-tab-plus-gen2": {
-   "price_note": "Lenovo.com price RM1,829 (was RM1,929; list RM2,299, with shoulder-strap sleeve); end date not announced",
+   "price_note": "Cyber Monday over; Lenovo.com price RM1,929 (list RM2,299, with sleeve); end date not announced",
    "features": [
     "360° rotating kickstand",
     "Bluetooth speaker mode",
@@ -9563,6 +9597,18 @@ window.RADAR_EN = {
     "UltraBurn Mode",
     "100+ sports modes",
     "Running coach guidance"
+   ]
+  },
+  "lenovo-tab-one": {
+   "price_note": "Listed as Coming Soon on Lenovo.com Malaysia; Malaysian price not announced yet; no official announcement seen",
+   "specs": {
+    "os": "Android 14 (upgradable to Android 15)",
+    "speakers": "Stereo speakers · Dolby Atmos"
+   },
+   "features": [
+    "microSD expansion",
+    "3.5 mm headphone jack",
+    "Choice of three folio cases"
    ]
   }
  },
@@ -9994,6 +10040,38 @@ window.RADAR_EN = {
   "2026-11-29-telegram-ios-update-warning": {
    "title": "Telegram urges iPhone users to update iOS amid mass-hacking concerns",
    "summary": "Citing concerns about mass attacks on outdated iOS versions, Telegram is urging iPhone users still on old software to update to the latest iOS as soon as possible."
+  },
+  "2026-12-01-lenovo-tab-one-listed-my": {
+   "title": "Lenovo Tab One listed on Lenovo Malaysia as Coming Soon",
+   "summary": "Lenovo Malaysia has listed the 8.7-inch Tab One (Helio G85, 4+64GB, 5,100 mAh, Dolby Atmos dual speakers) as Coming Soon with no price yet; no official announcement seen."
+  },
+  "2026-12-01-honor-promos-ended-my": {
+   "title": "HONOR November deals end: Magic V6 back to RM7,699",
+   "summary": "After 30 November HONOR Malaysia is back to regular prices: Magic V6 RM7,699 / RM8,899, Magic V5 RM6,999, Pad 10 from RM1,999, 500 Smart RM1,299, Band 10 RM199 and Watch 5 RM599."
+  },
+  "2026-12-01-oppo-promos-ended-my": {
+   "title": "OPPO Black Friday prices end: Reno16 back to RM2,699 and up",
+   "summary": "The OPPO Malaysia Store is back to regular prices: Reno16 5G from RM2,699, Reno16 F from RM1,999, A7 Pro 5G from RM1,699, Reno15 Pro RM3,299, and Enco Buds3s RM249."
+  },
+  "2026-12-01-vivo-x-promos-ended-my": {
+   "title": "vivo X-series deals end: X500 Pro Max back to RM6,399",
+   "summary": "The vivo Malaysia E-Store is back to regular prices: X500 Pro Max RM6,399 / RM6,999, X500 Pro RM5,999, X300 Ultra RM6,799 / RM7,799 and X Fold6 RM8,699."
+  },
+  "2026-12-01-huawei-pura-90s-pro-price-my": {
+   "title": "HUAWEI Pura 90s Pro drops to RM2,999; some MatePad deals end",
+   "summary": "HUAWEI Malaysia now sells the Pura 90s Pro at RM2,999 (struck-through RM3,699); MatePad 11.5 S, MatePad 12 X and MatePad mini PaperMatte are back to regular prices, while deals such as the Mate X7 continue."
+  },
+  "2026-12-01-poco-prices-my": {
+   "title": "POCO F9 Pro drops to RM2,899; several POCO and Xiaomi deals end",
+   "summary": "On mi.com the POCO F9 Pro now starts at RM2,899 and the POCO F8 Ultra at RM3,199, while deals on the POCO F8 Pro, X8, C95 Pro and Xiaomi Pad 8 have ended and prices went back up."
+  },
+  "2026-12-01-samsung-foldables-deal-extended-my": {
+   "title": "Samsung Z Fold8 / Flip8 Black Friday prices continue",
+   "summary": "After 30 November Samsung Malaysia still sells the Galaxy Z Fold8 from RM6,799, Z Fold8 Ultra from RM7,599 and Z Flip8 from RM4,899; new end date not announced."
+  },
+  "2026-12-01-lenovo-cyber-monday-ended-my": {
+   "title": "Lenovo tablet Cyber Monday prices end, up RM100 each",
+   "summary": "Lenovo Malaysia now lists the Idea Tab Pro Gen 2 at RM1,949, Tab Plus Gen 2 RM1,929, Yoga Tab Gen 2 RM2,659, Yoga Tab Plus Gen 2 RM3,699 and Legion Tab Gen 5 RM3,279."
   }
  }
 };
