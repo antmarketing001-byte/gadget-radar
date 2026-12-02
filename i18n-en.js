@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "mi.com price RM1,599 (8+256GB) / RM1,799 (12+512GB), struck-through RM1,699 / RM1,899; most colours out of stock",
+   "price_note": "Official store now RM1,499 (8+256GB, struck-through RM1,699) / RM1,799 (12+512GB); no end date shown",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -195,7 +195,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price RM829 (6+128GB) / RM999 (8+256GB), struck-through RM999 / RM1,199"
+   "price_note": "Official store now RM799 (6+128GB) / RM979 (8+256GB), struck-through RM999 / RM1,199; no end date shown"
   },
   "redmi-17c-5g": {
    "features": [
@@ -463,7 +463,7 @@ window.RADAR_EN = {
     "AI Recompose",
     "AI Eraser 2.0"
    ],
-   "price_note": "Back to RM1,099 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM999, then back to RM1,099"
   },
   "oppo-a7-pro-5g": {
    "features": [
@@ -499,7 +499,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 4,300 mm²",
     "certs": "MIL-STD-810H military-grade"
    },
-   "price_note": "Promo over on the OPPO Store: back to RM1,699 (6+256GB) / RM1,899 (8+256GB)"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM1,599 / RM1,799, then back to RM1,699 (6+256GB) / RM1,899 (8+256GB)"
   },
   "oppo-a7-pro-max-5g": {
    "features": [
@@ -534,7 +534,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "MIL-STD-810H military-grade"
    },
-   "price_note": "Promo over on the OPPO Store: back to RM2,499"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM2,299, then back to RM2,499"
   },
   "poco-f9-pro": {
    "features": [
@@ -558,7 +558,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "Cut again on mi.com: RM2,899 (12+256GB) / RM3,299 (12+512GB), struck-through RM3,299 / RM3,499; end date not announced"
+   "price_note": "Official store now RM2,699 (12+256GB) / RM2,999 (12+512GB), struck-through RM3,299 / RM3,499; no end date shown"
   },
   "poco-f9-ultra": {
    "features": [
@@ -585,7 +585,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "Promotion over, mi.com back to regular prices; 12+256GB and 16+1TB currently show \"Notify me\" (out of stock)"
+   "price_note": "Official store now RM3,399 / RM3,899 / RM4,599 (12+256GB / 16+512GB / 16+1TB), struck-through RM3,799 / RM4,299 / RM5,099; no end date shown"
   },
   "poco-x8": {
    "features": [
@@ -621,7 +621,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV SÜD 5-star battery · TÜV SÜD 5-star mechanical damage resistance · TÜV SÜD water-resistance endurance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price RM1,559 (8+256GB) / RM1,749 (12+256GB), struck-through RM1,599 / RM1,799"
+   "price_note": "Official store now RM1,499 (8+256GB) / RM1,699 (12+256GB), struck-through RM1,599 / RM1,799; no end date shown"
   },
   "redmi-note-17": {
    "features": [
@@ -1229,7 +1229,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Promo over on the OPPO Store: back to RM2,699 (8+256GB) / RM2,999 (12+256GB) / RM3,499 (12+512GB)"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM2,399 / RM2,599 / RM3,199, then back to RM2,699 (8+256GB) / RM2,999 (12+256GB) / RM3,499 (12+512GB)"
   },
   "oppo-reno16-f-5g": {
    "features": [
@@ -1264,7 +1264,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Limited-time price ended on 30 November; back to RM1,999 (8+128GB) / RM2,299 (8+256GB) on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM1,799 / RM1,999, then back to RM1,999 (8+128GB) / RM2,299 (8+256GB)"
   },
   "oppo-reno16-f-5g-eco-edition": {
    "features": [
@@ -1300,7 +1300,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Limited-time price ended on 30 November; back to RM1,899 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM1,699, then back to RM1,899"
   },
   "oppo-reno16-pro-5g": {
    "features": [
@@ -1438,7 +1438,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS foldable durability"
    },
-   "price_note": "Limited-time price ended on 30 November; back to RM7,699 (16+512GB) / RM8,899 (16+1TB) on the official store"
+   "price_note": "Official store limited-time special (RM700 off) until 31 December, then back to RM7,699 (16+512GB) / RM8,899 (16+1TB)"
   },
   "honor-x7b-5g": {
    "features": [
@@ -1753,7 +1753,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com now lists 12+256GB at RM2,199 (regular RM2,399); currently out of stock (Notify Me)"
+   "price_note": "Official store now RM2,099 (12+256GB, struck-through RM2,399) / RM2,499 (12+512GB); no end date shown"
   },
   "xiaomi-17t-pro": {
    "features": [
@@ -1896,7 +1896,7 @@ window.RADAR_EN = {
     "speakers": "Single speaker",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price RM699 (4+128GB) / RM799 (4+256GB), no struck-through price"
+   "price_note": "Official store now RM679 (4+128GB) / RM759 (4+256GB), struck-through RM699 / RM799; no end date shown"
   },
   "poco-m8s-5g": {
    "features": [
@@ -2038,7 +2038,7 @@ window.RADAR_EN = {
     "AI Object Recognition",
     "AI Clarity Enhancement"
    ],
-   "price_note": "Limited-time price ended on 30 November; back to RM1,299"
+   "price_note": "Official store limited-time special (RM300 off) until 31 December, then back to RM1,299"
   },
   "honor-600": {
    "features": [
@@ -2621,7 +2621,8 @@ window.RADAR_EN = {
     "cooling": "IceLoop cooling 5,300 mm²",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "Official store now RM1,799 / RM2,059 / RM2,199 (8+256GB / 8+512GB / 12+512GB), struck-through RM1,999 / RM2,299 / RM2,499; no end date shown"
   },
   "poco-x8-pro-max": {
    "features": [
@@ -2658,7 +2659,8 @@ window.RADAR_EN = {
     "cooling": "IceLoop cooling 5,800 mm² + graphite 11,000 mm²",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "Official store now RM2,399 (12+256GB) / RM2,599 (12+512GB), struck-through RM2,699 / RM2,999; no end date shown"
   },
   "realme-16-pro-5g": {
    "features": [
@@ -3306,7 +3308,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price RM2,699 (12+256GB) / RM2,799 (12+512GB), struck-through RM2,899 / RM3,099"
+   "price_note": "Official store now RM2,399 (12+256GB) / RM2,599 (12+512GB), struck-through RM2,899 / RM3,099; no end date shown"
   },
   "poco-f8-ultra": {
    "features": [
@@ -3344,7 +3346,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price RM3,199 (12+256GB) / RM3,549 (16+512GB), struck-through RM3,299 / RM3,599; end date not announced"
+   "price_note": "Official store now RM2,999 (12+256GB) / RM3,299 (16+512GB), struck-through RM3,299 / RM3,599; no end date shown"
   },
   "oppo-find-x9-pro": {
    "features": [
@@ -4151,7 +4153,7 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Single speaker"
    },
-   "price_note": "Promo over on mi.com: now RM659 (4+64GB) / RM699 (4+128GB)"
+   "price_note": "Official store now RM629 (4+64GB) / RM679 (4+128GB), struck-through RM659 / RM699; no end date shown"
   },
   "poco-c85": {
    "features": [
@@ -5190,7 +5192,8 @@ window.RADAR_EN = {
     "dimming": "No PWM flicker",
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "Official store prices went up: Wi-Fi RM599 (4+64GB, struck-through RM649) / RM749 (4+128GB); 4G RM699 (struck-through RM749) / RM849"
   },
   "xiaomi-pad-8-pro": {
    "features": [
@@ -5292,7 +5295,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "Promo over on mi.com: now RM1,799 (8+128GB) / RM2,099 (8+256GB)"
+   "price_note": "Official store now RM1,699 (8+128GB, struck-through RM1,799) / RM2,099 (8+256GB); no end date shown"
   },
   "poco-pad-m1": {
    "features": [
@@ -5399,7 +5402,7 @@ window.RADAR_EN = {
     "speakers": "Six speakers",
     "certs": "TÜV Rheinland Eye Comfort · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Limited-time price ended on 30 November; back to RM1,999 (Wi-Fi) / RM2,199 (5G)"
+   "price_note": "Official store limited-time special (RM100 off) until 31 December, then back to RM1,999 (Wi-Fi) / RM2,199 (5G)"
   },
   "honor-pad-x8a": {
    "features": [
@@ -5434,7 +5437,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "LTE version limited-time price ended on 30 November; back to RM1,699"
+   "price_note": "LTE version: official store limited-time special (RM500 off) until 31 December, then back to RM1,699; Wi-Fi version RM1,499"
   },
   "huawei-matepad-11-5-2025": {
    "features": [
@@ -5479,7 +5482,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
    },
-   "price_note": "HUAWEI Store promo price until 30 November, regular price RM1,899"
+   "price_note": "HUAWEI Store promo ended on 30 November; back to the regular RM1,899"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -5641,7 +5644,7 @@ window.RADAR_EN = {
     "AI Unblur",
     "AI Clarity Enhancer"
    ],
-   "price_note": "OPPO Store price now RM1,999"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM1,599, then back to RM1,999"
   },
   "oppo-pad-3-pro": {
    "features": [
@@ -6001,7 +6004,8 @@ window.RADAR_EN = {
     "dimming": "No PWM flicker",
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "Official store now RM1,299 (8+128GB) / RM1,499 (8+256GB, struck-through RM1,599); no end date shown"
   },
   "xiaomi-pad-7-pro": {
    "features": [
@@ -6030,7 +6034,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "mi.com 8+256GB now RM2,299 (struck-through RM2,499); 12+512GB partly out of stock"
+   "price_note": "Official store now RM2,199 (8+256GB) / RM2,299 (12+512GB), struck-through RM2,499 / RM2,699; no end date shown"
   },
   "xiaomi-pad-mini": {
    "features": [
@@ -6051,7 +6055,8 @@ window.RADAR_EN = {
     "dimming": "No PWM flicker",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
-   }
+   },
+   "price_note": "Official store now RM2,099 (struck-through RM2,299); no end date shown"
   },
   "honor-earbuds-5e": {
    "features": [
@@ -6069,7 +6074,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12mm Dynamic driver"
    },
-   "price_note": "Limited-time offer ended on 30 November; back to RM149"
+   "price_note": "Official store limited-time special (RM30 off) until 31 December, then back to RM149"
   },
   "honor-earbuds-x10-play": {
    "features": [
@@ -6088,7 +6093,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "13mm Energetic Driver, 20 Hz - 20 kHz"
    },
-   "price_note": "Limited-time offer ended on 30 November; back to RM59"
+   "price_note": "Official store limited-time special (RM10 off) until 31 December, then back to RM59"
   },
   "vivo-buds-clip": {
    "features": [
@@ -6214,7 +6219,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "Black Friday flash price over; back to RM249 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM149, then back to RM249"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6276,7 +6281,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12 mm dynamic driver, 20Hz~20KHz, 122 dB@1kHz"
    },
-   "price_note": "OPPO Store price now RM299"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM249, then back to RM299"
   },
   "honor-choice-earbuds-clip-2-pro": {
    "features": [
@@ -6384,7 +6389,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "12.4mm Dynamic driver"
-   }
+   },
+   "price_note": "Official store limited-time special (RM20 off) until 31 December, then back to RM99"
   },
   "redmi-buds-8": {
    "features": [
@@ -6485,7 +6491,7 @@ window.RADAR_EN = {
     "AI large-model clear call algorithm",
     "Slide Volume Control"
    ],
-   "price_note": "Back to RM799 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM599, then back to RM799"
   },
   "redmi-buds-8-active": {
    "features": [
@@ -6849,7 +6855,7 @@ window.RADAR_EN = {
     "3 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM299"
+   "price_note": "Nothing store promo over; back to RM299"
   },
   "nothing-cmf-buds-2-plus": {
    "features": [
@@ -6905,7 +6911,7 @@ window.RADAR_EN = {
     "3-Mic mic",
     "10-min charge: 10 Hour"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,099"
+   "price_note": "Nothing store promo over; back to RM1,099"
   },
   "nubia-liveclip": {
    "features": [
@@ -6941,7 +6947,7 @@ window.RADAR_EN = {
     "Melody",
     "10-min charge: 3 Hour"
    ],
-   "price_note": "Back to RM129 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM99, then back to RM129"
   },
   "oppo-enco-buds3-pro": {
    "features": [
@@ -7493,7 +7499,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "health_sensors": "Accelerometer sensor, Optical heart rate sensor"
-   }
+   },
+   "price_note": "Official store limited-time special (RM30 off) until 31 December, then back to RM159"
   },
   "huawei-watch-gt-7": {
    "features": [
@@ -7586,7 +7593,7 @@ window.RADAR_EN = {
     "gps": "GPS | Galileo | Glonass | BeiDou | QZSS, Built-in GNSS",
     "health_sensors": "Heart rate sensor, Accelerometer, Gyroscope, Ambient light sensor"
    },
-   "price_note": "mi.com price RM219, struck-through RM299"
+   "price_note": "Official store now RM249 (struck-through RM299)"
   },
   "xiaomi-smart-band-11-active": {
    "features": [
@@ -7992,7 +7999,7 @@ window.RADAR_EN = {
     "water": "IP69, 5ATM Protection, MIL-STD-810H",
     "gps": "Dual band L1+L5: Beidou, GPS, Galileo, GLONASS, QZSS"
    },
-   "price_note": "OPPO online store: Standard (Misty Titanium) back to RM1,599; the other version RM1,499"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: Standard RM1,499, other version RM1,399, then back to RM1,599 / RM1,499"
   },
   "huawei-band-11": {
    "features": [
@@ -8206,7 +8213,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS/Glonass/Beidou/GALILEO/QZSS, HONOR AccuTrack Positioning"
    },
-   "price_note": "Limited-time price ended on 30 November; back to RM599 and up"
+   "price_note": "Official store limited-time special (RM100 off) until 31 December, then back to RM599"
   },
   "honor-watch-fit": {
    "features": [
@@ -8222,7 +8229,8 @@ window.RADAR_EN = {
    "health": [
     "All-day Monitoring heart rate",
     "HONOR Health Scan"
-   ]
+   ],
+   "price_note": "Official store limited-time special (RM80 off) until 31 December, then back to RM399 (silicone strap); leather strap version RM369"
   },
   "huawei-watch-d2": {
    "features": [
@@ -8458,7 +8466,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "Bluetooth 5.2, Dual band L1 + L5: Beidou, GPS, Galileo"
    },
-   "price_note": "Promo over on the OPPO Store: now RM699"
+   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: from RM599 (selected colours), then back to RM699"
   },
   "oppo-watch-x2-mini": {
    "features": [
@@ -9362,7 +9370,7 @@ window.RADAR_EN = {
    }
   },
   "sony-mdr-3r": {
-   "price_note": "Wired headphones (USB-C); Sony Malaysia lists RM259 but currently shows \"Available soon / Notify me\", with arrival expected in January 2027; Stranger Things edition RM299",
+   "price_note": "Wired headphones (USB-C); Sony Store Malaysia repriced on 2 December: Silver RM299, Black RM399, still showing \"Notify Me\" and not on sale yet; expected January 2027",
    "features": [
     "Wired USB-C, no charging or pairing",
     "In-line remote and mic",
@@ -9569,7 +9577,7 @@ window.RADAR_EN = {
    "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian launch on 8 December, price and specs not announced yet"
   },
   "oppo-watch-5": {
-   "price_note": "Blind pre-orders open in Malaysia: RM50 deposit with a free Pingu tumbler (worth RM159) and an RM50 rebate, until 4 December; Malaysian price not announced yet",
+   "price_note": "Malaysian launch on 5 December; blind pre-orders open: RM50 deposit with a Pingu tumbler (worth RM159) and an RM50 rebate, until 4 December; Malaysian price not announced yet",
    "specs": {
     "gps": "Bluetooth 5.2, Beidou, GPS, Galileo, GLONASS, QZSS"
    },
@@ -10072,6 +10080,34 @@ window.RADAR_EN = {
   "2026-12-01-lenovo-cyber-monday-ended-my": {
    "title": "Lenovo tablet Cyber Monday prices end, up RM100 each",
    "summary": "Lenovo Malaysia now lists the Idea Tab Pro Gen 2 at RM1,949, Tab Plus Gen 2 RM1,929, Yoga Tab Gen 2 RM2,659, Yoga Tab Plus Gen 2 RM3,699 and Legion Tab Gen 5 RM3,279."
+  },
+  "2026-12-02-honor-year-end-special-my": {
+   "title": "HONOR year-end limited-time special: RM700 off the Magic V6 until 31 December",
+   "summary": "HONOR Malaysia has a new \"Limited Time Special\" until 31 December: Magic V6 from RM6,999 (RM700 off), 500 Smart 5G RM999, Pad X9a LTE RM1,199, Pad 10 from RM1,899 and Watch 5 RM499, with several earbuds and watches also reduced."
+  },
+  "2026-12-02-oppo-1212-mega-sale-my": {
+   "title": "OPPO 12.12 Mega Sale starts (until 15 December): Reno16 from RM2,399",
+   "summary": "The OPPO Malaysia Store 12.12 Mega Sale runs from 1 to 15 December: Reno16 5G from RM2,399, Reno16 F from RM1,799, A7 Pro 5G from RM1,599 and Pad 3 Matte Display Edition RM1,599, with discounts on the Watch X3, Enco Clip2 and more."
+  },
+  "2026-12-02-poco-price-cuts-my": {
+   "title": "POCO price cuts on Xiaomi Malaysia: F8 Pro from RM2,399, F9 Ultra from RM3,399",
+   "summary": "Xiaomi Malaysia has cut POCO prices across the range: F8 Pro from RM2,399, F8 Ultra from RM2,999, F9 Pro from RM2,699, F9 Ultra from RM3,399, X8 Pro from RM1,799 and X8 from RM1,499; the Xiaomi Pad 7 Pro, Pad 8, Pad mini and 17T are also cheaper, with no end date shown."
+  },
+  "2026-12-02-redmi-pad-2-9-7-price-up-my": {
+   "title": "Redmi Pad 2 9.7-inch price goes up: Wi-Fi from RM599",
+   "summary": "Xiaomi Malaysia has raised the Redmi Pad 2 9.7-inch prices: Wi-Fi 4+64GB RM599 and 4+128GB RM749, 4G RM699 / RM849 (previously RM569 to RM699)."
+  },
+  "2026-12-01-apple-red-collection-my": {
+   "title": "Apple launches (RED) collection: Watch Series 12 titanium (RED) from RM3,299",
+   "summary": "Marking 20 years with (RED), Apple has launched (RED) editions in Malaysia, including the Apple Watch Series 12 (42/46 mm titanium only, from RM3,299), AirPods Max 2 (RM2,299) and AirPods Pro 3 with a wrist strap (from RM1,099); specs are unchanged."
+  },
+  "2026-11-30-oppo-watch-5-launch-date-my": {
+   "title": "OPPO Watch 5 launches in Malaysia on 5 December",
+   "summary": "The OPPO Watch 5 launches in Malaysia on 5 December with a 1.85-inch 3,000-nit AMOLED screen and up to 10 days of battery life; RM50 blind pre-orders run until 4 December and the price will be announced at launch."
+  },
+  "2026-12-02-sony-mdr-3r-reprice-my": {
+   "title": "Sony MDR-3R repriced: Silver RM299, Black RM399",
+   "summary": "Sony Store Malaysia updated the MDR-3R wired headphones on 2 December: Silver RM299 and Black RM399 (previously listed at RM259); still showing Notify Me and not on sale yet."
   }
  }
 };
