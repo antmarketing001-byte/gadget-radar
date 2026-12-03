@@ -8003,7 +8003,7 @@ window.RADAR_EN = {
     "water": "IP69, 5ATM Protection, MIL-STD-810H",
     "gps": "Dual band L1+L5: Beidou, GPS, Galileo, GLONASS, QZSS"
    },
-   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: Standard RM1,499, other version RM1,399, then back to RM1,599 / RM1,499"
+   "price_note": "OPPO Store buy page: Misty Titanium RM1,499 (regular RM1,599), Obsidian Black RM1,399 (regular RM1,499); no end date shown on the buy page"
   },
   "huawei-band-11": {
    "features": [
@@ -8470,7 +8470,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "Bluetooth 5.2, Dual band L1 + L5: Beidou, GPS, Galileo"
    },
-   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: from RM599 (selected colours), then back to RM699"
+   "price_note": "OPPO Store buy page: Silver Gleam RM699; Phantom Black and Air Silver RM599 (regular RM699); no end date shown on the buy page"
   },
   "oppo-watch-x2-mini": {
    "features": [

@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-03T09:32:00+08:00",
+ "updated": "2026-12-03T09:34:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -23877,23 +23877,21 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/watch/oppo-watch-x3.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：标准版 RM1,499、另一版本 RM1,399，之后恢复 RM1,599 / RM1,499",
+   "price_note": "OPPO 官网购买页：雾钛色 RM1,499（原价 RM1,599）、曜石黑 RM1,399（原价 RM1,499）；购买页未写截止日期",
    "variants": [
     {
-     "label": "标准版",
+     "label": "雾钛色",
+     "label_en": "Misty Titanium",
      "price_myr": 1499,
-     "price_date": "2026-12-02",
-     "label_en": "Standard",
-     "price_old": 1599,
-     "promo_until": "2026-12-15"
+     "price_date": "2026-12-03",
+     "price_old": 1599
     },
     {
-     "label": "版本 2",
+     "label": "曜石黑",
+     "label_en": "Obsidian Black",
      "price_myr": 1399,
-     "price_date": "2026-12-02",
-     "label_en": "Version 2",
-     "price_old": 1499,
-     "promo_until": "2026-12-15"
+     "price_date": "2026-12-03",
+     "price_old": 1499
     }
    ],
    "specs": {
@@ -23936,7 +23934,9 @@ window.RADAR_DATA = {
     "久坐提醒"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.oppo.com/my/product/oppo-watch-x3.P.P1100803"
+   ]
   },
   {
    "id": "huawei-band-11",
@@ -24869,21 +24869,27 @@ window.RADAR_DATA = {
    "price_myr": 599,
    "status": "在售",
    "image": "img/watch/oppo-watch-s.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：最低 RM599（部分颜色），之后恢复 RM699",
+   "price_note": "OPPO 官网购买页：银光色 RM699；幻影黑、空气银 RM599（原价 RM699）；购买页未写截止日期",
    "variants": [
     {
-     "label": "标准版",
+     "label": "银光色",
+     "label_en": "Silver Gleam",
      "price_myr": 699,
-     "price_date": "2026-12-01",
-     "label_en": "Standard"
+     "price_date": "2026-12-03"
     },
     {
-     "label": "版本 2",
+     "label": "幻影黑",
+     "label_en": "Phantom Black",
      "price_myr": 599,
-     "price_date": "2026-12-02",
-     "label_en": "Version 2",
-     "price_old": 699,
-     "promo_until": "2026-12-15"
+     "price_date": "2026-12-03",
+     "price_old": 699
+    },
+    {
+     "label": "空气银",
+     "label_en": "Air Silver",
+     "price_myr": 599,
+     "price_date": "2026-12-03",
+     "price_old": 699
     }
    ],
    "specs": {
@@ -24920,7 +24926,9 @@ window.RADAR_DATA = {
     "手腕温度"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.oppo.com/my/product/oppo-watch-s.P.P1100536"
+   ]
   },
   {
    "id": "oppo-watch-x2-mini",
