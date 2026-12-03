@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-02T09:29:00+08:00",
+ "updated": "2026-12-03T09:32:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -2868,7 +2868,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/vivo-v80-lite-5g.png",
-   "price_note": "vivo 官网：6+128GB RM1,399 起、6+256GB RM1,699 起（视颜色），8+256GB 恢复 RM1,999",
+   "price_note": "vivo 官网：6+128GB RM1,399 起、6+256GB RM1,699 起（视颜色），8+256GB 降至 RM1,899（原价 RM1,999）；截止日期未公布",
    "variants": [
     {
      "label": "6+128GB",
@@ -2888,10 +2888,11 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1999,
-     "price_date": "2026-12-01",
+     "price_myr": 1899,
+     "price_date": "2026-12-03",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1999
     }
    ],
    "specs": {
@@ -5673,16 +5674,16 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11 5G",
    "launch_my": "2026-05",
-   "price_myr": 1539,
+   "price_myr": 1979,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "",
+   "price_note": "vivo 官网 E-Store：8+256GB 现价 RM1,979（原价 RM1,999）；12+256GB RM2,199",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1539,
+     "price_myr": 1979,
      "price_old": 1999,
-     "price_date": "2026-11-15",
+     "price_date": "2026-12-03",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -8659,7 +8660,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/phone/vivo-y21-5g.png",
-   "price_note": "",
+   "price_note": "vivo 官网 8+256GB 优惠结束，恢复 RM1,599",
    "variants": [
     {
      "label": "6+128GB",
@@ -8678,10 +8679,9 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1099,
-     "price_old": 1599,
+     "price_myr": 1599,
      "launch_my": "2026-04",
-     "price_date": "2026-10-27",
+     "price_date": "2026-12-03",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -15675,7 +15675,7 @@ window.RADAR_DATA = {
    "price_myr": 2699,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-8-pro.png",
-   "price_note": "mi.com 8+256GB 现价 RM2,699（划线 RM2,799）；12+512GB RM2,999（暂缺货）",
+   "price_note": "mi.com 8+256GB 现价 RM2,699（划线 RM2,799）；12+512GB 12 月 3 日涨至 RM3,299（暂缺货）",
    "variants": [
     {
      "label": "8+256GB",
@@ -15687,8 +15687,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 2999,
-     "price_date": "2026-11-26",
+     "price_myr": 3299,
+     "price_date": "2026-12-03",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -22184,10 +22184,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "WF-1000XM5",
    "launch_my": null,
-   "price_myr": 999,
+   "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/sony-wf-1000xm5.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网现售 RM699（原价 RM1,399），未注明截止日期",
    "specs": {
     "weight_total_g": 50.8,
     "driver": "8.4mm",
@@ -22203,7 +22203,10 @@ window.RADAR_DATA = {
     "充电 10 分钟听 3 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.sony.com.my/headphones/products/wf-1000xm5"
+   ],
+   "price_old": 1399
   },
   {
    "id": "sony-wf-c510",
@@ -22211,10 +22214,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "WF-C510",
    "launch_my": null,
-   "price_myr": 199,
+   "price_myr": 209,
    "status": "在售",
    "image": "img/earbuds/sony-wf-c510.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网现售 RM209（原价 RM299），未注明截止日期",
    "specs": {
     "driver": "6mm, 20 Hz-20000 Hz",
     "codecs": "AAC, SBC, DSEE",
@@ -22232,7 +22235,10 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.sony.com.my/headphones/products/wf-c510"
+   ],
+   "price_old": 299
   },
   {
    "id": "sony-wf-c710n",
@@ -27394,6 +27400,51 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-03-xiaomi-pad-8-pro-price-up-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-03",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-pad-8-pro/buy/",
+   "title": "小米 Pad 8 Pro 12+512GB 官网涨至 RM3,299",
+   "summary": "mi.com 大马官网把 Xiaomi Pad 8 Pro 12+512GB 标价从 RM2,999 调至 RM3,299（目前缺货）；8+256GB 仍为 RM2,699（划线 RM2,799）。",
+   "device_ids": [
+    "xiaomi-pad-8-pro"
+   ]
+  },
+  {
+   "id": "2026-12-03-vivo-iqoo-prices-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-03",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2730",
+   "title": "vivo 官网调价：V80 Lite 8+256GB 降至 RM1,899，Y21 5G 高配恢复原价",
+   "summary": "vivo 大马 E-Store：V80 Lite 8+256GB 降至 RM1,899（原价 RM1,999）；iQOO Z11 8+256GB 现价 RM1,979（原价 RM1,999）；Y21 5G 8+256GB 优惠结束，回到 RM1,599。",
+   "device_ids": [
+    "vivo-v80-lite-5g",
+    "iqoo-z11-5g",
+    "vivo-y21-5g"
+   ]
+  },
+  {
+   "id": "2026-12-03-sony-wf-1000xm5-deal-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "优惠",
+   "date": "2026-12-03",
+   "source": "Sony Malaysia",
+   "url": "https://www.sony.com.my/headphones/products/wf-1000xm5",
+   "title": "Sony WF-1000XM5 官网降至 RM699，WF-C510 RM209",
+   "summary": "Sony 大马官网 WF-1000XM5 现售 RM699（原价 RM1,399），WF-C510 现售 RM209（原价 RM299），未注明截止日期。",
+   "device_ids": [
+    "sony-wf-1000xm5",
+    "sony-wf-c510"
+   ]
+  },
   {
    "id": "2026-12-02-honor-year-end-special-my",
    "region": "MY",

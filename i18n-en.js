@@ -813,7 +813,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 3,800 mm²",
     "certs": "MIL-STD-810H military-grade · SGS 5-star sunlight-readable display · SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: 6+128GB from RM1,399 and 6+256GB from RM1,699 (depending on colour); 8+256GB back to RM1,999"
+   "price_note": "vivo E-Store: 6+128GB from RM1,399 and 6+256GB from RM1,699 (depending on colour); 8+256GB cut to RM1,899 (regular RM1,999); no end date stated"
   },
   "pixel-11-pro": {
    "features": [
@@ -1829,7 +1829,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 7,000 mm²",
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
-   }
+   },
+   "price_note": "vivo E-Store: 8+256GB now RM1,979 (regular RM1,999); 12+256GB RM2,199"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -2831,7 +2832,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "vivo E-Store: 8+256GB offer ended, back to RM1,599"
   },
   "xiaomi-leica-leitzphone-powered-by-xiaomi": {
    "features": [
@@ -5216,7 +5218,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com 8+256GB now RM2,699 (struck-through RM2,799); 12+512GB RM2,999 (out of stock)"
+   "price_note": "mi.com 8+256GB now RM2,699 (struck-through RM2,799); 12+512GB raised to RM3,299 on 3 Dec (out of stock)"
   },
   "ipad-air-m4-11": {
    "price_note": "128GB RM3,499 · 256GB RM3,899 · 512GB RM4,799 · 1TB RM6,099 · 13″ from RM4,399",
@@ -7220,7 +7222,8 @@ window.RADAR_EN = {
     "3 mics",
     "Touch controls for playback",
     "10-min charge: 3 Hour"
-   ]
+   ],
+   "price_note": "RM699 on Sony Malaysia online store (regular RM1,399); no end date stated"
   },
   "sony-wf-c510": {
    "features": [
@@ -7230,7 +7233,8 @@ window.RADAR_EN = {
     "Voice control",
     "Fast Pair",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "RM209 on Sony Malaysia online store (regular RM299); no end date stated"
   },
   "sony-wf-c710n": {
    "features": [
@@ -10108,6 +10112,18 @@ window.RADAR_EN = {
   "2026-12-02-sony-mdr-3r-reprice-my": {
    "title": "Sony MDR-3R repriced: Silver RM299, Black RM399",
    "summary": "Sony Store Malaysia updated the MDR-3R wired headphones on 2 December: Silver RM299 and Black RM399 (previously listed at RM259); still showing Notify Me and not on sale yet."
+  },
+  "2026-12-03-xiaomi-pad-8-pro-price-up-my": {
+   "title": "Xiaomi Pad 8 Pro 12+512GB raised to RM3,299 on mi.com",
+   "summary": "Xiaomi Malaysia raised the Pad 8 Pro 12+512GB from RM2,999 to RM3,299 (currently out of stock); the 8+256GB stays at RM2,699 (struck-through RM2,799)."
+  },
+  "2026-12-03-vivo-iqoo-prices-my": {
+   "title": "vivo E-Store prices: V80 Lite 8+256GB down to RM1,899, Y21 5G top model back to full price",
+   "summary": "vivo Malaysia E-Store: V80 Lite 8+256GB cut to RM1,899 (regular RM1,999); iQOO Z11 8+256GB now RM1,979 (regular RM1,999); the Y21 5G 8+256GB offer ended and it is back at RM1,599."
+  },
+  "2026-12-03-sony-wf-1000xm5-deal-my": {
+   "title": "Sony WF-1000XM5 drops to RM699 on the official site, WF-C510 at RM209",
+   "summary": "Sony Malaysia now sells the WF-1000XM5 at RM699 (regular RM1,399) and the WF-C510 at RM209 (regular RM299); no end date stated."
   }
  }
 };
