@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-03T09:34:00+08:00",
+ "updated": "2026-12-04T09:23:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -314,7 +314,7 @@ window.RADAR_DATA = {
    "price_myr": 2999,
    "status": "在售",
    "image": "img/phone/sony-xperia-10-viii.png",
-   "price_note": "8+128GB 单一版本；早鸟优惠至 11 月 30 日（内容未核实）；Sony 官网另有 Sanrio Hello Kitty 版 RM3,399",
+   "price_note": "8+128GB 单一版本 RM2,999；早鸟赠品活动已于 11 月 30 日结束；Sony 官网另有 Sanrio Hello Kitty 版 RM3,399",
    "variants": [
     {
      "label": "8+128GB",
@@ -654,10 +654,10 @@ window.RADAR_DATA = {
    "category": "phone",
    "brand": "Honor",
    "model": "Magic9 Pro Max",
-   "launch_my": "2026-11-24",
+   "launch_my": "2026-12-04",
    "price_myr": 5699,
-   "status": "预购",
-   "price_note": "官方售价 RM5,999（12+512GB，单一版本）；11 月 24 日–12 月 3 日预购期官网用 RM300 回扣码后 RM5,699，另送 Harman Kardon Aura Studio 5 音箱等礼品（总值最高 RM4,009）；12 月 4 日起全国门店开卖",
+   "status": "在售",
+   "price_note": "12 月 4 日起开卖：官网标价 RM5,999（12+512GB，单一版本），结账用 RM300 回扣码后 RM5,699，未标明截止日期；另送保护壳、延长保修等赠品",
    "specs": {
     "display_size_in": 6.8,
     "display_type": "OLED",
@@ -712,7 +712,8 @@ window.RADAR_DATA = {
     "https://soyacincau.com/2026/11/24/honor-magic-9-pro-max-malaysia-launch-preorder-pricing-specs/",
     "https://www.honor.com/my/phones/honor-magic9-pro-max/spec/",
     "https://www.honor.com/my/phones/honor-magic9-pro-max/buy/",
-    "https://technave.com/gadget/HONOR-Magic9-Pro-Max-Malaysia-launch-Dual-200MP-ARRI-cameras-and-an-8-000mAh-battery-starting-at-RM5-999-47853.html"
+    "https://technave.com/gadget/HONOR-Magic9-Pro-Max-Malaysia-launch-Dual-200MP-ARRI-cameras-and-an-8-000mAh-battery-starting-at-RM5-999-47853.html",
+    "https://www.honor.com/my/phones/honor-magic9-pro-max/buy/"
    ],
    "image": "img/phone/honor-magic9-pro-max.png",
    "variants": [
@@ -722,8 +723,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5699,
      "price_old": 5999,
-     "price_date": "2026-11-25",
-     "promo_until": "2026-12-03"
+     "price_date": "2026-12-04"
     }
    ]
   },
@@ -15029,24 +15029,24 @@ window.RADAR_DATA = {
    "brand": "RedMagic",
    "model": "REDMAGIC Astra 2",
    "launch_my": "2026-09",
-   "price_myr": 3599,
+   "price_myr": 3899,
    "status": "在售",
    "image": "img/tablet/redmagic-astra-2.png",
-   "price_note": "",
+   "price_note": "REDMAGIC 大马官网 12 月 4 日调价：12+256GB RM3,899、16+512GB RM4,699（划线价 RM4,599 / RM5,399）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3599,
+     "price_myr": 3899,
      "price_old": 4599,
-     "price_date": "2026-09-28",
+     "price_date": "2026-12-04",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "16+512GB",
-     "price_myr": 4399,
+     "price_myr": 4699,
      "price_old": 5399,
-     "price_date": "2026-09-28",
+     "price_date": "2026-12-04",
      "ram_gb": 16,
      "storage_gb": 512
     }
@@ -15082,7 +15082,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/tablet/zte-redmagic-astra-2"
+    "https://nanoreview.net/en/tablet/zte-redmagic-astra-2",
+    "https://my.redmagic.gg/products/redmagic-astra-2-gaming-tablet"
    ]
   },
   {
@@ -27408,6 +27409,46 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-04-honor-magic9-pro-max-on-sale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-04",
+   "source": "HONOR Malaysia",
+   "url": "https://www.honor.com/my/phones/honor-magic9-pro-max/buy/",
+   "title": "HONOR Magic9 Pro Max 今起开卖，官网 RM300 回扣码仍可用",
+   "summary": "HONOR Magic9 Pro Max 12 月 4 日起在大马开卖，官网标价 RM5,999（12+512GB），结账输入 RM300 回扣码后为 RM5,699，官网未写截止日期，并附送保护壳与延长保修等赠品。",
+   "device_ids": [
+    "honor-magic9-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-04-redmagic-astra-2-price-up-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-04",
+   "source": "REDMAGIC Malaysia",
+   "url": "https://my.redmagic.gg/products/redmagic-astra-2-gaming-tablet",
+   "title": "REDMAGIC Astra 2 官网涨价 RM300：RM3,899 起",
+   "summary": "REDMAGIC 大马官网把 Astra 2 游戏平板 12+256GB 从 RM3,599 调至 RM3,899，16+512GB 从 RM4,399 调至 RM4,699，划线价仍为 RM4,599 / RM5,399。",
+   "device_ids": [
+    "redmagic-astra-2"
+   ]
+  },
+  {
+   "id": "2026-12-03-xiaomi-18-revealed",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-03",
+   "source": "Android Central",
+   "url": "https://www.androidcentral.com/phones/xiaomi/xiaomi-18-revealed-with-camera-specs-to-match-the-pro-minus-the-rear-screen",
+   "title": "小米 18 标准版亮相：相机规格向 Pro 看齐，取消背屏",
+   "summary": "小米 12 月 3 日公布小米 18 标准版，据报道配 2 亿像素主摄、取消 Pro 的背部副屏；12 月在中国发布，更多市场预计明年上市。",
+   "device_ids": []
+  },
   {
    "id": "2026-12-03-xiaomi-pad-8-pro-price-up-my",
    "region": "MY",

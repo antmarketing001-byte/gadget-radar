@@ -37,7 +37,7 @@ window.RADAR_EN = {
    }
   },
   "honor-magic9-pro-max": {
-   "price_note": "Official price RM5,999 (12+512GB, single version); during pre-orders from 24 November to 3 December the official store's RM300 rebate code brings it to RM5,699, with gifts including a Harman Kardon Aura Studio 5 speaker (worth up to RM4,009 in total); on sale in stores nationwide from 4 December",
+   "price_note": "On sale from 4 December: listed at RM5,999 on the official store (12+512GB, single version), RM5,699 with the RM300 rebate code at checkout, no end date stated; free case, extended warranty and other gifts",
    "features": [
     "Silicon-carbon battery",
     "ARRI CINEMA (ARRI LogC3 recording, 87 ARRI Looks)",
@@ -5017,7 +5017,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "REDMAGIC Malaysia store prices changed on 4 Dec: 12+256GB RM3,899, 16+512GB RM4,699 (struck-through RM4,599 / RM5,399)"
   },
   "matepad-air-2026": {
    "specs": {
@@ -9187,7 +9188,7 @@ window.RADAR_EN = {
    ]
   },
   "sony-xperia-10-viii": {
-   "price_note": "Single 8+128GB version; early-bird offer until 30 November (details not verified); the Sony online store also sells a Sanrio Hello Kitty edition at RM3,399",
+   "price_note": "Single 8+128GB version at RM2,999; the early-bird gift offer ended on 30 November; the Sony online store also sells a Sanrio Hello Kitty edition at RM3,399",
    "specs": {
     "speakers": "Front stereo speakers"
    },
@@ -10124,6 +10125,18 @@ window.RADAR_EN = {
   "2026-12-03-sony-wf-1000xm5-deal-my": {
    "title": "Sony WF-1000XM5 drops to RM699 on the official site, WF-C510 at RM209",
    "summary": "Sony Malaysia now sells the WF-1000XM5 at RM699 (regular RM1,399) and the WF-C510 at RM209 (regular RM299); no end date stated."
+  },
+  "2026-12-04-honor-magic9-pro-max-on-sale-my": {
+   "title": "HONOR Magic9 Pro Max goes on sale today; RM300 rebate code still works",
+   "summary": "The HONOR Magic9 Pro Max is on sale in Malaysia from 4 December at RM5,999 (12+512GB) on the official store, or RM5,699 with the RM300 rebate code at checkout; no end date is stated, and a case and extended warranty come free."
+  },
+  "2026-12-04-redmagic-astra-2-price-up-my": {
+   "title": "REDMAGIC Astra 2 up RM300 on the official store, now from RM3,899",
+   "summary": "REDMAGIC Malaysia raised the Astra 2 gaming tablet from RM3,599 to RM3,899 (12+256GB) and from RM4,399 to RM4,699 (16+512GB); the struck-through prices stay RM4,599 / RM5,399."
+  },
+  "2026-12-03-xiaomi-18-revealed": {
+   "title": "Xiaomi 18 revealed with Pro-level camera, no rear screen",
+   "summary": "Xiaomi showed the base Xiaomi 18 on 3 December, reportedly with a 200MP main camera and without the Pro’s rear display; it launches in China in December, with wider availability expected next year."
   }
  }
 };
