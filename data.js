@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-04T09:23:00+08:00",
+ "updated": "2026-12-05T15:32:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -386,7 +386,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 2899,
      "price_old": 3299,
-     "price_date": "2026-11-20"
+     "price_date": "2026-11-20",
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -453,7 +454,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 1999,
      "price_old": 2599,
-     "price_date": "2026-11-20"
+     "price_date": "2026-11-20",
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -3912,15 +3914,25 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "华为官网现价 RM2,999（划线价 RM3,699），截止日期未公布",
+   "price_note": "华为官网限时价至 12 月 31 日：12+256GB RM2,999、12+512GB RM3,299，之后恢复 RM3,699 / RM3,999",
    "variants": [
     {
-     "label": "12+512GB",
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
      "price_myr": 2999,
      "price_old": 3699,
      "price_date": "2026-12-01",
+     "promo_until": "2026-12-31"
+    },
+    {
+     "label": "12+512GB",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_myr": 3299,
+     "price_old": 3999,
+     "price_date": "2026-12-05",
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -3986,7 +3998,8 @@ window.RADAR_DATA = {
      "price_old": 4899,
      "price_date": "2026-09-14",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -5343,16 +5356,16 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "Y31s 5G",
    "launch_my": "2026-06",
-   "price_myr": 939,
+   "price_myr": 1199,
    "status": "在售",
-   "price_note": "11 月 30 日后 vivo 官网仍显示 6+128GB 紫色 RM939（黑色 RM999），截止日期未公布",
+   "price_note": "vivo 官网 6+128GB 闪购价 RM939 已结束，12 月 5 日起为 RM1,199（原价 RM1,299）；6+256GB RM1,299、8+256GB RM1,499，截止日期未公布",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 939,
+     "price_myr": 1199,
      "price_old": 1299,
      "launch_my": "2026-08",
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-05",
      "ram_gb": 6,
      "storage_gb": 128
     },
@@ -9395,7 +9408,7 @@ window.RADAR_DATA = {
    "price_myr": 6688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "华为官网优惠价 RM6,688，原价 RM8,688（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM6,688，原价 RM8,688，至 12 月 31 日",
    "variants": [
     {
      "label": "16+512GB",
@@ -9403,7 +9416,8 @@ window.RADAR_DATA = {
      "price_old": 8688,
      "price_date": "2026-12-01",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -15029,24 +15043,24 @@ window.RADAR_DATA = {
    "brand": "RedMagic",
    "model": "REDMAGIC Astra 2",
    "launch_my": "2026-09",
-   "price_myr": 3899,
+   "price_myr": 3599,
    "status": "在售",
    "image": "img/tablet/redmagic-astra-2.png",
-   "price_note": "REDMAGIC 大马官网 12 月 4 日调价：12+256GB RM3,899、16+512GB RM4,699（划线价 RM4,599 / RM5,399）",
+   "price_note": "REDMAGIC 大马官网 12 月 5 日回调：12+256GB RM3,599、16+512GB RM4,399（划线价 RM4,599 / RM5,399），截止日期未注明",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3899,
+     "price_myr": 3599,
      "price_old": 4599,
-     "price_date": "2026-12-04",
+     "price_date": "2026-12-05",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "16+512GB",
-     "price_myr": 4699,
+     "price_myr": 4399,
      "price_old": 5399,
-     "price_date": "2026-12-04",
+     "price_date": "2026-12-05",
      "ram_gb": 16,
      "storage_gb": 512
     }
@@ -15103,7 +15117,8 @@ window.RADAR_DATA = {
      "price_old": 3999,
      "price_date": "2026-11-02",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -15250,7 +15265,8 @@ window.RADAR_DATA = {
      "price_old": 5999,
      "price_date": "2026-11-28",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16528,7 +16544,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网优惠价 RM1,299，原价 RM1,599（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM1,299，原价 RM1,599，至 12 月 31 日",
    "variants": [
     {
      "label": "8+128GB",
@@ -16536,7 +16552,8 @@ window.RADAR_DATA = {
      "price_old": 1599,
      "price_date": "2026-12-01",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16586,17 +16603,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025 PaperMatte Edition",
    "launch_my": null,
-   "price_myr": 1899,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网优惠已于 11 月 30 日结束，恢复原价 RM1,899",
+   "price_note": "华为官网限时价 RM1,599（8+256GB），至 12 月 31 日，之后恢复 RM1,899",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1899,
-     "price_date": "2026-12-02",
+     "price_myr": 1599,
+     "price_date": "2026-12-05",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1899,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16702,7 +16721,7 @@ window.RADAR_DATA = {
    "price_myr": 949,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网 4+128GB 再降至 RM949（原价 RM1,099）；8+128GB 现价未单独核实，截止日期未公布",
+   "price_note": "华为官网限时价至 12 月 31 日：4+128GB RM949（原价 RM1,099）、8+128GB RM1,199（原价 RM1,299）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
@@ -16710,7 +16729,8 @@ window.RADAR_DATA = {
      "price_old": 1099,
      "price_date": "2026-12-01",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+128GB · Wi-Fi",
@@ -16718,7 +16738,8 @@ window.RADAR_DATA = {
      "price_date": "2026-11-30",
      "ram_gb": 8,
      "storage_gb": 128,
-     "price_old": 1299
+     "price_old": 1299,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -19170,7 +19191,7 @@ window.RADAR_DATA = {
    "price_myr": 144,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-5-max.png",
-   "price_note": "华为官网现价 RM144（官方原价 RM249，截止日期未公布）",
+   "price_note": "华为官网限时价 RM144（原价 RM249），至 12 月 14 日",
    "specs": {
     "driver": "10mm 动圈单元, 20 Hz - 20 kHz",
     "codecs": "LDAC, AAC, SBC, mSBC, Certified Hi-Res Audio Wireless",
@@ -19199,7 +19220,8 @@ window.RADAR_DATA = {
     "https://technave.com/gadget/HUAWEI-FreeBuds-SE-5-Max-Malaysia-Launch-Up-to-10-Hours-of-Battery-Life-and-Adaptive-ANC-priced-at-RM249-47800.html"
    ],
    "price_old": 249,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-14"
   },
   {
    "id": "nothing-headphone-1-pro",
@@ -19249,7 +19271,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-09",
    "price_myr": 399,
    "status": "在售",
-   "price_note": "华为官网现价 RM399（划线价 RM499）",
+   "price_note": "华为官网现价 RM399（划线价 RM499），至 12 月 31 日",
    "specs": {
     "driver": "11 mm 多孔均衡动圈单元, 20–40000 Hz",
     "codecs": "Authentic sound, LDAC, HWA Audio Wireless, Hi-Res",
@@ -19271,7 +19293,8 @@ window.RADAR_DATA = {
    "sources": [],
    "image": "img/earbuds/huawei-freebuds-neo.png",
    "price_old": 499,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-ear-3a",
@@ -20184,7 +20207,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "华为官网优惠价 RM699，原价 RM749（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM699，原价 RM749，至 12 月 31 日",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20211,7 +20234,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 749,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -20583,7 +20607,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "华为官网优惠价 RM299，原价 RM329（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM299，原价 RM329，至 12 月 31 日",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -20612,7 +20636,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 329,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -20623,7 +20648,7 @@ window.RADAR_DATA = {
    "price_myr": 159,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-4-anc.png",
-   "price_note": "华为官网优惠价 RM159，原价 RM249（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM159，原价 RM249，至 12 月 14 日",
    "specs": {
     "driver": "10mm, 20-20KHz",
     "codecs": "AAC, SBC, mSBC",
@@ -20639,7 +20664,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 249,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-14"
   },
   {
    "id": "huawei-freeclip",
@@ -20649,7 +20675,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 459,
    "status": "在售",
-   "price_note": "华为官网优惠价 RM459，原价 RM899（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM459，原价 RM899，至 12 月 31 日",
    "specs": {
     "weight_total_g": 55.7,
     "driver": "10.8mm",
@@ -20666,7 +20692,8 @@ window.RADAR_DATA = {
    "sources": [],
    "image": "img/earbuds/huawei-freeclip.png",
    "price_old": 899,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "infinix-ai-buds",
@@ -21120,7 +21147,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-open.png",
-   "price_note": "",
+   "price_note": "Nothing 大马官网现价 RM499（划线价 RM659），截止日期未注明",
    "specs": {
     "weight_total_g": 80,
     "driver": "14.2mm",
@@ -21136,7 +21163,8 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 659
   },
   {
    "id": "nothing-headphone-1",
@@ -22982,7 +23010,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7.png",
-   "price_note": "华为官网现价 RM1,099（划线价 RM1,199）",
+   "price_note": "华为官网现价 RM1,099（划线价 RM1,199），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317, PPI 352",
@@ -23014,7 +23042,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 1199,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-gt-7-pro",
@@ -23025,7 +23054,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7-pro.png",
-   "price_note": "华为官网现价 RM1,399（划线价 RM1,499）",
+   "price_note": "华为官网现价 RM1,399（划线价 RM1,499），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317",
@@ -23057,7 +23086,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 1499,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "redmi-watch-6-active",
@@ -23500,7 +23530,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1599
+   "price_old": 1599,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "vivo-watch-gt-2",
@@ -23698,7 +23729,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5-pro.png",
-   "price_note": "华为官网现价 RM899（划线价 RM1,099）",
+   "price_note": "华为官网现价 RM899（划线价 RM1,099），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 480 × 408, PPI 328",
@@ -23730,7 +23761,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 1099,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-ultimate-design-spring-edition",
@@ -23822,7 +23854,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "华为官网优惠价 RM1,099，原价 RM1,499（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网限时价 RM1,099（原价 RM1,499），至 12 月 31 日",
    "variants": [
     {
      "label": "43mm",
@@ -23831,7 +23863,8 @@ window.RADAR_DATA = {
      "price_date": "2026-12-01",
      "specs": {
       "case_mm": 43
-     }
+     },
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -24433,7 +24466,7 @@ window.RADAR_DATA = {
    "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "华为官网优惠价 RM1,499，原价 RM1,999（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网优惠价 RM1,499，原价 RM1,999，至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24459,7 +24492,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 1999,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -24470,7 +24504,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网优惠价 RM499，原价 RM599（11 月 30 日后华为官网仍维持，新的截止日期未公布）",
+   "price_note": "华为官网限时价 RM499（原价 RM599），至 12 月 10 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24497,7 +24531,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-10"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24508,7 +24543,7 @@ window.RADAR_DATA = {
    "price_myr": 549,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "",
+   "price_note": "华为官网限时价 RM549（原价 RM599），至 12 月 10 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24532,7 +24567,9 @@ window.RADAR_DATA = {
     "血氧"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 599,
+   "promo_until": "2026-12-10"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -26236,6 +26273,70 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "vivo-v80-fe",
+   "category": "phone",
+   "brand": "vivo",
+   "model": "V80 FE",
+   "launch_my": "2026-12",
+   "price_myr": null,
+   "status": "即将上市",
+   "image": null,
+   "price_note": "vivo 官网 E-Store 已上架（6+256GB，金 / 绿 / 黑三色），页面显示 Coming Soon、尚未标价；马来西亚售价与开卖日期尚未公布，未见官方发布消息",
+   "specs": {
+    "display_size_in": 6.59,
+    "display_type": "AMOLED",
+    "resolution": "2750×1260",
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "chipset": "Dimensity 7400 Turbo",
+    "antutu": null,
+    "ram_gb": 6,
+    "storage_gb": 256,
+    "main_cam_mp": 50,
+    "ultrawide_mp": null,
+    "tele_mp": null,
+    "zoom_x": null,
+    "front_mp": 50,
+    "battery_mah": 7000,
+    "wired_w": 90,
+    "wireless_w": null,
+    "weight_g": 201,
+    "thickness_mm": 7.8,
+    "ip": "IP68 / IP69",
+    "os": "OriginOS 7 (Android 17)",
+    "update_years": null,
+    "dimming": null,
+    "cooling": null,
+    "speakers": "立体声双扬声器",
+    "certs": null
+   },
+   "features": [
+    "50MP OIS 主摄",
+    "50MP 前置摄像头",
+    "前后 4K 录像",
+    "屏下光学指纹",
+    "90W 闪充 · 反向有线充电 · 旁路充电",
+    "红外遥控",
+    "NFC"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://shop.vivo.com/my/product/2790",
+    "https://www.lowyat.net/2026/409056/vivo-v80-fe-sirim-approval/",
+    "https://technave.com/gadget/vivo-V80-FE-Price-in-Malaysia-Specs-47798.html",
+    "https://nanoreview.net/en/phone/vivo-v80-fe"
+   ],
+   "variants": [
+    {
+     "label": "6+256GB",
+     "ram_gb": 6,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-12-05"
+    }
+   ]
+  },
+  {
    "id": "vivo-v80-5g",
    "category": "phone",
    "brand": "vivo",
@@ -27306,11 +27407,11 @@ window.RADAR_DATA = {
    "category": "watch",
    "brand": "OPPO",
    "model": "Watch 5",
-   "launch_my": "2026-11",
-   "price_myr": null,
-   "status": "预购",
+   "launch_my": "2026-12-05",
+   "price_myr": 699,
+   "status": "在售",
    "image": "img/watch/oppo-watch-5.png",
-   "price_note": "12 月 5 日大马发布；盲订已开放：付 RM50 订金，送 Pingu 保温杯（价值 RM159）与 RM50 回扣，预订期至 12 月 4 日；马来西亚售价尚未公布",
+   "price_note": "12 月 5 日起 OPPO 大马官网开卖，RM699（Twinkle Purple / Mint Green / Cool Black 三色），送 Pingu 限量保温杯（价值 RM159）",
    "specs": {
     "display_size_in": 1.85,
     "display_type": "AMOLED, 390 × 450, 322 PPI",
@@ -27351,9 +27452,11 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
+    "https://www.oppo.com/my/product/oppo-watch-5.P.P1101405",
     "https://www.oppo.com/en/accessories/watch-5/specs/",
     "https://www.lowyat.net/2026/410548/oppo-watch-5-pre-orders-malaysia/",
-    "https://www.oppo.com/my/product/oppo-watch-5-deal-pack.P.P1101403"
+    "https://www.oppo.com/my/product/oppo-watch-5-deal-pack.P.P1101403",
+    "https://www.oppo.com/my/accessories/watch-5/"
    ]
   },
   {
@@ -27409,6 +27512,104 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-05-oppo-watch-5-on-sale-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2026-12-05",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/product/oppo-watch-5.P.P1101405",
+   "title": "OPPO Watch 5 今天在大马开卖，官网售价 RM699",
+   "summary": "盲订结束后，OPPO Watch 5 于 12 月 5 日在 OPPO 大马官网开卖，售价 RM699，有紫、绿、黑三色，购买送 Pingu 限量保温杯（价值 RM159）。",
+   "device_ids": [
+    "oppo-watch-5"
+   ]
+  },
+  {
+   "id": "2026-12-05-vivo-v80-fe-listed-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-05",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2790",
+   "title": "vivo V80 FE 悄悄上架大马官网，显示 Coming Soon",
+   "summary": "vivo 官网 E-Store 已出现 V80 FE 页面，列出 6+256GB 版本与金、绿、黑三色，但尚未标价、图片为 Coming Soon；目前未见 vivo 大马官方发布消息，售价与开卖日期待公布。",
+   "device_ids": [
+    "vivo-v80-fe"
+   ]
+  },
+  {
+   "id": "2026-12-05-vivo-y31s-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-05",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2699",
+   "title": "vivo Y31s 5G 6+128GB 闪购价结束，官网回到 RM1,199",
+   "summary": "vivo 官网 E-Store 上 Y31s 5G 6+128GB 的 RM939 闪购价已结束，现为 RM1,199（原价 RM1,299）；6+256GB RM1,299、8+256GB RM1,499 不变。",
+   "device_ids": [
+    "vivo-y31s-5g"
+   ]
+  },
+  {
+   "id": "2026-12-05-huawei-matepad-pura-promo-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "优惠",
+   "date": "2026-12-05",
+   "source": "HUAWEI Malaysia Store",
+   "url": "https://consumer.huawei.com/my/offer/tablets/",
+   "title": "华为官网年底优惠：MatePad 11.5 PaperMatte 降至 RM1,599，多款优惠至 12 月 31 日",
+   "summary": "华为大马官网 MatePad 11.5 (2025) PaperMatte 版限时 RM1,599（原价 RM1,899）；Pura 90s Pro 12+256GB RM2,999、12+512GB RM3,299；官网显示 nova 16s 系列、Mate X7、MatePad 与多款手表耳机优惠至 12 月 31 日，Watch Fit 4 至 12 月 10 日。",
+   "device_ids": [
+    "huawei-matepad-11-5-2025-papermatte-edition",
+    "huawei-pura-90s-pro",
+    "huawei-nova-16s",
+    "huawei-mate-x7",
+    "huawei-watch-fit-4"
+   ]
+  },
+  {
+   "id": "2026-12-05-redmagic-astra-2-price-down-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-05",
+   "source": "REDMAGIC Malaysia",
+   "url": "https://my.redmagic.gg/products/redmagic-astra-2-gaming-tablet",
+   "title": "REDMAGIC Astra 2 官网价回落 RM300：RM3,599 起",
+   "summary": "12 月 4 日刚涨价的 REDMAGIC Astra 2 游戏平板，大马官网又回到 12+256GB RM3,599、16+512GB RM4,399（划线价 RM4,599 / RM5,399）。",
+   "device_ids": [
+    "redmagic-astra-2"
+   ]
+  },
+  {
+   "id": "2026-12-05-huawei-dec-10-global-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-05",
+   "source": "Huawei Central",
+   "url": "https://www.huaweicentral.com/huawei-global-foldable-mobile-launch-december-10/amp/",
+   "title": "华为 12 月 10 日伊斯坦布尔全球发布会：Pura X Max、Watch Air、FreeBuds 7 等八款新品",
+   "summary": "华为将于 12 月 10 日在伊斯坦布尔举行全球新品发布会，预计推出宽折叠 Pura X Max、6.9mm 超薄 Watch Air 与 FreeBuds 7 等八款产品；海外售价与大马上市安排尚未公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-05-nothing-ear-note-dec-8",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "传闻",
+   "date": "2026-12-05",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/11/24/nothing-ear-note-ai-recorder-teaser/",
+   "title": "Nothing Ear (note) 12 月 8 日发布：充电盒可录会议的 AI 笔记耳机",
+   "summary": "Nothing 确认 12 月 8 日发布 Ear (note)，铝制充电盒带 TALK / RECORD 实体键，耳机录通话、充电盒麦克风录现场会议并由 AI 整理笔记；售价、发售市场尚未公布，可能另有订阅服务。",
+   "device_ids": []
+  },
   {
    "id": "2026-12-04-honor-magic9-pro-max-on-sale-my",
    "region": "MY",

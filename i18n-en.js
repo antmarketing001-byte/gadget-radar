@@ -1157,7 +1157,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "HUAWEI Store price RM2,999 (struck-through RM3,699); end date not announced"
+   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 12+256GB RM2,999, 12+512GB RM3,299, then back to RM3,699 / RM3,999"
   },
   "huawei-pura-90s-pro-max": {
    "features": [
@@ -1713,7 +1713,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "After 30 November the vivo E-Store still lists the 6+128GB in purple at RM939 (black RM999); end date not announced"
+   "price_note": "The RM939 flash price for 6+128GB on the vivo E-Store has ended; from 5 Dec it is RM1,199 (regular RM1,299); 6+256GB RM1,299 and 8+256GB RM1,499, no end date shown"
   },
   "xiaomi-17t": {
    "features": [
@@ -3074,7 +3074,7 @@ window.RADAR_EN = {
     "dimming": "PWM 1440 Hz",
     "cooling": "Vapor chamber 3,550 mm²"
    },
-   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 until 31 Dec"
   },
   "oppo-a6x": {
    "features": [
@@ -5018,7 +5018,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "REDMAGIC Malaysia store prices changed on 4 Dec: 12+256GB RM3,899, 16+512GB RM4,699 (struck-through RM4,599 / RM5,399)"
+   "price_note": "REDMAGIC Malaysia store prices back down on 5 Dec: 12+256GB RM3,599, 16+512GB RM4,399 (struck-through RM4,599 / RM5,399), no end date shown"
   },
   "matepad-air-2026": {
    "specs": {
@@ -5463,7 +5463,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
    },
-   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 until 31 Dec"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5485,7 +5485,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
    },
-   "price_note": "HUAWEI Store promo ended on 30 November; back to the regular RM1,899"
+   "price_note": "HUAWEI Store limited-time price RM1,599 (8+256GB) until 31 Dec, then back to RM1,899"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -5516,7 +5516,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store cut the 4+128GB again to RM949 (regular RM1,099); 8+128GB price not checked separately; end date not announced"
+   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 4+128GB RM949 (regular RM1,099), 8+128GB RM1,199 (regular RM1,299)"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -6168,7 +6168,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10mm Dynamic Driver Unit, 20 Hz - 20 kHz"
    },
-   "price_note": "HUAWEI Store price RM144 (official price RM249, end date not announced)"
+   "price_note": "HUAWEI Store limited-time price RM144 (regular RM249) until 14 Dec"
   },
   "nothing-headphone-1-pro": {
    "features": [
@@ -6193,7 +6193,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm multi-hole equalization dynamic driver, 20–40000 Hz"
    },
-   "price_note": "HUAWEI Store price RM399 (struck-through RM499)"
+   "price_note": "HUAWEI Store price RM399 (struck-through RM499), until 31 Dec"
   },
   "nothing-ear-3a": {
    "features": [
@@ -6614,7 +6614,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM699, regular price RM749 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM699, regular price RM749 until 31 Dec"
   },
   "redmi-buds-8-lite": {
    "features": [
@@ -6768,20 +6768,20 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm quad-magnet dynamic driver unit, 20 Hz to 40 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM299, regular price RM329 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM299, regular price RM329 until 31 Dec"
   },
   "huawei-freebuds-se-4-anc": {
    "features": [
     "10-min charge: 4 Hour"
    ],
-   "price_note": "HUAWEI Store promo price RM159, regular price RM249 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM159, regular price RM249 until 14 Dec"
   },
   "huawei-freeclip": {
    "features": [
     "2 mics",
     "10-min charge: 3 Hour"
    ],
-   "price_note": "HUAWEI Store promo price RM459, regular price RM899 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM459, regular price RM899 until 31 Dec"
   },
   "infinix-ai-buds": {
    "features": [
@@ -6907,7 +6907,8 @@ window.RADAR_EN = {
    "features": [
     "2 mics",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "Nothing Malaysia store price RM499 (struck-through RM659), no end date shown"
   },
   "nothing-headphone-1": {
    "features": [
@@ -7531,7 +7532,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer, Gyroscope, Magnetometer, Optical heart rate, Barometer"
    },
-   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199)"
+   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199), until 31 Dec"
   },
   "huawei-watch-gt-7-pro": {
    "features": [
@@ -7558,7 +7559,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer sensor, Gyroscope sensor, Magnetometer, Optical heart rate"
    },
-   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499)"
+   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499), until 31 Dec"
   },
   "redmi-watch-6-active": {
    "features": [
@@ -7900,7 +7901,7 @@ window.RADAR_EN = {
     "water": "Mid-frame: Aluminum alloy, Bezel: Titanium alloy, 5 ATM",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099)"
+   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099), until 31 Dec"
   },
   "huawei-watch-ultimate-design-spring-edition": {
    "features": [
@@ -7969,7 +7970,7 @@ window.RADAR_EN = {
     "water": "5 ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store promo price RM1,099, regular price RM1,499 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store limited-time price RM1,099 (regular RM1,499) until 31 Dec"
   },
   "oppo-watch-x3": {
    "features": [
@@ -8251,7 +8252,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 until 31 Dec"
   },
   "huawei-watch-fit-4": {
    "features": [
@@ -8268,7 +8269,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "HUAWEI Store promo price RM499, regular price RM599 (still on the HUAWEI Store after 30 November; new end date not announced)"
+   "price_note": "HUAWEI Store limited-time price RM499 (regular RM599) until 10 Dec"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8284,7 +8285,8 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode",
     "Blood Oxygen"
-   ]
+   ],
+   "price_note": "HUAWEI Store limited-time price RM549 (regular RM599) until 10 Dec"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -9582,7 +9584,7 @@ window.RADAR_EN = {
    "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian launch on 8 December, price and specs not announced yet"
   },
   "oppo-watch-5": {
-   "price_note": "Malaysian launch on 5 December; blind pre-orders open: RM50 deposit with a Pingu tumbler (worth RM159) and an RM50 rebate, until 4 December; Malaysian price not announced yet",
+   "price_note": "On sale on the OPPO Malaysia store from 5 Dec at RM699 (Twinkle Purple / Mint Green / Cool Black), with a free limited-edition Pingu tumbler (worth RM159)",
    "specs": {
     "gps": "Bluetooth 5.2, Beidou, GPS, Galileo, GLONASS, QZSS"
    },
@@ -9623,6 +9625,22 @@ window.RADAR_EN = {
     "3.5 mm headphone jack",
     "Choice of three folio cases"
    ]
+  },
+  "vivo-v80-fe": {
+   "price_note": "Listed on the vivo E-Store (6+256GB; gold, green, black) with a Coming Soon page and no price yet; Malaysian price and sale date not announced, no official announcement seen",
+   "specs": {
+    "speakers": "Stereo speakers"
+   },
+   "features": [
+    "50MP OIS main camera",
+    "50MP front camera",
+    "Front & rear 4K video",
+    "Optical in-display fingerprint",
+    "90W FlashCharge · reverse wired charging · bypass charging",
+    "IR blaster",
+    "NFC"
+   ],
+   "ai_features": []
   }
  },
  "news": {
@@ -10137,6 +10155,34 @@ window.RADAR_EN = {
   "2026-12-03-xiaomi-18-revealed": {
    "title": "Xiaomi 18 revealed with Pro-level camera, no rear screen",
    "summary": "Xiaomi showed the base Xiaomi 18 on 3 December, reportedly with a 200MP main camera and without the Pro’s rear display; it launches in China in December, with wider availability expected next year."
+  },
+  "2026-12-05-oppo-watch-5-on-sale-my": {
+   "title": "OPPO Watch 5 goes on sale in Malaysia today at RM699",
+   "summary": "After the blind pre-order, the OPPO Watch 5 went on sale on the OPPO Malaysia store on 5 December at RM699 in purple, green and black, with a free limited-edition Pingu tumbler (worth RM159)."
+  },
+  "2026-12-05-vivo-v80-fe-listed-my": {
+   "title": "vivo V80 FE quietly listed on vivo's Malaysian store as Coming Soon",
+   "summary": "A vivo V80 FE page has appeared on the vivo E-Store with a 6+256GB version in gold, green and black, but no price yet and a Coming Soon picture; vivo Malaysia has not announced it, and the price and sale date are still to come."
+  },
+  "2026-12-05-vivo-y31s-price-my": {
+   "title": "vivo Y31s 5G 6+128GB flash price ends, back to RM1,199",
+   "summary": "The RM939 flash price for the vivo Y31s 5G 6+128GB on the vivo E-Store has ended; it now sells for RM1,199 (regular RM1,299), while 6+256GB (RM1,299) and 8+256GB (RM1,499) are unchanged."
+  },
+  "2026-12-05-huawei-matepad-pura-promo-my": {
+   "title": "HUAWEI year-end deals: MatePad 11.5 PaperMatte down to RM1,599, many offers run to 31 Dec",
+   "summary": "On the HUAWEI Malaysia store the MatePad 11.5 (2025) PaperMatte Edition is RM1,599 for a limited time (regular RM1,899), and the Pura 90s Pro is RM2,999 (12+256GB) / RM3,299 (12+512GB); the store shows the nova 16s series, Mate X7, MatePads and many watches and earbuds on offer until 31 Dec, and the Watch Fit 4 until 10 Dec."
+  },
+  "2026-12-05-redmagic-astra-2-price-down-my": {
+   "title": "REDMAGIC Astra 2 drops back RM300 to RM3,599 on the official store",
+   "summary": "A day after its price rise, the REDMAGIC Astra 2 gaming tablet is back to RM3,599 (12+256GB) and RM4,399 (16+512GB) on the Malaysian store (struck-through RM4,599 / RM5,399)."
+  },
+  "2026-12-05-huawei-dec-10-global-launch": {
+   "title": "Huawei's 10 Dec global launch in Istanbul: Pura X Max, Watch Air, FreeBuds 7 and more",
+   "summary": "Huawei holds a global launch in Istanbul on 10 December, expected to bring eight products including the wide Pura X Max foldable, the 6.9mm Watch Air and FreeBuds 7; global pricing and Malaysian plans are not announced yet."
+  },
+  "2026-12-05-nothing-ear-note-dec-8": {
+   "title": "Nothing Ear (note) launches 8 Dec: AI note-taking earbuds whose case records meetings",
+   "summary": "Nothing has confirmed the Ear (note) for 8 December: an aluminium case with TALK / RECORD buttons, earbuds that record calls and case microphones that capture in-person meetings for AI notes; price and markets are not announced, and a subscription may be involved."
   }
  }
 };
