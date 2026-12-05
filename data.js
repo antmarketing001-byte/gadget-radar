@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-05T15:32:00+08:00",
+ "updated": "2026-12-05T15:34:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -5914,11 +5914,19 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C81 Pro",
    "launch_my": "2026-05",
-   "price_myr": 679,
+   "price_myr": 449,
    "status": "在售",
    "image": "img/phone/poco-c81-pro.png",
-   "price_note": "官网现价 RM679（4+128GB）/ RM759（4+256GB），划线价 RM699 / RM799，未标明截止日期",
+   "price_note": "小米官网现价 RM449（4+64GB，目前缺货、显示 Notify Me）/ RM679（4+128GB）/ RM759（4+256GB），划线价 RM459 / RM699 / RM799，未标明截止日期",
    "variants": [
+    {
+     "label": "4+64GB",
+     "price_myr": 449,
+     "price_old": 459,
+     "price_date": "2026-12-05",
+     "ram_gb": 4,
+     "storage_gb": 64
+    },
     {
      "label": "4+128GB",
      "price_myr": 679,
@@ -27014,19 +27022,19 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "即将上市",
    "image": "img/earbuds/sony-mdr-3r.png",
-   "price_note": "有线耳机（USB-C）；Sony 大马官网 12 月 2 日改价：银色 RM299、黑色 RM399，仍显示「Notify Me」，尚未开卖；预计 2027 年 1 月到货",
+   "price_note": "有线耳机（USB-C）；Sony 大马官网：银色 RM299、黑色 RM399，两色都显示「Notify Me」，尚未开卖；预计 2027 年 1 月到货",
    "variants": [
     {
-     "label": "标准版",
-     "label_en": "Standard",
+     "label": "银色",
+     "label_en": "Silver",
      "price_myr": 299,
-     "price_date": "2026-12-02"
+     "price_date": "2026-12-05"
     },
     {
-     "label": "Stranger Things 版",
-     "label_en": "Stranger Things Edition",
-     "price_myr": 299,
-     "price_date": "2026-11-21"
+     "label": "黑色",
+     "label_en": "Black",
+     "price_myr": 399,
+     "price_date": "2026-12-05"
     }
    ],
    "specs": {
@@ -27043,7 +27051,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://soyacincau.com/2026/11/06/sony-mdr-3r-retro-headphones-usb-c-price-malaysia/"
+    "https://soyacincau.com/2026/11/06/sony-mdr-3r-retro-headphones-usb-c-price-malaysia/",
+    "https://store.sony.com.my/products/mdr-3r"
    ]
   },
   {

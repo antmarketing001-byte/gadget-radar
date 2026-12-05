@@ -1897,7 +1897,7 @@ window.RADAR_EN = {
     "speakers": "Single speaker",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "Official store now RM679 (4+128GB) / RM759 (4+256GB), struck-through RM699 / RM799; no end date shown"
+   "price_note": "Xiaomi store now RM449 (4+64GB, out of stock, showing Notify Me) / RM679 (4+128GB) / RM759 (4+256GB), struck-through RM459 / RM699 / RM799; no end date shown"
   },
   "poco-m8s-5g": {
    "features": [
@@ -9377,7 +9377,7 @@ window.RADAR_EN = {
    }
   },
   "sony-mdr-3r": {
-   "price_note": "Wired headphones (USB-C); Sony Store Malaysia repriced on 2 December: Silver RM299, Black RM399, still showing \"Notify Me\" and not on sale yet; expected January 2027",
+   "price_note": "Wired headphones (USB-C); Sony Store Malaysia: Silver RM299, Black RM399, both showing \"Notify Me\" and not on sale yet; expected January 2027",
    "features": [
     "Wired USB-C, no charging or pairing",
     "In-line remote and mic",
