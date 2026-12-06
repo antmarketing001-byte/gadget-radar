@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-05T15:34:00+08:00",
+ "updated": "2026-12-06T13:38:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -659,7 +659,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-04",
    "price_myr": 5699,
    "status": "在售",
-   "price_note": "12 月 4 日起开卖：官网标价 RM5,999（12+512GB，单一版本），结账用 RM300 回扣码后 RM5,699，未标明截止日期；另送保护壳、延长保修等赠品",
+   "price_note": "官网标价 RM5,999（12+512GB，单一版本），结账用 RM300 专属优惠券后 RM5,699，券有效至 12 月 31 日；另送保护壳、延长保修等赠品",
    "specs": {
     "display_size_in": 6.8,
     "display_type": "OLED",
@@ -725,7 +725,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5699,
      "price_old": 5999,
-     "price_date": "2026-12-04"
+     "price_date": "2026-12-06",
+     "promo_until": "2026-12-31"
     }
    ]
   },
@@ -1356,7 +1357,7 @@ window.RADAR_DATA = {
    "price_myr": 8699,
    "status": "在售",
    "image": "img/phone/vivo-x-fold6.png",
-   "price_note": "vivo 官网优惠结束，恢复官方价 RM8,699",
+   "price_note": "vivo 官网售价 RM8,699；据 SoyaCincau（12 月 6 日），另有 RM400 现金回扣（折后 RM8,299）及价值 RM3,760 的赠品，官网价格未变",
    "variants": [
     {
      "label": "12+512GB",
@@ -1425,7 +1426,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/408574/vivo-x-fold6-malaysia-launch/",
     "https://ecentral.my/vivo-x-fold6",
     "https://www.vivo.com/my/products/x-fold6",
-    "https://nanoreview.net/en/phone/vivo-x-fold6"
+    "https://nanoreview.net/en/phone/vivo-x-fold6",
+    "https://soyacincau.com/2026/12/06/vivo-x-fold-6-malaysia-launch-price-specs/"
    ]
   },
   {
@@ -4056,15 +4058,16 @@ window.RADAR_DATA = {
    "price_myr": 1449,
    "status": "在售",
    "image": "img/phone/nothing-phone-4b.png",
-   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM1,599",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,599",
    "variants": [
     {
      "label": "8+128GB",
      "price_myr": 1449,
      "price_old": 1599,
-     "price_date": "2026-11-28",
+     "price_date": "2026-12-06",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -6347,15 +6350,16 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/nothing-phone-4a.png",
-   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM2,199",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM2,199",
    "variants": [
     {
      "label": "12+256GB",
      "price_myr": 1999,
-     "price_date": "2026-11-28",
+     "price_date": "2026-12-06",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_old": 2199
+     "price_old": 2199,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -10426,7 +10430,7 @@ window.RADAR_DATA = {
    "launch_my": "2025-07",
    "price_myr": 2399,
    "status": "在售",
-   "price_note": "12+256GB RM2,399 / 16+512GB RM2,799（原价 RM2,599 / RM2,999），Nothing 官网黑色星期五优惠价，截止日期未注明",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日：12+256GB RM2,399 / 16+512GB RM2,799（原价 RM2,599 / RM2,999）",
    "variants": [
     {
      "label": "12+256GB",
@@ -10434,7 +10438,8 @@ window.RADAR_DATA = {
      "price_old": 2599,
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_date": "2026-11-28"
+     "price_date": "2026-12-06",
+     "promo_until": "2026-12-31"
     },
     {
      "label": "16+512GB",
@@ -10442,7 +10447,8 @@ window.RADAR_DATA = {
      "price_old": 2999,
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_date": "2026-11-28"
+     "price_date": "2026-12-06",
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -11495,15 +11501,16 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM1,499",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,499",
    "variants": [
     {
      "label": "12+256GB",
      "price_myr": 1399,
      "price_old": 1499,
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-06",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -11551,15 +11558,16 @@ window.RADAR_DATA = {
    "price_myr": 1109,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a-lite.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM1,199",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,199",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 1109,
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-06",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1199
+     "price_old": 1199,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -19240,7 +19248,7 @@ window.RADAR_DATA = {
    "price_myr": 1349,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-1-pro.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM1,499",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,499",
    "specs": {
     "driver": "40mm, 13 × 8 mm, 3.2 × 6.0 × 1.15 mm, 20 Hz - 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LC3",
@@ -19269,7 +19277,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 1499,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-freebuds-neo",
@@ -19313,7 +19322,7 @@ window.RADAR_DATA = {
    "price_myr": 349,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3a.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM399",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM399",
    "specs": {
     "driver": "12mm, 20 Hz - 40000 Hz, PMI+TPU",
     "codecs": "LDAC, SBC, AAC",
@@ -19341,7 +19350,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 399,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "oppo-enco-buds3s",
@@ -19900,7 +19910,7 @@ window.RADAR_DATA = {
    "price_myr": 659,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-a.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM699",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM699",
    "specs": {
     "driver": "40mm, RF 20 Hz 到 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC 與 HI-RES 認證",
@@ -19930,7 +19940,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 699,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "oppo-enco-clip2-open-earbuds",
@@ -20290,7 +20301,7 @@ window.RADAR_DATA = {
    "price_myr": 629,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3.png",
-   "price_note": "Nothing 官网黑色星期五优惠价，截止日期未注明；原价 RM759",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM759",
    "specs": {
     "anc": true,
     "driver": "12mm 动圈",
@@ -20317,7 +20328,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 759,
-   "price_date": "2026-11-28"
+   "price_date": "2026-11-28",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "airpods-pro-3",
@@ -21024,7 +21036,7 @@ window.RADAR_DATA = {
    "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-buds-pro-2.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM299",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM299",
    "specs": {
     "weight_total_g": 55.8,
     "driver": "11mm, 6mm",
@@ -21046,7 +21058,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 299,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-cmf-headphone-pro",
@@ -21057,7 +21070,7 @@ window.RADAR_DATA = {
    "price_myr": 389,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-headphone-pro.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM429",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM429",
    "specs": {
     "driver": "40mm, 20 Hz – 20 kHz",
     "codecs": "AAC、SBC、LDAC, Hi-Res",
@@ -21084,7 +21097,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 429,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-ear",
@@ -24104,7 +24118,7 @@ window.RADAR_DATA = {
    "price_myr": 369,
    "status": "在售",
    "image": "img/watch/cmf-watch-3-pro.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM419",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM419",
    "specs": {
     "display_size_in": 1.43,
     "case_mm": null,
@@ -24141,7 +24155,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 419,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-gt6-pro",
@@ -26578,7 +26593,7 @@ window.RADAR_DATA = {
    "price_myr": 300,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-clip-pro.png",
-   "price_note": "Nothing 官网优惠价，截止日期未注明；原价 RM359",
+   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM359",
    "specs": {
     "anc": false,
     "driver": "10.8mm 双磁动圈单元",
@@ -26604,7 +26619,8 @@ window.RADAR_DATA = {
     "https://my.nothing.tech/collections/sale"
    ],
    "price_old": 359,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "xiaomi-18-pro",
@@ -27417,10 +27433,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch 5",
    "launch_my": "2026-12-05",
-   "price_myr": 699,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/watch/oppo-watch-5.png",
-   "price_note": "12 月 5 日起 OPPO 大马官网开卖，RM699（Twinkle Purple / Mint Green / Cool Black 三色），送 Pingu 限量保温杯（价值 RM159）",
+   "price_note": "OPPO 大马官网售价：薄荷绿 / 酷黑 RM599，闪耀紫（Luster-Silk 珠光工艺）RM699；首卖送 Pingu 限量保温杯（价值 RM159，送完即止）",
    "specs": {
     "display_size_in": 1.85,
     "display_type": "AMOLED, 390 × 450, 322 PPI",
@@ -27465,7 +27481,22 @@ window.RADAR_DATA = {
     "https://www.oppo.com/en/accessories/watch-5/specs/",
     "https://www.lowyat.net/2026/410548/oppo-watch-5-pre-orders-malaysia/",
     "https://www.oppo.com/my/product/oppo-watch-5-deal-pack.P.P1101403",
-    "https://www.oppo.com/my/accessories/watch-5/"
+    "https://www.oppo.com/my/accessories/watch-5/",
+    "https://soyacincau.com/2026/12/05/oppo-watch-5-malaysia-launch-price-specs/"
+   ],
+   "variants": [
+    {
+     "label": "薄荷绿 / 酷黑",
+     "label_en": "Mint Green / Cool Black",
+     "price_myr": 599,
+     "price_date": "2026-12-06"
+    },
+    {
+     "label": "闪耀紫",
+     "label_en": "Twinkle Purple",
+     "price_myr": 699,
+     "price_date": "2026-12-06"
+    }
    ]
   },
   {
@@ -27522,6 +27553,52 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-06-nothing-year-end-deals-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-06",
+   "source": "ProductNation",
+   "url": "https://productnation.co/my/32403/nothing-phone-4a-cmf-year-end-deals-malaysia-K7yr/",
+   "title": "Nothing 大马年终优惠至 12 月 31 日：Phone (4a) RM1,999、Phone (3) RM2,399 起",
+   "summary": "Nothing 与 CMF 年终优惠从 12 月 1 日起在官网进行至 12 月 31 日：Phone (4a) RM1,999（原价 RM2,199）、Phone (4b) RM1,449、Phone (3) RM2,399 起，Ear (3)、Headphone (1) Pro 等耳机同步降价；手机优惠不适用于 Shopee、Lazada 和 TikTok Shop。",
+   "device_ids": [
+    "nothing-phone-4a",
+    "nothing-phone-4b",
+    "nothing-phone-3",
+    "nothing-phone-3a",
+    "nothing-phone-3a-lite",
+    "nothing-ear-3",
+    "nothing-headphone-1-pro"
+   ]
+  },
+  {
+   "id": "2026-12-06-vivo-x-fold6-rebate-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-06",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/06/vivo-x-fold-6-malaysia-launch-price-specs/",
+   "title": "vivo X Fold6 大马推 RM400 现金回扣，折后 RM8,299",
+   "summary": "据 SoyaCincau，vivo X Fold6（12+512GB）在 RM8,699 售价之外提供 RM400 现金回扣，并送价值 RM3,760 的创作者礼包和 3 个月 Google AI Pro；vivo 官网标价仍为 RM8,699。",
+   "device_ids": [
+    "vivo-x-fold6"
+   ]
+  },
+  {
+   "id": "2026-12-06-tecno-future-lens-concepts",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-06",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410958/tecno-smartphone-photography-concepts/",
+   "title": "Tecno 展示概念相机：一颗 200MP 传感器配三支可旋转镜头",
+   "summary": "Tecno 在 Future Lens 活动上展示三款影像概念，其中「单传感器全焦段」方案用一颗 200MP 1/1.56 英寸传感器，配 15mm、23mm、70mm 三支镜头，由压电马达旋转切换。",
+   "device_ids": []
+  },
+  {
    "id": "2026-12-05-oppo-watch-5-on-sale-my",
    "region": "MY",
    "category": "watch",
@@ -27529,8 +27606,8 @@ window.RADAR_DATA = {
    "date": "2026-12-05",
    "source": "OPPO Malaysia Store",
    "url": "https://www.oppo.com/my/product/oppo-watch-5.P.P1101405",
-   "title": "OPPO Watch 5 今天在大马开卖，官网售价 RM699",
-   "summary": "盲订结束后，OPPO Watch 5 于 12 月 5 日在 OPPO 大马官网开卖，售价 RM699，有紫、绿、黑三色，购买送 Pingu 限量保温杯（价值 RM159）。",
+   "title": "OPPO Watch 5 今天在大马开卖，官网售价 RM599 起",
+   "summary": "盲订结束后，OPPO Watch 5 于 12 月 5 日在 OPPO 大马官网开卖：薄荷绿、酷黑 RM599，珠光工艺的闪耀紫 RM699，首卖送 Pingu 限量保温杯（价值 RM159）。",
    "device_ids": [
     "oppo-watch-5"
    ]
@@ -27648,6 +27725,18 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "2026-12-04-galaxy-s27-privacy-display",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-04",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410859/samsung-galaxy-s27-pro-privacy-display/",
+   "title": "传 Galaxy S27 Pro 与 S27 Ultra 都有防窥屏，但 Ultra 用新一代",
+   "summary": "爆料者称 Galaxy S27 Pro 将沿用 S26 Ultra 的防窥屏技术，S27 Ultra 则改用新一代方案，以改善开启后画面发灰、亮度下降等问题。",
+   "device_ids": []
+  },
+  {
    "id": "2026-12-03-xiaomi-18-revealed",
    "region": "INTL",
    "category": "phone",
@@ -27702,6 +27791,34 @@ window.RADAR_DATA = {
    "device_ids": [
     "sony-wf-1000xm5",
     "sony-wf-c510"
+   ]
+  },
+  {
+   "id": "2026-12-03-galaxy-watch8-one-ui-9-watch",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "系统",
+   "date": "2026-12-03",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410803/samsung-galaxy-watch8-one-ui-9-watch/",
+   "title": "Galaxy Watch8 系列开始推送 One UI 9 Watch，新增 Vitals 等健康功能",
+   "summary": "三星开始为 Galaxy Watch8 系列推送 One UI 9 Watch，旧款手表也能用上 Vitals 夜间五项指标监测、心脏健康评分、每日心肺负荷和体能指数等新健康功能。",
+   "device_ids": [
+    "samsung-galaxy-watch8"
+   ]
+  },
+  {
+   "id": "2026-12-03-iphone-duo-parts-shortage",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-03",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410795/apple-iphone-duo-parts-shortage/",
+   "title": "传苹果 iPhone Duo 维修零件短缺，屏幕备件吃紧",
+   "summary": "据彭博社 Mark Gurman，受铰链导致的屏幕问题影响，苹果 iPhone Duo 的屏幕等维修零件出现短缺，门店可为用户订购零件、请其等候或直接换新机，苹果称问题将很快解决。",
+   "device_ids": [
+    "iphone-duo"
    ]
   },
   {

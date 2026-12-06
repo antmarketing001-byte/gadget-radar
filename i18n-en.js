@@ -37,7 +37,7 @@ window.RADAR_EN = {
    }
   },
   "honor-magic9-pro-max": {
-   "price_note": "On sale from 4 December: listed at RM5,999 on the official store (12+512GB, single version), RM5,699 with the RM300 rebate code at checkout, no end date stated; free case, extended warranty and other gifts",
+   "price_note": "Listed at RM5,999 on the official store (12+512GB, single version); RM5,699 with the RM300 exclusive voucher at checkout, valid until 31 Dec; free case, extended warranty and other gifts",
    "features": [
     "Silicon-carbon battery",
     "ARRI CINEMA (ARRI LogC3 recording, 87 ARRI Looks)",
@@ -239,7 +239,7 @@ window.RADAR_EN = {
    }
   },
   "vivo-x-fold6": {
-   "price_note": "Promo over on the vivo E-Store; back to the official RM8,699",
+   "price_note": "RM8,699 on the vivo E-Store; SoyaCincau (6 Dec) reports an extra RM400 cash rebate (RM8,299 after rebate) and gifts worth RM3,760; the store price itself is unchanged",
    "features": [
     "Dual-Screen Fingerprint Sensors",
     "IR Blaster",
@@ -1193,7 +1193,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM1,599"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,599"
   },
   "oppo-reno16-5g": {
    "features": [
@@ -2025,7 +2025,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM2,199"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM2,199"
   },
   "honor-500-smart-5g": {
    "features": [
@@ -3400,7 +3400,7 @@ window.RADAR_EN = {
    }
   },
   "nothing-phone-3": {
-   "price_note": "12+256GB RM2,399 / 16+512GB RM2,799 (regular RM2,599 / RM2,999), Nothing.tech Black Friday price, no end date shown",
+   "price_note": "Nothing.tech year-end deal until 31 Dec: 12+256GB RM2,399 / 16+512GB RM2,799 (regular RM2,599 / RM2,999)",
    "features": [
     "Glyph Matrix rear display",
     "Glyph Toys",
@@ -3782,7 +3782,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing store promo price, end date not stated; regular price RM1,499"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,499"
   },
   "nothing-phone-3a-lite": {
    "features": [
@@ -3803,7 +3803,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Single speaker"
    },
-   "price_note": "Nothing store promo price, end date not stated; regular price RM1,199"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,199"
   },
   "nothing-phone-3a-pro": {
    "features": [
@@ -6181,7 +6181,7 @@ window.RADAR_EN = {
     "Hi-Res AUX",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "Nothing store promo price, end date not stated; regular price RM1,499"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,499"
   },
   "huawei-freebuds-neo": {
    "features": [
@@ -6203,7 +6203,7 @@ window.RADAR_EN = {
     "LED",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "Nothing store promo price, end date not stated; regular price RM399"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM399"
   },
   "oppo-enco-buds3s": {
    "features": [
@@ -6479,7 +6479,7 @@ window.RADAR_EN = {
     "driver": "40mm, RF 20 Hz 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC HI-RES"
    },
-   "price_note": "Nothing store promo price, end date not stated; regular price RM699"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM699"
   },
   "oppo-enco-clip2-open-earbuds": {
    "features": [
@@ -6642,7 +6642,7 @@ window.RADAR_EN = {
     "Up to 45dB real-time adaptive ANC",
     "10-minute charge for 10 hours"
    ],
-   "price_note": "Nothing.tech Black Friday price, no end date shown; regular RM759"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM759"
   },
   "airpods-pro-3": {
    "specs": {
@@ -6877,7 +6877,7 @@ window.RADAR_EN = {
     "3 mics",
     "10-min charge: 3 Hour"
    ],
-   "price_note": "Nothing store promo price, end date not stated; regular price RM299"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM299"
   },
   "nothing-cmf-headphone-pro": {
    "features": [
@@ -6889,7 +6889,7 @@ window.RADAR_EN = {
     "LOW LATENCY FOR RESPONSIVE USER EXPERIENCE",
     "LED"
    ],
-   "price_note": "Nothing store promo price, end date not stated; regular price RM429"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM429"
   },
   "nothing-ear": {
    "features": [
@@ -8085,7 +8085,7 @@ window.RADAR_EN = {
    "ai_features": [
     "ChatGPT voice assistant"
    ],
-   "price_note": "Nothing store promo price, end date not stated; regular price RM419"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM419"
   },
   "huawei-watch-gt6-pro": {
    "specs": {
@@ -9101,7 +9101,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8mm dual-magnet dynamic driver"
    },
-   "price_note": "Nothing store promo price, end date not stated; regular price RM359"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM359"
   },
   "realme-16-pro-5g-harry-potter-edition": {
    "features": [
@@ -9584,7 +9584,7 @@ window.RADAR_EN = {
    "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian launch on 8 December, price and specs not announced yet"
   },
   "oppo-watch-5": {
-   "price_note": "On sale on the OPPO Malaysia store from 5 Dec at RM699 (Twinkle Purple / Mint Green / Cool Black), with a free limited-edition Pingu tumbler (worth RM159)",
+   "price_note": "OPPO Malaysia store: Mint Green / Cool Black RM599, Twinkle Purple (Luster-Silk finish) RM699; first-sale gift: limited-edition Pingu tumbler (worth RM159, while stocks last)",
    "specs": {
     "gps": "Bluetooth 5.2, Beidou, GPS, Galileo, GLONASS, QZSS"
    },
@@ -10157,8 +10157,8 @@ window.RADAR_EN = {
    "summary": "Xiaomi showed the base Xiaomi 18 on 3 December, reportedly with a 200MP main camera and without the Pro’s rear display; it launches in China in December, with wider availability expected next year."
   },
   "2026-12-05-oppo-watch-5-on-sale-my": {
-   "title": "OPPO Watch 5 goes on sale in Malaysia today at RM699",
-   "summary": "After the blind pre-order, the OPPO Watch 5 went on sale on the OPPO Malaysia store on 5 December at RM699 in purple, green and black, with a free limited-edition Pingu tumbler (worth RM159)."
+   "title": "OPPO Watch 5 goes on sale in Malaysia today from RM599",
+   "summary": "After the blind pre-order, the OPPO Watch 5 went on sale on the OPPO Malaysia store on 5 December: Mint Green and Cool Black at RM599, the pearlescent Twinkle Purple at RM699, with a free limited-edition Pingu tumbler (worth RM159) for first buyers."
   },
   "2026-12-05-vivo-v80-fe-listed-my": {
    "title": "vivo V80 FE quietly listed on vivo's Malaysian store as Coming Soon",
@@ -10183,6 +10183,30 @@ window.RADAR_EN = {
   "2026-12-05-nothing-ear-note-dec-8": {
    "title": "Nothing Ear (note) launches 8 Dec: AI note-taking earbuds whose case records meetings",
    "summary": "Nothing has confirmed the Ear (note) for 8 December: an aluminium case with TALK / RECORD buttons, earbuds that record calls and case microphones that capture in-person meetings for AI notes; price and markets are not announced, and a subscription may be involved."
+  },
+  "2026-12-06-nothing-year-end-deals-my": {
+   "title": "Nothing Malaysia year-end deals until 31 Dec: Phone (4a) RM1,999, Phone (3) from RM2,399",
+   "summary": "Nothing and CMF year-end deals run on Nothing.tech from 1 to 31 December: Phone (4a) RM1,999 (regular RM2,199), Phone (4b) RM1,449, Phone (3) from RM2,399, with Ear (3), Headphone (1) Pro and other audio also discounted; the phone deals do not apply on Shopee, Lazada or TikTok Shop."
+  },
+  "2026-12-06-vivo-x-fold6-rebate-my": {
+   "title": "vivo X Fold6 gets a RM400 cash rebate in Malaysia, RM8,299 after rebate",
+   "summary": "According to SoyaCincau, the vivo X Fold6 (12+512GB, RM8,699) comes with a RM400 cash rebate plus a creator gift set and three months of Google AI Pro worth RM3,760; the vivo E-Store still lists it at RM8,699."
+  },
+  "2026-12-06-tecno-future-lens-concepts": {
+   "title": "Tecno camera concept puts three rotating lenses on one 200MP sensor",
+   "summary": "At its Future Lens event Tecno showed three imaging concepts; the \"One-Sensor, Full-Focal\" design uses a single 200MP 1/1.56-inch sensor with 15mm, 23mm and 70mm lenses on a turntable moved by a piezoelectric actuator."
+  },
+  "2026-12-04-galaxy-s27-privacy-display": {
+   "title": "Galaxy S27 Pro and S27 Ultra both rumoured to get Privacy Display, with a newer version on the Ultra",
+   "summary": "A leaker says the Galaxy S27 Pro will reuse the Privacy Display tech of the S26 Ultra, while the S27 Ultra moves to a new generation meant to fix the washed-out, dimmer picture when it is switched on."
+  },
+  "2026-12-03-galaxy-watch8-one-ui-9-watch": {
+   "title": "Galaxy Watch8 series starts getting One UI 9 Watch with Vitals and more health tools",
+   "summary": "Samsung has started rolling out One UI 9 Watch to the Galaxy Watch8 series, bringing Vitals (five overnight biometrics), Heart Health Score, Daily Cardio Load and Fitness Index to last year's watches."
+  },
+  "2026-12-03-iphone-duo-parts-shortage": {
+   "title": "Apple reportedly short of iPhone Duo repair parts, including screens",
+   "summary": "Bloomberg's Mark Gurman reports that hinge-related screen issues have left Apple short of iPhone Duo replacement parts such as displays; stores can order parts, ask customers to wait or swap in a new unit, and Apple expects the shortage to ease soon."
   }
  }
 };
