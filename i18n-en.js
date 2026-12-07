@@ -94,7 +94,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Promo over on the vivo E-Store: back to RM5,999"
+   "price_note": "vivo E-Store cut RM200: RM5,799 (struck-through RM5,999); no end date shown"
   },
   "vivo-x500": {
    "features": [
@@ -302,7 +302,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Promo over on the vivo E-Store: back to RM6,399 (12+256GB) / RM6,999 (12+512GB)"
+   "price_note": "vivo E-Store cut RM200: RM6,199 (12+256GB) / RM6,799 (12+512GB), struck-through RM6,399 / RM6,999; no end date shown"
   },
   "iphone-18-pro-max": {
    "features": [
@@ -997,7 +997,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "certs": "SGS hardware-level eye care"
-   }
+   },
+   "price_note": "nubia Malaysia official store now RM1,399 (8+256GB) / RM1,599 (8+512GB), no struck-through price"
   },
   "realme-c100x": {
    "features": [
@@ -2531,7 +2532,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 6,500 mm²",
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light"
-   }
+   },
+   "price_note": "vivo E-Store now RM3,199 (12+256GB) / RM3,499 (12+512GB, out of stock for now), no struck-through price"
   },
   "oppo-a6-5g": {
    "features": [
@@ -7196,7 +7198,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "8.4mm, 20 Hz-20000 Hz, 20 Hz-40000 Hz, Dynamic Driver X"
-   }
+   },
+   "price_note": "Sony Malaysia online store special price RM499 (was RM999); no end date shown"
   },
   "sony-linkbuds-open": {
    "features": [
@@ -7211,7 +7214,8 @@ window.RADAR_EN = {
     "Wide Area Tap",
     "Instant pause. Instant play",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "Sony Malaysia online store special price RM599 (was RM999); no end date shown"
   },
   "sony-linkbuds-s": {
    "features": [
@@ -7874,7 +7878,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store price RM649 (struck-through RM799)"
+   "price_note": "HUAWEI online store promo price RM649 until 31 Dec (struck-through RM799)"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -10207,6 +10211,34 @@ window.RADAR_EN = {
   "2026-12-03-iphone-duo-parts-shortage": {
    "title": "Apple reportedly short of iPhone Duo repair parts, including screens",
    "summary": "Bloomberg's Mark Gurman reports that hinge-related screen issues have left Apple short of iPhone Duo replacement parts such as displays; stores can order parts, ask customers to wait or swap in a new unit, and Apple expects the shortage to ease soon."
+  },
+  "2026-12-07-iqoo-15r-price-up-my": {
+   "title": "iQOO 15R now listed from RM3,199 on the official store",
+   "summary": "The vivo Malaysia E-Store now lists the iQOO 15R at RM3,199 (12+256GB) and RM3,499 (12+512GB, out of stock for now), up from the earlier RM2,499 / RM2,999; no official statement seen."
+  },
+  "2026-12-07-vivo-x500-pro-price-cut-my": {
+   "title": "vivo X500 Pro and X500 Pro Max get RM200 off on the official store",
+   "summary": "vivo Malaysia E-Store: X500 Pro 12+256GB RM5,799 (was RM5,999); X500 Pro Max RM6,199 (12+256GB) / RM6,799 (12+512GB), was RM6,399 / RM6,999. No end date shown; the standard X500 is unchanged."
+  },
+  "2026-12-07-sony-linkbuds-price-cut-my": {
+   "title": "Sony LinkBuds Fit drops to RM499, LinkBuds Open to RM599",
+   "summary": "On Sony Malaysia's online store the LinkBuds Fit now costs RM499 and the LinkBuds Open RM599, both down from RM999; no end date shown."
+  },
+  "2026-12-07-nubia-neo-5-max-price-my": {
+   "title": "nubia Neo 5 Max sells from RM1,399 on the official store",
+   "summary": "The nubia Malaysia official store sells the Neo 5 Max at RM1,399 (8+256GB) and RM1,599 (8+512GB), RM200 below the RM1,599 / RM1,799 recorded before."
+  },
+  "2026-12-06-galaxy-s27-february-launch": {
+   "title": "Galaxy S27 series rumoured for a February 2027 launch, on sale at month-end",
+   "summary": "According to Greek outlet Techmaniacs, the four S27 models launch in February; the S27 Ultra reportedly has a 6.9-inch screen, Snapdragon 8 Elite Extreme Gen 6, a 5,700mAh battery with 60W charging and a 200MP main camera."
+  },
+  "2026-12-05-honor-x10-note-phablet": {
+   "title": "HONOR X10 Note rumoured with a 7.5-inch screen and 8,800mAh battery",
+   "summary": "Leaked specs and images suggest HONOR's next X-series phone could be a 7.5-inch phablet with an 8,800mAh battery."
+  },
+  "2026-12-04-realme-17-ultra-sd8gen5": {
+   "title": "realme 17 Ultra tipped with Snapdragon 8 Gen 5 and 12GB RAM",
+   "summary": "A benchmark listing indicates the realme 17 Ultra will use the Snapdragon 8 Gen 5 chip with 12GB of RAM."
   }
  }
 };

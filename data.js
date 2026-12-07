@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-06T13:38:00+08:00",
+ "updated": "2026-12-07T09:45:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -870,16 +870,17 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro",
    "launch_my": "2026-10-27",
-   "price_myr": 5999,
+   "price_myr": 5799,
    "status": "在售",
-   "price_note": "vivo 官网优惠结束，恢复 RM5,999",
+   "price_note": "vivo 官网 E-Store 降价 RM200：RM5,799（划线价 RM5,999），截止日期未注明",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5999,
-     "price_date": "2026-12-01",
+     "price_myr": 5799,
+     "price_date": "2026-12-07",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 5999
     }
    ],
    "specs": {
@@ -1436,23 +1437,25 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro Max",
    "launch_my": "2026-11-03",
-   "price_myr": 6399,
+   "price_myr": 6199,
    "status": "在售",
-   "price_note": "vivo 官网优惠结束，恢复 RM6,399（12+256GB）/ RM6,999（12+512GB）",
+   "price_note": "vivo 官网 E-Store 降价 RM200：RM6,199（12+256GB）/ RM6,799（12+512GB），划线价 RM6,399 / RM6,999，截止日期未注明",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 6399,
-     "price_date": "2026-12-01",
+     "price_myr": 6199,
+     "price_date": "2026-12-07",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 6399
     },
     {
      "label": "12+512GB",
-     "price_myr": 6999,
-     "price_date": "2026-12-01",
+     "price_myr": 6799,
+     "price_date": "2026-12-07",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 6999
     }
    ],
    "specs": {
@@ -3471,24 +3474,22 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "nubia neo 5 Max",
    "launch_my": "2026-08",
-   "price_myr": 1599,
+   "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/nubia-neo-5-max.png",
-   "price_note": "",
+   "price_note": "nubia 大马官网商店现价：RM1,399（8+256GB）/ RM1,599（8+512GB），无划线价",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1599,
-     "price_old": 1799,
-     "price_date": "2026-11-02",
+     "price_myr": 1399,
+     "price_date": "2026-12-07",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 1799,
-     "price_old": 1829,
-     "price_date": "2026-11-02",
+     "price_myr": 1599,
+     "price_date": "2026-12-07",
      "ram_gb": 8,
      "storage_gb": 512
     }
@@ -3529,7 +3530,8 @@ window.RADAR_DATA = {
     "AI 游戏空间"
    ],
    "sources": [
-    "https://www.devicespecifications.com/en/model/2c9867e1"
+    "https://www.devicespecifications.com/en/model/2c9867e1",
+    "https://mys.nubia.com/products/nubia-neo-5-max"
    ]
   },
   {
@@ -7779,23 +7781,22 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 15R",
    "launch_my": "2026-03",
-   "price_myr": 2499,
+   "price_myr": 3199,
    "status": "在售",
    "image": "img/phone/iqoo-15r.png",
-   "price_note": "",
+   "price_note": "vivo 官网 E-Store 现价 RM3,199（12+256GB）/ RM3,499（12+512GB，暂时缺货），无划线价",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2499,
-     "price_old": 2799,
-     "price_date": "2026-09-14",
+     "price_myr": 3199,
+     "price_date": "2026-12-07",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2999,
-     "price_date": "2026-09-14",
+     "price_myr": 3499,
+     "price_date": "2026-12-07",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -7848,7 +7849,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.iqoo.com/my/products/iqoo-15r",
-    "https://nanoreview.net/en/phone/vivo-iqoo-15r"
+    "https://nanoreview.net/en/phone/vivo-iqoo-15r",
+    "https://shop.vivo.com/my/product/2603"
    ]
   },
   {
@@ -22140,10 +22142,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "LinkBuds Fit",
    "launch_my": null,
-   "price_myr": 799,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/earbuds/sony-linkbuds-fit.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网特价 RM499（原价 RM999），截止日期未注明",
    "specs": {
     "driver": "8.4mm, 20 Hz-20000 Hz, 20 Hz-40000 Hz, 动圈单元 X",
     "codecs": "DSEE, AAC, SBC, LDAC, LC3, Hi-Res, DSEE Extreme, BRAVIA",
@@ -22167,7 +22169,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.sony.com.my/headphones/products/linkbuds-fit"
+   ],
+   "price_old": 999,
+   "price_date": "2026-12-07"
   },
   {
    "id": "sony-linkbuds-open",
@@ -22175,10 +22181,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "LinkBuds Open",
    "launch_my": null,
-   "price_myr": 799,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/earbuds/sony-linkbuds-open.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网特价 RM599（原价 RM999），截止日期未注明",
    "specs": {
     "driver": "11mm, 20 Hz-20000 Hz",
     "codecs": "DSEE, AAC, SBC, LC3, BRAVIA",
@@ -22202,7 +22208,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.sony.com.my/headphones/products/linkbuds-open"
+   ],
+   "price_old": 999,
+   "price_date": "2026-12-07"
   },
   {
    "id": "sony-linkbuds-s",
@@ -23711,7 +23721,7 @@ window.RADAR_DATA = {
    "price_myr": 649,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网现价 RM649（划线价 RM799）",
+   "price_note": "华为官网优惠价 RM649 至 12 月 31 日（划线价 RM799）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23740,7 +23750,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 799,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-01",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -27553,6 +27564,64 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-07-iqoo-15r-price-up-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-07",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2603",
+   "title": "iQOO 15R 官网售价调高至 RM3,199 起",
+   "summary": "vivo 大马官网 E-Store 目前标价 iQOO 15R 12+256GB RM3,199、12+512GB RM3,499（暂时缺货），不再显示此前 RM2,499 / RM2,999 的价格；未见官方说明。",
+   "device_ids": [
+    "iqoo-15r"
+   ]
+  },
+  {
+   "id": "2026-12-07-vivo-x500-pro-price-cut-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-07",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2744",
+   "title": "vivo X500 Pro 与 X500 Pro Max 官网降价 RM200",
+   "summary": "vivo 大马官网：X500 Pro 12+256GB RM5,799（原 RM5,999）；X500 Pro Max RM6,199（12+256GB）/ RM6,799（12+512GB），原价 RM6,399 / RM6,999。截止日期未注明，X500 标准版价格不变。",
+   "device_ids": [
+    "vivo-x500-pro",
+    "vivo-x500-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-07-sony-linkbuds-price-cut-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "优惠",
+   "date": "2026-12-07",
+   "source": "Sony Malaysia",
+   "url": "https://www.sony.com.my/headphones/products/linkbuds-fit",
+   "title": "Sony LinkBuds Fit 降至 RM499、LinkBuds Open 降至 RM599",
+   "summary": "Sony 大马官网商店：LinkBuds Fit 现价 RM499、LinkBuds Open 现价 RM599，原价均为 RM999；截止日期未注明。",
+   "device_ids": [
+    "sony-linkbuds-fit",
+    "sony-linkbuds-open"
+   ]
+  },
+  {
+   "id": "2026-12-07-nubia-neo-5-max-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-07",
+   "source": "nubia Malaysia Store",
+   "url": "https://mys.nubia.com/products/nubia-neo-5-max",
+   "title": "nubia Neo 5 Max 官网商店售价 RM1,399 起",
+   "summary": "nubia 大马官网商店现售 Neo 5 Max 8+256GB RM1,399、8+512GB RM1,599，比此前记录的 RM1,599 / RM1,799 各低 RM200。",
+   "device_ids": [
+    "nubia-neo-5-max"
+   ]
+  },
+  {
    "id": "2026-12-06-nothing-year-end-deals-my",
    "region": "MY",
    "category": "phone",
@@ -27596,6 +27665,18 @@ window.RADAR_DATA = {
    "url": "https://www.lowyat.net/2026/410958/tecno-smartphone-photography-concepts/",
    "title": "Tecno 展示概念相机：一颗 200MP 传感器配三支可旋转镜头",
    "summary": "Tecno 在 Future Lens 活动上展示三款影像概念，其中「单传感器全焦段」方案用一颗 200MP 1/1.56 英寸传感器，配 15mm、23mm、70mm 三支镜头，由压电马达旋转切换。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-06-galaxy-s27-february-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-06",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/410965/samsung-galaxy-s27-series-february-2027/",
+   "title": "传 Galaxy S27 系列 2027 年 2 月发布、月底开卖",
+   "summary": "据希腊媒体 Techmaniacs，S27 系列四款新机 2 月发布；S27 Ultra 传用 6.9 英寸屏、骁龙 8 Elite Extreme Gen 6、5,700mAh 电池与 60W 快充，主摄 200MP。",
    "device_ids": []
   },
   {
@@ -27697,6 +27778,18 @@ window.RADAR_DATA = {
    "device_ids": []
   },
   {
+   "id": "2026-12-05-honor-x10-note-phablet",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-05",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/05/honor-x10-note-7-5-inch-phablet-8800mah-battery-specs-image-leak/",
+   "title": "传 HONOR 新 X 系列手机 X10 Note 配 7.5 英寸大屏与 8,800mAh 电池",
+   "summary": "规格与图片外泄，显示 HONOR 下一款 X 系列机型可能是 7.5 英寸大屏手机，电池 8,800mAh。",
+   "device_ids": []
+  },
+  {
    "id": "2026-12-04-honor-magic9-pro-max-on-sale-my",
    "region": "MY",
    "category": "phone",
@@ -27734,6 +27827,18 @@ window.RADAR_DATA = {
    "url": "https://www.lowyat.net/2026/410859/samsung-galaxy-s27-pro-privacy-display/",
    "title": "传 Galaxy S27 Pro 与 S27 Ultra 都有防窥屏，但 Ultra 用新一代",
    "summary": "爆料者称 Galaxy S27 Pro 将沿用 S26 Ultra 的防窥屏技术，S27 Ultra 则改用新一代方案，以改善开启后画面发灰、亮度下降等问题。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-04-realme-17-ultra-sd8gen5",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-04",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/04/realme-17-ultra-is-getting-snapdragon-8-gen-5-12gb-ram-onboard/",
+   "title": "传 realme 17 Ultra 搭载骁龙 8 Gen 5、12GB 内存",
+   "summary": "跑分资料显示 realme 17 Ultra 将使用骁龙 8 Gen 5 芯片并配 12GB 内存。",
    "device_ids": []
   },
   {
