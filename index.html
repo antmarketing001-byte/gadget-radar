@@ -144,6 +144,12 @@ main{padding-block:14px 64px}
 .nhead::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
 .flag{font:700 9.5px/16px var(--f-data);padding:0 6px;border-radius:4px;background:var(--my);color:#fff;letter-spacing:.1em}
 .flag.intl{background:var(--panel2);color:var(--muted);box-shadow:inset 0 0 0 1px var(--line)}
+/* unread stories: an accent "未读" tag that fades once the story has been on screen; the count sits in the "unread only" button */
+.unr{font:700 9.5px/16px var(--f-data);padding:0 6px;border-radius:4px;background:var(--accent);color:var(--accent-ink);letter-spacing:.04em;transition:opacity .4s}
+.ni.seen .unr{opacity:.35}
+.seg button b{font:600 10px var(--f-data);margin-left:5px}
+.mkr{height:26px;padding:0 2px;border:0;background:none;color:var(--faint);font-size:11px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mkr:hover{color:var(--ink)}
 .nlist{display:flex;flex-direction:column;gap:6px}
 .ni{position:relative;display:grid;grid-template-columns:40px minmax(0,1fr);gap:10px;padding:10px 12px 10px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:border-color .2s,transform .2s;animation:rise .4s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0) * 22ms)}
 .ni:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));transform:translateX(2px)}
@@ -758,7 +764,7 @@ button.hero{cursor:zoom-in}
     </a>
     <nav class="tabs" id="tabs">
       <span class="ind" id="ind"></span>
-      <button data-action="view" data-v="news"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h11M4 20h7"/></svg><span data-t="tab_news">资讯</span></button>
+      <button data-action="view" data-v="news"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h16M4 10h16M4 15h11M4 20h7"/></svg><span data-t="tab_news">资讯</span><span class="badge" id="news-new" hidden></span></button>
       <button data-action="view" data-v="devices"><svg class="i" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span data-t="tab_devices">机型库</span></button>
       <button data-action="view" data-v="compare"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="7.5" height="16" rx="1.6"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.6"/></svg><span data-t="tab_compare">对比</span><span class="badge" id="cmp-count" hidden></span></button>
       <button data-action="view" data-v="price"><svg class="i" viewBox="0 0 24 24"><path d="M3.5 12.2V4.5a1 1 0 0 1 1-1h7.7l8.3 8.3a1 1 0 0 1 0 1.4l-7 7a1 1 0 0 1-1.4 0z"/><circle cx="8" cy="8" r="1.4"/></svg><span data-t="tab_price">价格</span></button>
@@ -808,7 +814,7 @@ const CAT_KEYS=["phone","tablet","earbuds","watch"];
 const CATN={zh:{all:"全部",phone:"手机",tablet:"平板",earbuds:"耳机",watch:"手表"},en:{all:"All",phone:"Phones",tablet:"Tablets",earbuds:"Earbuds",watch:"Watches"}};
 const L={
   zh:{app:"大马数码雷达",tab_news:"资讯",tab_devices:"机型库",tab_compare:"对比",tab_price:"价格",updated:"更新",upd_title:"上次自动更新",upd_tz:"马来西亚时间",
-    r_all:"全部",r_my:"马来西亚",r_intl:"国际",n_stories:n=>`${n} 条`,news_empty_my:"这个品类暂时没有马来西亚资讯",news_empty_intl:"这个品类暂时没有国际资讯",
+    r_all:"全部",r_my:"马来西亚",r_intl:"国际",n_stories:n=>`${n} 条`,unread:"未读",unread_only:"只看未读",mark_read:"全部已读",news_empty_unread:"这里没有未读资讯",news_empty_my:"这个品类暂时没有马来西亚资讯",news_empty_intl:"这个品类暂时没有国际资讯",
     search:"搜索品牌或型号",sort_label:"排序",sort_new:"最新上市",sort_pa:"价格 低→高",sort_pd:"价格 高→低",sort_ai:"AI 功能最多",n_models:n=>`${n} 款`,
     brands:"品牌",all_brands:"全部品牌",brand_title:"选择品牌",empty_q:"没有匹配的机型",empty_q_hint:"换个关键词或品牌",empty_cat:"这个品类还没有机型",empty_cat_hint:"每天自动搜寻会把新机型加进来",
     from:"起",tbd:"价格待定",add_cmp:"加入对比",rm_cmp:"移出对比",in_cmp:"已在对比",go_cmp:"去对比",
@@ -821,7 +827,7 @@ const L={
     price_title:"价格对比",budget:"预算",range:"范围 ±",under:"预算以内",in_range:(n,a,b)=>`<b>${n}</b> 款在 ${a} – ${b}`,promo:"限时优惠",promo_until:d=>`限时优惠 · 至 ${d}`,pv_label:"显示方式",pv_list:"列表",pv_table:"对比表",list_note:"优势多的排前面，点开看详情",swipe:"左右滑动看全部",price_empty:"这个价位没有机型，试试放宽范围",
     health:"健康功能",imp_note:"马来西亚无官方渠道",news_detail:"资讯详情",news_more:"详情",news_devs:"相关机型",read_src:"阅读原文",back_news:"返回资讯",n_vers:n=>`${n} 个版本`,price_date:"价格更新",mem_title:"按 RAM / ROM 筛选",mem_scope:"仅适用于手机、平板",mem_na:"当前品类没有 RAM / ROM 版本，请切换到手机或平板",mem_clear:"清除筛选",versions:"版本",std_ver:"标准版",new_title:"开卖 30 天内的新机",dl_title:"下载当前结果（Excel）",dl_ok:(m,v)=>`已下载 ${m} 款 · ${v} 个版本`,dl_empty:"没有可下载的机型",dl_fail:"下载失败，请再试一次",dl_busy:"已有下载确认窗口，请先处理",x_brand:"品牌",x_model:"型号",x_version:"版本",x_price:"现价 (RM)",x_list:"原价 (RM)",x_status:"状态",x_date:"日期",x_region:"地区",x_cat:"品类",x_kind:"类型",x_title:"标题",x_summary:"摘要",x_source:"来源",x_pick:"选中品牌",x_filters:"筛选条件",x_item:"项目",x_value:"内容",x_page:"页面",x_search:"搜索",x_sort:"排序",x_prange:"价格范围",x_none:"不限",x_opts:"内容选项",x_listall:"全部规格（列表模式）",x_hidden:n=>`隐藏 ${n} 项`,x_showall:"全部显示",x_diff:"只看不同项",x_lang:"语言",x_dl_at:"下载时间",x_data_at:"数据更新",x_count:"数量",x_site:"网站",x_file_dev:"机型",x_file_price:"价格",totop:"回到顶部",promo_short:d=>`限时 至 ${d}`,buy:"在哪买",buy_official:"官网",buy_soon:"链接即将开放",zoom:"放大图片",loading:"加载中…",drag_hint:"长按机型可左右拖动换位置",yes:"支持",no:"不支持",u_d:"天",u_y:"年",share:"分享",share_t:"分享",sh_what_d:"这款机型",sh_what_c:"这组对比",sh_what_n:"这条资讯",sh_native:"分享到其他应用…",sh_copy:"复制链接",sh_copied:"链接已复制",sh_copy_fail:"无法自动复制，请长按链接手动复制",sh_img:"生成长图",sh_img_note:"长图带产品图、价格和规格，适合发到 WhatsApp 群",long_img:"长图",img_key:"重点规格",img_all:"全部规格",img_making:"正在生成长图…",img_hint:"手机上也可以长按图片保存",img_save:"保存图片",img_share:"分享图片",img_saved:"图片已保存",img_fail:"长图生成失败，请再试一次",img_share_fail:"这里无法直接分享图片，请先保存",img_long:"图片很长，发到 WhatsApp 可能会被压缩变糊，建议用「重点规格」",img_note:d=>`价格以 ${d} 为准，促销期间可能变动`,img_more:"最新价格和完整配置：",img_daily:"每日自动更新"},
   en:{app:"MY Gadget Radar",tab_news:"News",tab_devices:"Devices",tab_compare:"Compare",tab_price:"Prices",updated:"Updated",upd_title:"Last automatic update",upd_tz:"Malaysia time (UTC+8)",upd_daily:"Updated daily",
-    r_all:"All",r_my:"Malaysia",r_intl:"Global",n_stories:n=>`${n} stories`,news_empty_my:"No Malaysian news in this category yet",news_empty_intl:"No global news in this category yet",
+    r_all:"All",r_my:"Malaysia",r_intl:"Global",n_stories:n=>`${n} stories`,unread:"Unread",unread_only:"Unread only",mark_read:"Mark all read",news_empty_unread:"No unread stories here",news_empty_my:"No Malaysian news in this category yet",news_empty_intl:"No global news in this category yet",
     search:"Search brand or model",sort_label:"Sort",sort_new:"Newest",sort_pa:"Price low→high",sort_pd:"Price high→low",sort_ai:"Most AI features",n_models:n=>`${n} models`,
     brands:"Brands",all_brands:"All brands",brand_title:"Filter by brand",empty_q:"No matching models",empty_q_hint:"Try another keyword or brand",empty_cat:"No models in this category yet",empty_cat_hint:"The daily search adds new models here",
     from:"from",tbd:"Price TBA",add_cmp:"Add to compare",rm_cmp:"Remove from compare",in_cmp:"In compare",go_cmp:"Go to compare",
@@ -981,6 +987,55 @@ function loadPrefs(){
   }catch(e){}
 }
 function savePrefs(){try{localStorage.setItem("radar-v3",JSON.stringify({cmp:S.cmp,opts:S.opts,cat:S.cat,sort:S.sort,lang:S.lang,brands:S.brands,budget:S.budget,range:S.range,under:S.under,pbrands:S.pbrands,mem:S.mem,pview:S.pview,popts:S.popts}))}catch(e){}}
+/* unread stories (the user's choice, 2026-12-07): every story this visitor has not seen yet is tagged "未读", wherever its date puts it
+   in the list, so a story the daily update adds a few days late is not missed. The ids already seen are kept in this browser (radar-seen);
+   on the first visit the stories of the last four days (today and the three days before) count as unread. A story counts as seen once it
+   has been at least half on screen in the list for 0.8 s, or opened. Its tag stays (faded) until the next visit, so nothing jumps while
+   reading. Where the browser keeps nothing (e.g. inside the Claude page), only today's stories are tagged. */
+const SEEN_KEY="radar-seen";
+let SEEN=new Set(),NEWSET=new Set(),seenStore=false,seenT=null,seenIO=null;
+function loadSeen(){
+  let saved=null;
+  try{localStorage.setItem("radar-t","1");localStorage.removeItem("radar-t");seenStore=true;saved=JSON.parse(localStorage.getItem(SEEN_KEY)||"null")}catch(e){}
+  if(saved&&Array.isArray(saved.ids))SEEN=new Set(saved.ids.filter(id=>typeof id==="string"));
+  else{
+    const from=seenStore?new Date(Date.now()+8*36e5-3*864e5).toISOString().slice(0,10):MY_TODAY;
+    NEWS.forEach(n=>{if(String(n.date||"").slice(0,10)<from)SEEN.add(n.id)});
+    saveSeen();
+  }
+  NEWS.forEach(n=>{if(!SEEN.has(n.id))NEWSET.add(n.id)});
+}
+/* only ids still in the news list are kept, so the record stays small as old stories drop out */
+function saveSeen(){if(!seenStore)return;try{localStorage.setItem(SEEN_KEY,JSON.stringify({v:1,ids:NEWS.map(n=>n.id).filter(id=>SEEN.has(id))}))}catch(e){}}
+function unreadLeft(){let k=0;NEWSET.forEach(id=>{if(!SEEN.has(id))k++});return k}
+function paintUnread(){const b=$("#news-new");if(!b)return;const k=unreadLeft();b.hidden=!k;b.textContent=String(k)}
+function markSeen(ids){
+  let ch=false;
+  ids.forEach(id=>{
+    if(SEEN.has(id))return;
+    SEEN.add(id);ch=true;
+    const el=document.querySelector('#v-news .ni[data-id="'+(window.CSS&&CSS.escape?CSS.escape(id):id)+'"]');if(el)el.classList.add("seen");
+  });
+  if(!ch)return;
+  clearTimeout(seenT);seenT=setTimeout(saveSeen,300);
+  paintUnread();
+}
+function markAllSeen(){NEWS.forEach(n=>SEEN.add(n.id));NEWSET.clear();S.unread=false;clearTimeout(seenT);saveSeen();paintUnread()}
+/* a story in the list counts as seen after 0.8 s at least half on screen, waiting while a pop-up covers the page or the tab is hidden */
+function watchUnread(){
+  if(seenIO){seenIO.disconnect();seenIO=null}
+  const els=Array.from(document.querySelectorAll("#v-news .ni.unread:not(.seen)"));
+  if(!els.length||!("IntersectionObserver" in window))return;
+  const timers=new Map(),io=new IntersectionObserver(es=>es.forEach(e=>{
+    const el=e.target;
+    if(e.isIntersecting&&e.intersectionRatio>=.5){
+      if(timers.has(el))return;
+      const tick=()=>{if(S.pop||document.hidden){timers.set(el,setTimeout(tick,800));return}timers.delete(el);io.unobserve(el);markSeen([el.dataset.id])};
+      timers.set(el,setTimeout(tick,800));
+    }else{clearTimeout(timers.get(el));timers.delete(el)}
+  }),{threshold:[0,.5]});
+  seenIO=io;els.forEach(el=>io.observe(el));
+}
 
 /* ---------- data access (English falls back to Chinese) ---------- */
 function enDev(d){return S.lang==="en"&&EN.devices?EN.devices[d.id]:null}
@@ -1124,10 +1179,10 @@ function newsItem(n,i,flag){
   const title=esc(ntxt(n,"title"));
   const k=KIND[n.kind]||["",n.kind||""];
   const pic=devs.find(d=>d.image);
-  return`<article class="ni${String(n.date||"").slice(0,10)===MY_TODAY?" today":""}" style="--i:${Math.min(i,14)}" data-action="news" data-id="${esc(n.id)}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${title}">
+  return`<article class="ni${String(n.date||"").slice(0,10)===MY_TODAY?" today":""}${NEWSET.has(n.id)?" unread"+(SEEN.has(n.id)?" seen":""):""}" style="--i:${Math.min(i,14)}" data-action="news" data-id="${esc(n.id)}" tabindex="0" role="button" aria-haspopup="dialog" aria-label="${title}">
     <div class="ndl">${ndate(n.date)}${pic?thumb(pic,"nt"):""}</div>
     <div style="min-width:0">
-      <div class="nm">${flag?`<span class="flag ${n.region==="MY"?"":"intl"}">${n.region==="MY"?"MY":"INTL"}</span>`:""}<span class="kind ${k[0]}">${esc(S.lang==="en"?k[1]:(n.kind||"资讯"))}</span><span>${esc(n.source||host(n.url))}</span>${CAT_KEYS.includes(n.category)?`<span>${cn(n.category)}</span>`:""}<span class="more">${T("news_more")}${IC.open}</span></div>
+      <div class="nm">${NEWSET.has(n.id)?`<span class="unr">${T("unread")}</span>`:""}${flag?`<span class="flag ${n.region==="MY"?"":"intl"}">${n.region==="MY"?"MY":"INTL"}</span>`:""}<span class="kind ${k[0]}">${esc(S.lang==="en"?k[1]:(n.kind||"资讯"))}</span><span>${esc(n.source||host(n.url))}</span>${CAT_KEYS.includes(n.category)?`<span>${cn(n.category)}</span>`:""}<span class="more">${T("news_more")}${IC.open}</span></div>
       <h3>${title}</h3>
       ${ntxt(n,"summary")?`<p>${esc(ntxt(n,"summary"))}</p>`:""}
       ${devs.length?`<div class="ndev">${devs.map(d=>`<button class="chipd" data-action="open" data-id="${esc(d.id)}">${IC[d.category]}<span>${esc(dname(d))}</span></button>`).join("")}<span class="chipd xn" hidden></span></div>`:""}
@@ -1151,13 +1206,17 @@ function newsHTML(n){
   <div class="pf"><button class="btn" data-action="share" data-k="n" data-id="${esc(n.id)}" style="margin-right:auto">${IC.share}${T("share")}</button>${url?`<a class="btn pri" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${T("read_src")} ↗</a>`:""}<button class="btn ghost" data-action="close">${T("close")}</button></div>`;
 }
 /* stories for a category under the chosen region (also feeds the category counts while on the news page) */
-function newsIn(cat){return NEWS.filter(n=>(cat==="all"||n.category===cat)&&(S.region==="all"||(S.region==="MY")===(n.region==="MY")))}
+function newsIn(cat){return NEWS.filter(n=>(cat==="all"||n.category===cat)&&(S.region==="all"||(S.region==="MY")===(n.region==="MY"))&&(!S.unread||NEWSET.has(n.id)))}
 function renderNews(){
   const list=newsIn(S.cat);
   const seg=`<div class="seg" role="group">${[["all","r_all"],["MY","r_my"],["INTL","r_intl"]].map(([k,l])=>`<button data-action="region" data-r="${k}" aria-pressed="${S.region===k}">${T(l)}</button>`).join("")}</div>`;
-  const empty=S.region==="MY"?"news_empty_my":S.region==="INTL"?"news_empty_intl":"news_empty_all";
-  $("#v-news").innerHTML=`<div class="tb">${seg}<span class="sp"></span><span class="cnt">${T("n_stories",list.length)}</span></div>${list.length?`<div class="nlist">${list.map((n,i)=>newsItem(n,i,S.region==="all")).join("")}</div>`:`<div class="empty"><p>${T(empty)}</p></div>`}`;
+  const empty=S.unread?"news_empty_unread":S.region==="MY"?"news_empty_my":S.region==="INTL"?"news_empty_intl":"news_empty_all";
+  const nNew=list.filter(n=>NEWSET.has(n.id)).length;
+  const unr=NEWSET.size?`<div class="seg" role="group"><button data-action="unread" aria-pressed="${!!S.unread}">${T("unread_only")}<b>${nNew}</b></button></div>${unreadLeft()?`<button class="mkr" data-action="mark-read">${T("mark_read")}</button>`:""}`:"";
+  $("#v-news").innerHTML=`<div class="tb">${seg}${unr}<span class="sp"></span><span class="cnt">${T("n_stories",list.length)}</span></div>${list.length?`<div class="nlist">${list.map((n,i)=>newsItem(n,i,S.region==="all")).join("")}</div>`:`<div class="empty"><p>${T(empty)}</p></div>`}`;
   fitChips();
+  watchUnread();
+  paintUnread();
 }
 /* related-model chips stay on one line: chips that do not fit are folded into a "+N" chip (the story pop-up lists them all) */
 function fitChips(){
@@ -1698,6 +1757,7 @@ function popTop(){const p=$("#panel"),pb=p&&p.querySelector&&p.querySelector(".p
 /* draws a pop-up without touching history; top = where its content was scrolled to */
 function showPop(kind,id,top){
   S.pop=kind;S.open=id||null;
+  if(kind==="news"&&id)markSeen([id]);
   const ov=$("#ov"),p=$("#panel");
   clearTimeout(closeT);
   p.className="panel"+(kind==="device"?"":kind==="news"||kind==="opts"?" mid":" small");
@@ -2271,6 +2331,8 @@ document.addEventListener("click",e=>{
     case"lang":if(el.dataset.l!==S.lang){S.lang=el.dataset.l;savePrefs();applyStatic();render();paintPop()}break;
     case"cat":S.cat=el.dataset.c;savePrefs();render();break;
     case"region":S.region=el.dataset.r;renderHeader();renderNews();break;
+    case"unread":S.unread=!S.unread;renderHeader();renderNews();break;
+    case"mark-read":markAllSeen();renderHeader();renderNews();break;
     case"cmp-diff":{const c=cmpCat();setOpts(c,{diff:!opts(c).diff});renderCompare();break}
     case"zoom":openZoom(el.dataset.src);break;
     case"lb-close":closeZoom();break;
@@ -2361,6 +2423,8 @@ document.addEventListener("touchmove",headTouchMove,{passive:true});
 document.addEventListener("touchend",()=>{hdrTouch=null},{passive:true});
 
 loadPrefs();
+loadSeen();
+paintUnread();
 dlCap();
 applyStatic();
 try{if(history.state&&history.state.radarStep)history.replaceState(null,"",location.href)}catch(e){}
