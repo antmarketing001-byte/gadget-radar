@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-07T09:45:00+08:00",
+ "updated": "2026-12-08T09:41:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -5361,18 +5361,19 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "Y31s 5G",
    "launch_my": "2026-06",
-   "price_myr": 1199,
+   "price_myr": 1099,
    "status": "在售",
-   "price_note": "vivo 官网 6+128GB 闪购价 RM939 已结束，12 月 5 日起为 RM1,199（原价 RM1,299）；6+256GB RM1,299、8+256GB RM1,499，截止日期未公布",
+   "price_note": "vivo 官网 6+128GB 紫色限时 RM1,099（原价 RM1,299）至 12 月 14 日，黑色 RM1,199；6+256GB RM1,299、8+256GB RM1,499",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 1199,
+     "price_myr": 1099,
      "price_old": 1299,
      "launch_my": "2026-08",
-     "price_date": "2026-12-05",
+     "price_date": "2026-12-08",
      "ram_gb": 6,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-14"
     },
     {
      "label": "6+256GB",
@@ -9878,16 +9879,15 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 15",
    "launch_my": "2025-12-09",
-   "price_myr": 3299,
+   "price_myr": 3999,
    "status": "在售",
    "image": "img/phone/iqoo-15.png",
-   "price_note": "",
+   "price_note": "官网 12+256GB 恢复 RM3,999（此前优惠价 RM3,299）；16+1TB 目前未在官网商店列出",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3299,
-     "price_old": 3999,
-     "price_date": "2026-09-14",
+     "price_myr": 3999,
+     "price_date": "2026-12-08",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -24646,25 +24646,25 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 699,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "",
+   "price_note": "华为官网 41mm 棕色复合皮表带限时 RM599（标原价 RM1,099）至 12 月 10 日，其他 41mm 款 RM899；46mm 恢复 RM1,099",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 699,
-     "price_old": 899,
-     "price_date": "2026-09-28",
+     "price_myr": 599,
+     "price_old": 1099,
+     "price_date": "2026-12-08",
      "specs": {
       "case_mm": 41
-     }
+     },
+     "promo_until": "2026-12-10"
     },
     {
      "label": "46mm",
-     "price_myr": 899,
-     "price_old": 1099,
-     "price_date": "2026-09-28",
+     "price_myr": 1099,
+     "price_date": "2026-12-08",
      "specs": {
       "case_mm": 46,
       "display_size_in": 1.47,
@@ -26312,10 +26312,10 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "V80 FE",
    "launch_my": "2026-12",
-   "price_myr": null,
-   "status": "即将上市",
-   "image": null,
-   "price_note": "vivo 官网 E-Store 已上架（6+256GB，金 / 绿 / 黑三色），页面显示 Coming Soon、尚未标价；马来西亚售价与开卖日期尚未公布，未见官方发布消息",
+   "price_myr": 2399,
+   "status": "在售",
+   "image": "img/phone/vivo-v80-fe.png",
+   "price_note": "vivo 官网 E-Store 12 月 8 日起可直接下单：6+256GB RM2,399（金 / 绿 / 黑三色）；未见官方发布消息",
    "specs": {
     "display_size_in": 6.59,
     "display_type": "AMOLED",
@@ -26327,7 +26327,7 @@ window.RADAR_DATA = {
     "ram_gb": 6,
     "storage_gb": 256,
     "main_cam_mp": 50,
-    "ultrawide_mp": null,
+    "ultrawide_mp": 50,
     "tele_mp": null,
     "zoom_x": null,
     "front_mp": 50,
@@ -26365,8 +26365,8 @@ window.RADAR_DATA = {
      "label": "6+256GB",
      "ram_gb": 6,
      "storage_gb": 256,
-     "price_myr": null,
-     "price_date": "2026-12-05"
+     "price_myr": 2399,
+     "price_date": "2026-12-08"
     }
    ]
   },
@@ -27560,9 +27560,124 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.lenovo.com/my/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-one/len103l0027"
    ]
+  },
+  {
+   "id": "huawei-watch-d3",
+   "category": "watch",
+   "brand": "Huawei",
+   "model": "WATCH D3",
+   "launch_my": "2026-12",
+   "price_myr": null,
+   "status": "预购",
+   "image": "img/watch/huawei-watch-d3.png",
+   "price_note": "华为官网 12 月 8 日开放预售：订金 RM100（至 12 月 15 日 10:29），12 月 15–31 日付尾款，预计 2027 年 1 月 6 日前发货；马来西亚售价尚未公布",
+   "specs": {
+    "display_size_in": 1.92,
+    "display_type": "AMOLED, 408 × 480, PPI 328",
+    "brightness_nits": 3000,
+    "battery_days": 6,
+    "weight_g": 40,
+    "water": null,
+    "gps": null
+   },
+   "features": [
+    "气囊式腕部血压测量",
+    "蓝牙通话",
+    "100+ 运动模式",
+    "NFC",
+    "蓝牙 6.0",
+    "无线充电"
+   ],
+   "health": [
+    "24 小时动态血压监测（ABPM）",
+    "运动前后血压测量",
+    "心电图（ECG）",
+    "脉搏波心律分析",
+    "糖尿病风险研究",
+    "心率",
+    "血氧",
+    "睡眠监测",
+    "压力监测"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://consumer.huawei.com/my/offer/Wearables/watch-d3-buy/",
+    "https://consumer.huawei.com/my/wearables/watch-d3/",
+    "https://consumer.huawei.com/my/wearables/watch-d3/specs/"
+   ]
   }
  ],
  "news": [
+  {
+   "id": "2026-12-08-vivo-v80-fe-on-sale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-08",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2790",
+   "title": "vivo V80 FE 在官网开卖，RM2,399",
+   "summary": "vivo 大马官网 E-Store 已可直接下单 vivo V80 FE，6+256GB 售价 RM2,399，有金、绿、黑三色；此前页面显示 Coming Soon，未见官方发布消息。",
+   "device_ids": [
+    "vivo-v80-fe"
+   ]
+  },
+  {
+   "id": "2026-12-08-huawei-watch-d3-presale-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2026-12-08",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/watch-d3-buy/",
+   "title": "华为 WATCH D3 大马官网开放 RM100 订金预售",
+   "summary": "华为大马官网上架 WATCH D3 血压手表，12 月 8 日至 15 日付 RM100 订金，12 月 15–31 日付尾款，预计 1 月 6 日前发货；售价尚未公布，未见官方发布消息。",
+   "device_ids": [
+    "huawei-watch-d3"
+   ]
+  },
+  {
+   "id": "2026-12-08-iqoo-15-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-08",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2585",
+   "title": "iQOO 15 官网售价回到 RM3,999",
+   "summary": "vivo 大马官网 E-Store 目前标价 iQOO 15 12+256GB RM3,999，不再显示此前的 RM3,299 优惠价；16+1TB 版本未在官网商店列出。",
+   "device_ids": [
+    "iqoo-15"
+   ]
+  },
+  {
+   "id": "2026-12-08-vivo-y31s-flash-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-08",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2699",
+   "title": "vivo Y31s 5G 紫色 6+128GB 限时 RM1,099",
+   "summary": "vivo 大马官网 E-Store 的 Y31s 5G 6+128GB 紫色降至 RM1,099（原价 RM1,299），限时至 12 月 14 日；黑色仍为 RM1,199。",
+   "device_ids": [
+    "vivo-y31s-5g"
+   ]
+  },
+  {
+   "id": "2026-12-08-huawei-watch-gt-6-price-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-08",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/watch-gt6-buy/",
+   "title": "华为 WATCH GT 6 41mm 限时 RM599，46mm 恢复 RM1,099",
+   "summary": "华为大马官网 WATCH GT 6 41mm 棕色复合皮表带款限时 RM599 至 12 月 10 日，其他 41mm 款 RM899；46mm 优惠结束，回到 RM1,099。",
+   "device_ids": [
+    "huawei-watch-gt-6"
+   ]
+  },
   {
    "id": "2026-12-07-iqoo-15r-price-up-my",
    "region": "MY",
@@ -27620,6 +27735,39 @@ window.RADAR_DATA = {
    "device_ids": [
     "nubia-neo-5-max"
    ]
+  },
+  {
+   "id": "2026-12-07-realme-12-12-sale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-07",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/07/realme-12-12-sale-smartphones-accessories-2026/",
+   "title": "realme 12.12 大促：Shopee、Lazada、TikTok Shop 最高 60% 折扣",
+   "summary": "realme 大马 12.12 期间在三大平台促销（价格含平台优惠券）：Shopee 12 月 9–12 日 P4x RM781、16 Pro+ 8+256GB RM2,299；Lazada 12 月 8 日晚 8 点至 14 日 P4 Power 5G RM1,799、16 Pro 12+512GB RM2,049；TikTok Shop 至 12 月 12 日 P4 Lite RM499、Note 80 RM579。",
+   "device_ids": [
+    "realme-p4x",
+    "realme-16-pro-plus",
+    "realme-c100-5g",
+    "realme-p4-power-5g",
+    "realme-16-pro-5g",
+    "realme-c100i",
+    "realme-p4-lite",
+    "realme-note-80"
+   ]
+  },
+  {
+   "id": "2026-12-07-xiaomi-18-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-07",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411022/xiaomi-18-launch-china/",
+   "title": "Xiaomi 18 本周在中国发布，配双 2 亿像素徕卡镜头",
+   "summary": "小米确认标准版 Xiaomi 18 将于本周在中国发布，搭载两颗 2 亿像素徕卡相机；国际版上市时间尚未公布。",
+   "device_ids": []
   },
   {
    "id": "2026-12-06-nothing-year-end-deals-my",

@@ -1714,7 +1714,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "The RM939 flash price for 6+128GB on the vivo E-Store has ended; from 5 Dec it is RM1,199 (regular RM1,299); 6+256GB RM1,299 and 8+256GB RM1,499, no end date shown"
+   "price_note": "vivo E-Store: 6+128GB in purple at RM1,099 for a limited time (regular RM1,299) until 14 Dec, black RM1,199; 6+256GB RM1,299, 8+256GB RM1,499"
   },
   "xiaomi-17t": {
    "features": [
@@ -3225,7 +3225,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber + graphite 14,000 mm²",
     "speakers": "Symmetrical stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Full Care Display · TÜV Rheinland circular polarization"
-   }
+   },
+   "price_note": "Official store 12+256GB back to RM3,999 (was on offer at RM3,299); 16+1TB not listed on the official store at the moment"
   },
   "honor-magic8-pro": {
    "features": [
@@ -8323,7 +8324,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
-   }
+   },
+   "price_note": "HUAWEI Store: 41mm brown composite leather strap at RM599 for a limited time (listed regular price RM1,099) until 10 Dec, other 41mm versions RM899; 46mm back to RM1,099"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -9631,7 +9633,7 @@ window.RADAR_EN = {
    ]
   },
   "vivo-v80-fe": {
-   "price_note": "Listed on the vivo E-Store (6+256GB; gold, green, black) with a Coming Soon page and no price yet; Malaysian price and sale date not announced, no official announcement seen",
+   "price_note": "Can be ordered on the vivo E-Store from 8 Dec: 6+256GB RM2,399 (gold, green, black); no official announcement seen",
    "specs": {
     "speakers": "Stereo speakers"
    },
@@ -9643,6 +9645,29 @@ window.RADAR_EN = {
     "90W FlashCharge · reverse wired charging · bypass charging",
     "IR blaster",
     "NFC"
+   ],
+   "ai_features": []
+  },
+  "huawei-watch-d3": {
+   "price_note": "Pre-sale opened on the HUAWEI Store on 8 Dec: RM100 deposit (until 15 Dec 10:29), balance payable 15–31 Dec, expected to ship by 6 Jan 2027; Malaysian price not announced yet",
+   "features": [
+    "Airbag wrist blood pressure measurement",
+    "Bluetooth calling",
+    "100+ workout modes",
+    "NFC",
+    "Bluetooth 6.0",
+    "Wireless charging"
+   ],
+   "health": [
+    "24-hour ambulatory blood pressure monitoring (ABPM)",
+    "Pre- & post-exercise blood pressure",
+    "ECG",
+    "Pulse wave arrhythmia analysis",
+    "Diabetes Risk Study",
+    "Heart rate",
+    "Blood oxygen",
+    "Sleep monitoring",
+    "Stress monitoring"
    ],
    "ai_features": []
   }
@@ -10239,6 +10264,34 @@ window.RADAR_EN = {
   "2026-12-04-realme-17-ultra-sd8gen5": {
    "title": "realme 17 Ultra tipped with Snapdragon 8 Gen 5 and 12GB RAM",
    "summary": "A benchmark listing indicates the realme 17 Ultra will use the Snapdragon 8 Gen 5 chip with 12GB of RAM."
+  },
+  "2026-12-08-vivo-v80-fe-on-sale-my": {
+   "title": "vivo V80 FE goes on sale on the official store at RM2,399",
+   "summary": "The vivo V80 FE can now be ordered on the vivo Malaysia E-Store: 6+256GB at RM2,399 in gold, green and black. The page previously showed Coming Soon; no official announcement seen."
+  },
+  "2026-12-08-huawei-watch-d3-presale-my": {
+   "title": "HUAWEI WATCH D3 opens for RM100-deposit pre-sale in Malaysia",
+   "summary": "HUAWEI Malaysia's store lists the WATCH D3 blood-pressure watch: RM100 deposit from 8 to 15 Dec, balance from 15 to 31 Dec, shipping by 6 Jan. Price not announced yet; no official announcement seen."
+  },
+  "2026-12-08-iqoo-15-price-my": {
+   "title": "iQOO 15 back to RM3,999 on the official store",
+   "summary": "The vivo Malaysia E-Store now lists the iQOO 15 12+256GB at RM3,999 instead of the earlier RM3,299 offer price; the 16+1TB version is not listed on the store."
+  },
+  "2026-12-08-vivo-y31s-flash-my": {
+   "title": "vivo Y31s 5G 6+128GB in purple at RM1,099 for a limited time",
+   "summary": "On the vivo Malaysia E-Store the Y31s 5G 6+128GB in purple is down to RM1,099 (regular RM1,299) until 14 Dec; black stays at RM1,199."
+  },
+  "2026-12-08-huawei-watch-gt-6-price-my": {
+   "title": "HUAWEI WATCH GT 6 41mm at RM599 for a limited time, 46mm back to RM1,099",
+   "summary": "On HUAWEI Malaysia's store the WATCH GT 6 41mm with brown composite leather strap is RM599 until 10 Dec, other 41mm versions RM899; the 46mm offer has ended and it is back to RM1,099."
+  },
+  "2026-12-07-realme-12-12-sale-my": {
+   "title": "realme 12.12 sale: up to 60% off on Shopee, Lazada and TikTok Shop",
+   "summary": "realme Malaysia's 12.12 deals (prices include platform vouchers): Shopee 9–12 Dec P4x RM781, 16 Pro+ 8+256GB RM2,299; Lazada 8 Dec 8pm to 14 Dec P4 Power 5G RM1,799, 16 Pro 12+512GB RM2,049; TikTok Shop until 12 Dec P4 Lite RM499, Note 80 RM579."
+  },
+  "2026-12-07-xiaomi-18-china-launch": {
+   "title": "Xiaomi 18 launches in China this week with dual 200MP Leica cameras",
+   "summary": "Xiaomi has confirmed the standard Xiaomi 18 will launch in China this week with two 200MP Leica cameras; no international launch date yet."
   }
  }
 };
