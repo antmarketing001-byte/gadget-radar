@@ -24,7 +24,7 @@ window.RADAR_EN = {
    }
   },
   "redmagic-12-pro": {
-   "price_note": "Promotion over, official store back to regular prices; 16+512GB in stock, 12+256GB and 16+1TB on pre-order (ships in about 21 working days)",
+   "price_note": "REDMAGIC Malaysia store launch promo is back, RM500 off (8-25 December): RM3,999 / RM4,499 / RM5,399, then back to RM4,499 (12+256GB) / RM4,999 (16+512GB) / RM5,899 (16+1TB)",
    "features": [
     "Bypass charging while gaming"
    ],
@@ -63,7 +63,7 @@ window.RADAR_EN = {
    ]
   },
   "iqoo-16": {
-   "price_note": "RM1 pre-booking is open on the vivo E-Store (iQOO 16 / 16s series); Malaysian launch on 8 December, price not announced yet; the E-Store lists 12+256GB / 12+512GB / 16+512GB",
+   "price_note": "Launched in Malaysia on 8 December; vivo E-Store pre-order period until 17 December (ships from 16 December): pre-order prices RM5,499 / RM5,899 / RM6,399, regular RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB); free iQOO Buds, iQOO Cooler and other gifts",
    "features": [
     "Direct-drive power (bypasses the battery while gaming)",
     "5,000Hz touch sampling"
@@ -4143,7 +4143,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Black Friday flash price over; back to RM3,299 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 exclusive deal (9-15 December): RM2,499, then back to RM3,299"
   },
   "poco-c71": {
    "features": [
@@ -6225,7 +6225,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM149, then back to RM249"
+   "price_note": "OPPO Store 12.12 exclusive deal (9-15 December): RM129, then back to RM249"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6933,7 +6933,7 @@ window.RADAR_EN = {
     "2 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "Back to RM249 on the OPPO Store"
+   "price_note": "OPPO Store 12.12 Mega Sale (1-15 December): RM149, then back to RM249; limited RM122 knockout deal at 8pm on 12 December"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -8479,7 +8479,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "Bluetooth 5.2, Dual band L1 + L5: Beidou, GPS, Galileo"
    },
-   "price_note": "OPPO Store buy page: Silver Gleam RM699; Phantom Black and Air Silver RM599 (regular RM699); no end date shown on the buy page"
+   "price_note": "OPPO Store 12.12 exclusive deal (9-15 December): Phantom Black and Air Silver RM499, Silver Gleam RM599, then back to RM699"
   },
   "oppo-watch-x2-mini": {
    "features": [
@@ -9587,7 +9587,17 @@ window.RADAR_EN = {
    }
   },
   "iqoo-16s": {
-   "price_note": "RM1 pre-booking is open on the vivo E-Store, which lists 8+256GB / 12+256GB (Vector Grey / Shadow Black); Malaysian launch on 8 December, price and specs not announced yet"
+   "price_note": "Launched in Malaysia on 8 December; vivo E-Store pre-order period until 17 December (ships from 16 December): pre-order prices RM2,999 / RM3,399, regular RM3,199 (8+256GB) / RM3,499 (12+256GB); free iQOO Buds and other gifts",
+   "specs": {
+    "cooling": "Vapor chamber",
+    "speakers": "Stereo speakers"
+   },
+   "features": [
+    "1.5K 144Hz Eyecare Display",
+    "3x periscope telephoto",
+    "BlueVolt battery",
+    "90W FlashCharge"
+   ]
   },
   "oppo-watch-5": {
    "price_note": "OPPO Malaysia store: Mint Green / Cool Black RM599, Twinkle Purple (Luster-Silk finish) RM699; first-sale gift: limited-edition Pingu tumbler (worth RM159, while stocks last)",
@@ -9670,6 +9680,37 @@ window.RADAR_EN = {
     "Stress monitoring"
    ],
    "ai_features": []
+  },
+  "tecno-spark-50-5g": {
+   "price_note": "Featured on the TECNO Malaysia home page with no price; no official Malaysian price or launch date found (Gemini also answered NONE). Authorised dealer KTS sells the 4+128GB with TECNO Malaysia warranty, listed RM799, now RM788 (not an official RRP)",
+   "features": [
+    "Aviation-grade aluminium camera decoration",
+    "FreeLink 2.0 (up to 1.5 km)",
+    "Infrared remote control",
+    "NFC",
+    "Side-mounted fingerprint sensor",
+    "LivePhoto",
+    "FlashSnap",
+    "Dynamic Port",
+    "All Scenario Noise Cancellation",
+    "Touch Transfer with iPhone",
+    "Find My Device (works offline)",
+    "Wet & oily hand touch",
+    "5-year lasting fluency (TDV certified)",
+    "Over 80% battery capacity after 6 years",
+    "+8GB extended RAM"
+   ],
+   "ai_features": [
+    "Ask Ella",
+    "AI FlashMemo",
+    "AI Writing",
+    "Circle to Search",
+    "AI Eraser 2.0"
+   ],
+   "specs": {
+    "speakers": "Stereo speakers · DTS Sound",
+    "certs": "Military-grade shock-resistance certification"
+   }
   }
  },
  "news": {
@@ -10292,6 +10333,26 @@ window.RADAR_EN = {
   "2026-12-07-xiaomi-18-china-launch": {
    "title": "Xiaomi 18 launches in China this week with dual 200MP Leica cameras",
    "summary": "Xiaomi has confirmed the standard Xiaomi 18 will launch in China this week with two 200MP Leica cameras; no international launch date yet."
+  },
+  "2026-12-09-oppo-1212-exclusive-deals-my": {
+   "title": "OPPO Store 12.12 exclusive deals: Reno15 Pro down to RM2,499",
+   "summary": "From 9 to 15 December the OPPO Malaysia store has 12.12 exclusive deals: Reno15 Pro 5G (12+512GB) at RM2,499 (regular RM3,299), Watch S from RM499 and Enco Buds3s at RM129; a limited Enco Air4 knockout deal at RM122 starts at 8pm on 12 December."
+  },
+  "2026-12-08-iqoo-16-series-launch-my": {
+   "title": "iQOO 16 and 16s launch in Malaysia, pre-orders from RM2,999",
+   "summary": "The iQOO 16 (Snapdragon 8 Elite Extreme Gen 6, 8,300mAh) and iQOO 16s (Snapdragon 8s Gen 4, 7,650mAh) launched in Malaysia on 8 December, with pre-orders until 17 December and shipping from the 16th. On the vivo E-Store the iQOO 16 starts at RM5,499 (regular RM5,799) and the 16s at RM2,999 (regular RM3,199), with free iQOO Buds and other gifts."
+  },
+  "2026-12-08-redmagic-12-pro-promo-my": {
+   "title": "RedMagic 12 Pro launch promo returns with RM500 off",
+   "summary": "From 8 to 25 December the REDMAGIC Malaysia store takes RM500 off the RedMagic 12 Pro: 12+256GB RM3,999, 16+512GB RM4,499 and 16+1TB RM5,399 (regular RM4,499 / RM4,999 / RM5,899)."
+  },
+  "2026-12-08-samsung-dynamic-island-leak": {
+   "title": "Leak: Samsung testing its own Dynamic Island-style feature in One UI 9.5",
+   "summary": "Tipster Ice Universe showed a Dynamic Island-style live activity area around the front camera, found in One UI 9.5 beta code, running on a Galaxy S26 Ultra; it can show media playback and a stopwatch at once, swipe to switch and tap to expand. Samsung has not announced it."
+  },
+  "2026-12-08-galaxy-a58-design-leak": {
+   "title": "Galaxy A58 renders leak, the raised key island is gone",
+   "summary": "CAD-based Galaxy A58 renders from OnLeaks keep the flat frame and vertical pill-shaped camera module, but drop the raised Key Island around the power and volume buttons, with a thicker frame; the final design may differ."
   }
  }
 };

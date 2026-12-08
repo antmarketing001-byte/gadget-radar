@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-08T09:41:00+08:00",
+ "updated": "2026-12-09T04:26:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -586,30 +586,36 @@ window.RADAR_DATA = {
    "brand": "RedMagic",
    "model": "RedMagic 12 Pro",
    "launch_my": "2026-11-10",
-   "price_myr": 4499,
+   "price_myr": 3999,
    "status": "在售",
-   "price_note": "优惠已结束，官方商店恢复原价；16+512GB 现货，12+256GB 与 16+1TB 为预购（约 21 个工作日发货）",
+   "price_note": "REDMAGIC 大马官方商店首发优惠回归，减 RM500（12 月 8–25 日）：RM3,999 / RM4,499 / RM5,399，之后恢复 RM4,499（12+256GB）/ RM4,999（16+512GB）/ RM5,899（16+1TB）",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 4499,
-     "price_date": "2026-11-25"
+     "price_myr": 3999,
+     "price_date": "2026-12-09",
+     "price_old": 4499,
+     "promo_until": "2026-12-25"
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_myr": 4999,
-     "price_date": "2026-11-25"
+     "price_myr": 4499,
+     "price_date": "2026-12-09",
+     "price_old": 4999,
+     "promo_until": "2026-12-25"
     },
     {
      "label": "16+1TB",
      "ram_gb": 16,
      "storage_gb": 1024,
-     "price_myr": 5899,
-     "price_date": "2026-11-25"
+     "price_myr": 5399,
+     "price_date": "2026-12-09",
+     "price_old": 5899,
+     "promo_until": "2026-12-25"
     }
    ],
    "specs": {
@@ -647,7 +653,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/409366/redmagic-12-pro-malaysia-10-november/",
     "https://nanoreview.net/en/phone/zte-nubia-red-magic-12-pro",
     "https://my.redmagic.gg/pages/redmagic-12-pro-specification",
-    "https://global.redmagic.gg/pages/redmagic-12-pro-specs"
+    "https://global.redmagic.gg/pages/redmagic-12-pro-specs",
+    "https://my.redmagic.gg/products/redmagic-12-pro"
    ],
    "image": "img/phone/redmagic-12-pro.png"
   },
@@ -736,13 +743,13 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 16",
    "launch_my": "2026-11",
-   "price_myr": null,
+   "price_myr": 5499,
    "status": "预购",
-   "price_note": "vivo 官网 E-Store 已开放 RM1 预订（iQOO 16 / 16s 系列），12 月 8 日大马发布，马来西亚售价尚未公布；E-Store 列出 12+256GB / 12+512GB / 16+512GB 三个版本",
+   "price_note": "12 月 8 日大马发布，vivo 官网 E-Store 预购期至 12 月 17 日（12 月 16 日起发货）：预购价 RM5,499 / RM5,899 / RM6,399，原价 RM5,799（12+256GB）/ RM6,199（12+512GB）/ RM6,599（16+512GB）；另送 iQOO Buds、iQOO Cooler 等赠品",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
-    "resolution": null,
+    "resolution": "3168×1440",
     "refresh_hz": 165,
     "brightness_nits": null,
     "chipset": "Snapdragon 8 Elite Extreme Gen 6",
@@ -753,7 +760,7 @@ window.RADAR_DATA = {
     "tele_mp": 50,
     "zoom_x": 3,
     "front_mp": 32,
-    "battery_mah": 8400,
+    "battery_mah": 8300,
     "wired_w": 100,
     "wireless_w": 40,
     "weight_g": null,
@@ -776,7 +783,8 @@ window.RADAR_DATA = {
     "https://soyacincau.com/2026/09/30/iqoo-16-launched-with-snapdragon-8-elite-extreme-gen-6-chipset-165hz-refresh-rate-and-8400mah-battery/amp/",
     "https://www.fonearena.com/blog/493703/iqoo-16-price-specifications.html/amp",
     "https://nanoreview.net/en/phone/vivo-iqoo-16",
-    "https://shop.vivo.com/my/product/2787"
+    "https://shop.vivo.com/my/product/2787",
+    "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/"
    ],
    "image": "img/phone/iqoo-16.png",
    "variants": [
@@ -784,22 +792,28 @@ window.RADAR_DATA = {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": null,
-     "price_date": "2026-11-26"
+     "price_myr": 5499,
+     "price_date": "2026-12-09",
+     "price_old": 5799,
+     "promo_until": "2026-12-17"
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_myr": null,
-     "price_date": "2026-11-26"
+     "price_myr": 5899,
+     "price_date": "2026-12-09",
+     "price_old": 6199,
+     "promo_until": "2026-12-17"
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_myr": null,
-     "price_date": "2026-11-26"
+     "price_myr": 6399,
+     "price_date": "2026-12-09",
+     "price_old": 6599,
+     "promo_until": "2026-12-17"
     }
    ]
   },
@@ -809,59 +823,70 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 16s",
    "launch_my": "2026-11",
-   "price_myr": null,
+   "price_myr": 2999,
    "status": "预购",
-   "price_note": "vivo 官网 E-Store 已开放 RM1 预订，列出 8+256GB / 12+256GB 两个版本（Vector Grey / Shadow Black）；12 月 8 日大马发布，马来西亚售价与规格尚未公布",
+   "price_note": "12 月 8 日大马发布，vivo 官网 E-Store 预购期至 12 月 17 日（12 月 16 日起发货）：预购价 RM2,999 / RM3,399，原价 RM3,199（8+256GB）/ RM3,499（12+256GB）；另送 iQOO Buds 等赠品",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_myr": null,
-     "price_date": "2026-11-26"
+     "price_myr": 2999,
+     "price_date": "2026-12-09",
+     "price_old": 3199,
+     "promo_until": "2026-12-17"
     },
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": null,
-     "price_date": "2026-11-26"
+     "price_myr": 3399,
+     "price_date": "2026-12-09",
+     "price_old": 3499,
+     "promo_until": "2026-12-17"
     }
    ],
    "specs": {
-    "display_size_in": null,
-    "display_type": null,
-    "resolution": null,
-    "refresh_hz": null,
+    "display_size_in": 6.59,
+    "display_type": "AMOLED",
+    "resolution": "2750×1260",
+    "refresh_hz": 144,
     "brightness_nits": null,
-    "chipset": null,
+    "chipset": "Snapdragon 8s Gen 4",
     "antutu": null,
     "ram_gb": 12,
     "storage_gb": 256,
-    "main_cam_mp": null,
-    "ultrawide_mp": null,
-    "tele_mp": null,
-    "zoom_x": null,
-    "front_mp": null,
-    "battery_mah": null,
-    "wired_w": null,
+    "main_cam_mp": 50,
+    "ultrawide_mp": 8,
+    "tele_mp": 50,
+    "zoom_x": 3,
+    "front_mp": 32,
+    "battery_mah": 7650,
+    "wired_w": 90,
     "wireless_w": null,
-    "weight_g": null,
-    "thickness_mm": null,
+    "weight_g": 206,
+    "thickness_mm": 7.99,
     "ip": null,
     "os": null,
     "update_years": null,
     "dimming": null,
-    "cooling": null,
-    "speakers": null,
+    "cooling": "VC 均热板",
+    "speakers": "立体声双扬声器",
     "certs": null
    },
-   "features": [],
+   "features": [
+    "1.5K 144Hz 护眼屏",
+    "3 倍潜望式长焦",
+    "BlueVolt 蓝海电池",
+    "90W 闪充"
+   ],
    "ai_features": [],
    "sources": [
     "https://shop.vivo.com/my/product/2788",
     "https://shop.vivo.com/my/product/2786",
-    "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/"
+    "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/",
+    "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
+    "https://nanoreview.net/en/phone/vivo-iqoo-16s"
    ]
   },
   {
@@ -12468,16 +12493,18 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Reno15 Pro 5G",
    "launch_my": null,
-   "price_myr": 3299,
+   "price_myr": 2499,
    "status": "在售",
-   "price_note": "黑色星期五闪购结束，OPPO 官网恢复 RM3,299",
+   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：RM2,499，之后恢复 RM3,299",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 3299,
-     "price_date": "2026-12-01",
+     "price_myr": 2499,
+     "price_date": "2026-12-09",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 3299,
+     "promo_until": "2026-12-15"
     }
    ],
    "specs": {
@@ -13960,6 +13987,84 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://nanoreview.net/en/phone/tecno-spark-go-3"
+   ]
+  },
+  {
+   "id": "tecno-spark-50-5g",
+   "category": "phone",
+   "brand": "Tecno",
+   "model": "SPARK 50 5G",
+   "launch_my": null,
+   "price_myr": null,
+   "status": "在售",
+   "image": "img/phone/tecno-spark-50-5g.png",
+   "price_note": "TECNO 大马官网首页主推、未标价；未找到官方马来西亚售价与上市日期（Gemini 亦答 NONE）。授权经销商 KTS 以 TECNO 马来西亚原厂保修销售 4+128GB，标价 RM799、现价 RM788（非官方建议售价）",
+   "variants": [
+    {
+     "label": "4+128GB",
+     "ram_gb": 4,
+     "storage_gb": 128,
+     "price_myr": null,
+     "price_date": "2026-12-09"
+    }
+   ],
+   "specs": {
+    "display_size_in": 6.78,
+    "display_type": "IPS LCD",
+    "resolution": "1576×720",
+    "refresh_hz": 120,
+    "brightness_nits": 560,
+    "chipset": "Dimensity 6400",
+    "ram_gb": 4,
+    "storage_gb": 128,
+    "main_cam_mp": 50,
+    "ultrawide_mp": null,
+    "tele_mp": null,
+    "zoom_x": null,
+    "front_mp": 8,
+    "battery_mah": 6500,
+    "wired_w": 45,
+    "wireless_w": null,
+    "weight_g": 210,
+    "thickness_mm": 8.18,
+    "ip": "IP64",
+    "os": "Android 16",
+    "update_years": null,
+    "antutu": null,
+    "dimming": null,
+    "cooling": null,
+    "speakers": "立体声双扬声器 · DTS 音效",
+    "certs": "军规级抗冲击认证"
+   },
+   "features": [
+    "航空级铝合金镜头装饰",
+    "畅联 FreeLink 2.0（1.5 公里内）",
+    "红外遥控",
+    "NFC",
+    "侧边指纹识别",
+    "实况照片 (LivePhoto)",
+    "闪拍 (FlashSnap)",
+    "灵动接口 (Dynamic Port)",
+    "全场景降噪",
+    "与 iPhone 碰一碰互传",
+    "查找设备（离线可找）",
+    "湿手油手触控",
+    "5 年流畅保证（TDV 认证）",
+    "6 年后电池容量仍超 80%",
+    "扩展内存 +8GB"
+   ],
+   "ai_features": [
+    "Ella 助手",
+    "AI 闪记 (AI FlashMemo)",
+    "AI 写作",
+    "圈选即搜 (Circle to Search)",
+    "AI 消除 2.0"
+   ],
+   "sources": [
+    "https://www.tecno.com/my/phones/product-detail/product/spark-50-5g/",
+    "https://www.tecno.com/my/phones/tech-specs/techspecs/spark-50-5g/",
+    "https://nanoreview.net/en/phone/tecno-spark-50-5g",
+    "https://kts.my/product/tecno-spark-50-5g-malaysia/"
    ]
   },
   {
@@ -19361,10 +19466,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 149,
+   "price_myr": 129,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM149，之后恢复 RM249",
+   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：RM129，之后恢复 RM249",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -19390,7 +19495,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-02",
+   "price_date": "2026-12-09",
    "price_old": 249,
    "promo_until": "2026-12-15"
   },
@@ -21270,10 +21375,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Air4",
    "launch_my": null,
-   "price_myr": 249,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air4.png",
-   "price_note": "OPPO 官网恢复 RM249",
+   "price_note": "OPPO 官网 12.12 Mega Sale（12 月 1–15 日）：RM149，之后恢复 RM249；12 月 12 日晚 8 点另有 RM122 限量秒杀",
    "specs": {
     "weight_total_g": 46.2,
     "driver": "12.4mm",
@@ -21292,7 +21397,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-09",
+   "price_old": 249,
+   "promo_until": "2026-12-15"
   },
   {
    "id": "oppo-enco-air5-pro",
@@ -24938,30 +25045,34 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch S",
    "launch_my": null,
-   "price_myr": 599,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/oppo-watch-s.png",
-   "price_note": "OPPO 官网购买页：银光色 RM699；幻影黑、空气银 RM599（原价 RM699）；购买页未写截止日期",
+   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：幻影黑、空气银 RM499，银光色 RM599，之后恢复 RM699",
    "variants": [
     {
      "label": "银光色",
      "label_en": "Silver Gleam",
-     "price_myr": 699,
-     "price_date": "2026-12-03"
+     "price_myr": 599,
+     "price_date": "2026-12-09",
+     "price_old": 699,
+     "promo_until": "2026-12-15"
     },
     {
      "label": "幻影黑",
      "label_en": "Phantom Black",
-     "price_myr": 599,
-     "price_date": "2026-12-03",
-     "price_old": 699
+     "price_myr": 499,
+     "price_date": "2026-12-09",
+     "price_old": 699,
+     "promo_until": "2026-12-15"
     },
     {
      "label": "空气银",
      "label_en": "Air Silver",
-     "price_myr": 599,
-     "price_date": "2026-12-03",
-     "price_old": 699
+     "price_myr": 499,
+     "price_date": "2026-12-09",
+     "price_old": 699,
+     "promo_until": "2026-12-15"
     }
    ],
    "specs": {
@@ -27609,6 +27720,23 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-09-oppo-1212-exclusive-deals-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-09",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/store/events/12-12-mega-sale-2026",
+   "title": "OPPO 官网 12.12 专属优惠：Reno15 Pro 降至 RM2,499",
+   "summary": "OPPO 大马官网 12 月 9–15 日 12.12 专属优惠：Reno15 Pro 5G（12+512GB）RM2,499（原价 RM3,299），Watch S 低至 RM499，Enco Buds3s RM129；12 月 12 日晚 8 点另有 Enco Air4 RM122 限量秒杀。",
+   "device_ids": [
+    "oppo-reno15-pro-5g",
+    "oppo-watch-s",
+    "oppo-enco-buds3s",
+    "oppo-enco-air4"
+   ]
+  },
+  {
    "id": "2026-12-08-vivo-v80-fe-on-sale-my",
    "region": "MY",
    "category": "phone",
@@ -27677,6 +27805,61 @@ window.RADAR_DATA = {
    "device_ids": [
     "huawei-watch-gt-6"
    ]
+  },
+  {
+   "id": "2026-12-08-iqoo-16-series-launch-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-08",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
+   "title": "iQOO 16 / 16s 大马发布，预购价 RM2,999 起",
+   "summary": "iQOO 16（骁龙 8 Elite Extreme Gen 6、8,300mAh）与 iQOO 16s（骁龙 8s Gen 4、7,650mAh）12 月 8 日在大马发布，预购期至 12 月 17 日、16 日起发货；vivo 官网 E-Store 预购价 iQOO 16 RM5,499 起（原价 RM5,799），iQOO 16s RM2,999 起（原价 RM3,199），并送 iQOO Buds 等赠品。",
+   "device_ids": [
+    "iqoo-16",
+    "iqoo-16s"
+   ]
+  },
+  {
+   "id": "2026-12-08-redmagic-12-pro-promo-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-08",
+   "source": "REDMAGIC Malaysia",
+   "url": "https://my.redmagic.gg/products/redmagic-12-pro",
+   "title": "RedMagic 12 Pro 首发优惠回归，减 RM500",
+   "summary": "REDMAGIC 大马官方商店 12 月 8–25 日 RedMagic 12 Pro 减 RM500：12+256GB RM3,999、16+512GB RM4,499、16+1TB RM5,399（原价 RM4,499 / RM4,999 / RM5,899）。",
+   "device_ids": [
+    "redmagic-12-pro"
+   ]
+  },
+  {
+   "id": "2026-12-08-samsung-dynamic-island-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-08",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411209/leakster-shows-samsung-dynamic-island/",
+   "title": "爆料：三星在 One UI 9.5 测试类似“灵动岛”的功能",
+   "summary": "爆料人 Ice Universe 在 Galaxy S26 Ultra 上展示了从 One UI 9.5 测试版代码中挖出的前摄区域实时活动界面，可同时显示媒体播放和秒表等，左右滑动切换、点击展开。三星尚未官宣。",
+   "device_ids": [
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
+   "id": "2026-12-08-galaxy-a58-design-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-08",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411168/samsung-galaxy-a58-leak/",
+   "title": "Galaxy A58 渲染图曝光：取消按键凸台",
+   "summary": "OnLeaks 根据 CAD 文件制作的 Galaxy A58 渲染图显示，整体延续平直边框与竖排药丸形相机模组，但取消了电源键和音量键周围的凸起“Key Island”，边框更厚；最终设计可能有变。",
+   "device_ids": []
   },
   {
    "id": "2026-12-07-iqoo-15r-price-up-my",
