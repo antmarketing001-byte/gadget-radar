@@ -144,7 +144,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "SGS 5-star certification"
-   }
+   },
+   "price_note": "OPPO Store limited-time discount: 12+256GB RM4,799 (regular RM4,999), 12+512GB RM5,299 (regular RM5,599); no end date shown"
   },
   "oppo-find-x10-pro-max": {
    "features": [
@@ -174,7 +175,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo speakers",
     "certs": "SGS 5-star certification"
-   }
+   },
+   "price_note": "OPPO Store 12.12 Mega Sale RM300 rebate until 15 December: RM6,699, then back to RM6,999"
   },
   "poco-c95-pro": {
    "features": [
@@ -5519,7 +5521,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 4+128GB RM949 (regular RM1,099), 8+128GB RM1,199 (regular RM1,299)"
+   "price_note": "HUAWEI Store: 4+128GB now RM899 (regular RM1,099, no end date shown); 8+128GB RM1,199 (regular RM1,299) limited-time price until 31 Dec"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -10353,6 +10355,18 @@ window.RADAR_EN = {
   "2026-12-08-galaxy-a58-design-leak": {
    "title": "Galaxy A58 renders leak, the raised key island is gone",
    "summary": "CAD-based Galaxy A58 renders from OnLeaks keep the flat frame and vertical pill-shaped camera module, but drop the raised Key Island around the power and volume buttons, with a thicker frame; the final design may differ."
+  },
+  "2026-12-10-oppo-find-x10-rebate-my": {
+   "title": "OPPO Find X10 series cut on OPPO Store: RM300 off the Pro Max",
+   "summary": "In the OPPO Malaysia store's 12.12 Mega Sale the Find X10 Pro Max (16+512GB) is RM6,699 (regular RM6,999, until 15 December); the Find X10 drops to RM4,799 (12+256GB) / RM5,299 (12+512GB)."
+  },
+  "2026-12-10-huawei-matepad-se-11-price-my": {
+   "title": "HUAWEI MatePad SE 11 drops to RM899 on HUAWEI Store",
+   "summary": "On the HUAWEI Malaysia store the MatePad SE 11 (4+128GB Wi-Fi) drops again from RM949 to RM899 (regular RM1,099) with a free M-Pen lite; the 8+128GB stays at RM1,199."
+  },
+  "2026-12-09-nothing-ear-note-launch": {
+   "title": "Nothing Ear (note) launched: the charging case doubles as an AI recorder",
+   "summary": "Nothing has launched the Ear (note) wireless earbuds, whose case records calls and meetings and turns them into AI notes, priced at USD 199 / GBP 179; Malaysian availability will be announced later."
   }
  }
 };

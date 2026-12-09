@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-09T04:26:00+08:00",
+ "updated": "2026-12-10T04:24:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -1038,23 +1038,25 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Find X10",
    "launch_my": "2026-10",
-   "price_myr": 4999,
+   "price_myr": 4799,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网限时优惠：12+256GB RM4,799（原价 RM4,999）、12+512GB RM5,299（原价 RM5,599），官网未标明截止日期",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 4999,
-     "price_date": "2026-11-02",
+     "price_myr": 4799,
+     "price_date": "2026-12-10",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 4999
     },
     {
      "label": "12+512GB",
-     "price_myr": 5599,
-     "price_date": "2026-11-02",
+     "price_myr": 5299,
+     "price_date": "2026-12-10",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 5599
     }
    ],
    "specs": {
@@ -1116,16 +1118,18 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Find X10 Pro Max",
    "launch_my": "2026-10",
-   "price_myr": 6999,
+   "price_myr": 6699,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网 12.12 Mega Sale 回扣 RM300 至 12 月 15 日：RM6,699，之后恢复 RM6,999",
    "variants": [
     {
      "label": "16+512GB",
-     "price_myr": 6999,
-     "price_date": "2026-11-02",
+     "price_myr": 6699,
+     "price_date": "2026-12-10",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 6999,
+     "promo_until": "2026-12-15"
     }
    ],
    "specs": {
@@ -16841,19 +16845,18 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad SE 11\"",
    "launch_my": null,
-   "price_myr": 949,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网限时价至 12 月 31 日：4+128GB RM949（原价 RM1,099）、8+128GB RM1,199（原价 RM1,299）",
+   "price_note": "华为官网：4+128GB 降至 RM899（原价 RM1,099，未标明截止日期）；8+128GB RM1,199（原价 RM1,299）限时价至 12 月 31 日",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
-     "price_myr": 949,
+     "price_myr": 899,
      "price_old": 1099,
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-10",
      "ram_gb": 4,
-     "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "storage_gb": 128
     },
     {
      "label": "8+128GB · Wi-Fi",
@@ -27720,6 +27723,35 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-10-oppo-find-x10-rebate-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-10",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/product/oppo-find-x10-pro-max.P.P1101241",
+   "title": "OPPO Find X10 系列官网降价：Pro Max 回扣 RM300",
+   "summary": "OPPO 大马官网 12.12 Mega Sale：Find X10 Pro Max（16+512GB）RM6,699（原价 RM6,999，至 12 月 15 日）；Find X10 降至 RM4,799（12+256GB）/ RM5,299（12+512GB）。",
+   "device_ids": [
+    "oppo-find-x10-pro-max",
+    "oppo-find-x10"
+   ]
+  },
+  {
+   "id": "2026-12-10-huawei-matepad-se-11-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-10",
+   "source": "HUAWEI Store Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/tablets/matepad-se-11-buy/",
+   "title": "华为 MatePad SE 11 官网降至 RM899",
+   "summary": "华为大马官网 MatePad SE 11（4+128GB Wi-Fi）由 RM949 再降至 RM899（原价 RM1,099），并送 M-Pen lite 手写笔；8+128GB 维持 RM1,199。",
+   "device_ids": [
+    "huawei-matepad-se-11"
+   ]
+  },
+  {
    "id": "2026-12-09-oppo-1212-exclusive-deals-my",
    "region": "MY",
    "category": "phone",
@@ -27735,6 +27767,18 @@ window.RADAR_DATA = {
     "oppo-enco-buds3s",
     "oppo-enco-air4"
    ]
+  },
+  {
+   "id": "2026-12-09-nothing-ear-note-launch",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "上市",
+   "date": "2026-12-09",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/09/nothing-ear-note-wireless-earbuds-ai-recorder-notetaker/",
+   "title": "Nothing Ear (note) 发布：充电盒兼 AI 录音笔",
+   "summary": "Nothing 发布 Ear (note) 无线耳机，充电盒可录下通话与会议并由 AI 整理笔记，售价 199 美元 / 179 英镑；马来西亚上市详情将另行公布。",
+   "device_ids": []
   },
   {
    "id": "2026-12-08-vivo-v80-fe-on-sale-my",
