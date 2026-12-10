@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-10T04:24:00+08:00",
+ "updated": "2026-12-11T04:30:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -895,14 +895,14 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro",
    "launch_my": "2026-10-27",
-   "price_myr": 5799,
+   "price_myr": 5099,
    "status": "在售",
-   "price_note": "vivo 官网 E-Store 降价 RM200：RM5,799（划线价 RM5,999），截止日期未注明",
+   "price_note": "vivo 官网 E-Store 再降至 RM5,099（划线价 RM5,999），截止日期未注明",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5799,
-     "price_date": "2026-12-07",
+     "price_myr": 5099,
+     "price_date": "2026-12-11",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 5999
@@ -4241,16 +4241,16 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 1799,
    "status": "在售",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM1,799 / RM1,999，之后恢复 RM1,999（8+128GB）/ RM2,299（8+256GB）",
+   "price_note": "OPPO 官网：8+256GB 限时 RM1,999（原价 RM2,299，12 月 1–31 日）；8+128GB 目前显示 Unavailable",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 1999,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-11",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 2299,
-     "promo_until": "2026-12-15"
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+128GB",
@@ -5390,19 +5390,19 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "Y31s 5G",
    "launch_my": "2026-06",
-   "price_myr": 1099,
+   "price_myr": 999,
    "status": "在售",
-   "price_note": "vivo 官网 6+128GB 紫色限时 RM1,099（原价 RM1,299）至 12 月 14 日，黑色 RM1,199；6+256GB RM1,299、8+256GB RM1,499",
+   "price_note": "vivo 官网 6+128GB（紫 / 黑）Flash Deals 限时 RM999（原价 RM1,299）至 12 月 18 日；6+256GB RM1,299、8+256GB RM1,499",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 1099,
+     "price_myr": 999,
      "price_old": 1299,
      "launch_my": "2026-08",
-     "price_date": "2026-12-08",
+     "price_date": "2026-12-11",
      "ram_gb": 6,
      "storage_gb": 128,
-     "promo_until": "2026-12-14"
+     "promo_until": "2026-12-18"
     },
     {
      "label": "6+256GB",
@@ -6779,7 +6779,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-04",
    "price_myr": 6799,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网目前只列出 16+1TB 版本（RM7,799），12+512GB 未见上架",
    "variants": [
     {
      "label": "12+512GB",
@@ -8717,7 +8717,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/phone/vivo-y21-5g.png",
-   "price_note": "vivo 官网 8+256GB 优惠结束，恢复 RM1,599",
+   "price_note": "vivo 官网 12.12 特价：8+256GB RM1,199（划线价 RM1,599），截止日期未注明",
    "variants": [
     {
      "label": "6+128GB",
@@ -8736,11 +8736,12 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1599,
+     "price_myr": 1199,
      "launch_my": "2026-04",
-     "price_date": "2026-12-03",
+     "price_date": "2026-12-11",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1599
     },
     {
      "label": "4+256GB",
@@ -11698,6 +11699,129 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://nanoreview.net/en/phone/nothing-phone-3a-pro"
+   ]
+  },
+  {
+   "id": "nubia-a57",
+   "category": "phone",
+   "brand": "nubia",
+   "model": "nubia A57",
+   "launch_my": "2026-11-09",
+   "price_myr": 549,
+   "status": "在售",
+   "price_note": "",
+   "variants": [
+    {
+     "label": "4+128GB",
+     "price_myr": 549,
+     "price_date": "2026-12-11",
+     "ram_gb": 4,
+     "storage_gb": 128
+    }
+   ],
+   "specs": {
+    "display_size_in": 6.75,
+    "display_type": null,
+    "resolution": "1570×720",
+    "refresh_hz": 120,
+    "brightness_nits": 740,
+    "chipset": "Unisoc T7250 Plus",
+    "ram_gb": 4,
+    "storage_gb": 128,
+    "main_cam_mp": 13,
+    "ultrawide_mp": null,
+    "front_mp": 8,
+    "battery_mah": 5000,
+    "wired_w": 22.5,
+    "weight_g": null,
+    "thickness_mm": 7.95,
+    "ip": "IP64",
+    "os": "Android 16",
+    "dimming": null,
+    "cooling": null,
+    "speakers": null,
+    "certs": "SGS 50 个月持续流畅认证"
+   },
+   "features": [
+    "nubia LinkFree 离网通话与短信（经蓝牙，无需网络）",
+    "湿手 / 油手触控",
+    "旁路充电",
+    "microSD 扩展最高 2TB",
+    "侧边指纹 + 人脸解锁",
+    "4GB 内存 + 8GB 虚拟内存"
+   ],
+   "ai_features": [
+    "圈选即搜 (Circle to Search)"
+   ],
+   "sources": [
+    "https://www.lowyat.net/2026/409472/nubia-a57-official-malaysia/",
+    "https://pokde.net/gadget/smartphone/nubia-a57-malaysia-launch"
+   ]
+  },
+  {
+   "id": "nubia-a77-5g",
+   "category": "phone",
+   "brand": "nubia",
+   "model": "nubia A77 5G",
+   "launch_my": "2026-08",
+   "price_myr": 1099,
+   "status": "在售",
+   "price_note": "在 Unifi 门店与 unifi.com.my 发售（Maxis 随后开卖）",
+   "variants": [
+    {
+     "label": "6+128GB",
+     "price_myr": 1099,
+     "price_date": "2026-12-11",
+     "ram_gb": 6,
+     "storage_gb": 128
+    }
+   ],
+   "specs": {
+    "display_size_in": 6.75,
+    "display_type": null,
+    "resolution": null,
+    "refresh_hz": 120,
+    "brightness_nits": null,
+    "chipset": "Unisoc T8300 Ultimate",
+    "ram_gb": 6,
+    "storage_gb": 128,
+    "main_cam_mp": 50,
+    "ultrawide_mp": null,
+    "front_mp": 8,
+    "battery_mah": 5000,
+    "wired_w": 22.5,
+    "weight_g": null,
+    "thickness_mm": null,
+    "ip": "IP64",
+    "os": "Android 16",
+    "dimming": null,
+    "cooling": null,
+    "speakers": null,
+    "certs": "SGS 50 个月持续流畅认证"
+   },
+   "features": [
+    "nubia LinkFree 离网通讯",
+    "3.5mm 耳机孔",
+    "旁路充电",
+    "NFC",
+    "microSD 扩展最高 2TB",
+    "多摄同录",
+    "侧边指纹"
+   ],
+   "ai_features": [
+    "AI 翻译",
+    "AI 记忆（三指捏合）",
+    "AI 社交文案助手",
+    "AI 智能回复",
+    "AI 文字生成壁纸",
+    "AI 降噪",
+    "AI 清晰通话",
+    "实时诈骗来电提醒",
+    "圈选即搜 (Circle to Search)"
+   ],
+   "sources": [
+    "https://www.lowyat.net/2026/401393/nubia-a77-5g-malaysia/",
+    "https://pokde.net/gadget/smartphone/nubia-a77-5g-launch"
    ]
   },
   {
@@ -23828,10 +23952,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 5",
    "launch_my": "2026-05",
-   "price_myr": 649,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网优惠价 RM649 至 12 月 31 日（划线价 RM799）",
+   "price_note": "华为官网现价 RM599 起（划线价 RM799），截止日期未注明",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23860,8 +23984,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 799,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "price_date": "2026-12-11"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -24121,10 +24244,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11",
    "launch_my": "2026-03",
-   "price_myr": 189,
+   "price_myr": 139,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "华为官网现价 RM189（此前 RM139）",
+   "price_note": "华为官网现价 RM139（原价 RM189），截止日期未注明",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24149,7 +24272,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-11-27"
+   "price_date": "2026-12-11",
+   "price_old": 189
   },
   {
    "id": "huawei-band-11-pro",
@@ -24157,10 +24281,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11 Pro",
    "launch_my": "2026-03",
-   "price_myr": 269,
+   "price_myr": 229,
    "status": "在售",
    "image": "img/watch/huawei-band-11-pro.png",
-   "price_note": "华为官网现价 RM269（此前 RM229）",
+   "price_note": "华为官网现价 RM229（原价 RM269），截止日期未注明",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24180,7 +24304,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-11-27"
+   "price_date": "2026-12-11",
+   "price_old": 269
   },
   {
    "id": "xiaomi-watch-5",
@@ -24285,10 +24410,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Watch GT 6 Pro",
    "launch_my": "2025-09",
-   "price_myr": 1099,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt6-pro.png",
-   "price_note": "",
+   "price_note": "华为官网现价 RM1,299 起（此前 RM1,099）",
    "specs": {
     "display_size_in": 1.47,
     "case_mm": 46,
@@ -24330,7 +24455,8 @@ window.RADAR_DATA = {
     "https://consumer.huawei.com/my/wearables/watch-gt6-pro/specs/",
     "https://hitechcentury.com/huawei-watch-gt-6-pro-and-watch-gt-6-launched-in-malaysia-up-to-21-days-battery-life-from-rm999/",
     "https://m.gsmarena.com/huawei_watch_gt_6_pro_review-news-69885.php"
-   ]
+   ],
+   "price_date": "2026-12-11"
   },
   {
    "id": "honor-watch-5-ultra",
@@ -24645,10 +24771,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 449,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网限时价 RM499（原价 RM599），至 12 月 10 日",
+   "price_note": "华为官网现价 RM449（原价 RM599，非 NFC 版），截止日期未注明",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24675,8 +24801,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-10"
+   "price_date": "2026-12-11"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24684,10 +24809,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4 NFC",
    "launch_my": null,
-   "price_myr": 549,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网限时价 RM549（原价 RM599），至 12 月 10 日",
+   "price_note": "华为官网现价 RM499（原价 RM599，NFC 版），截止日期未注明",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24713,7 +24838,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "promo_until": "2026-12-10"
+   "price_date": "2026-12-11"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -24756,20 +24881,18 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 599,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "华为官网 41mm 棕色复合皮表带限时 RM599（标原价 RM1,099）至 12 月 10 日，其他 41mm 款 RM899；46mm 恢复 RM1,099",
+   "price_note": "41mm 限时价已于 12 月 10 日结束，官网 41mm / 46mm 均为 RM1,099（41mm 棕色复合皮表带目前缺货）",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 599,
-     "price_old": 1099,
-     "price_date": "2026-12-08",
+     "price_myr": 1099,
+     "price_date": "2026-12-11",
      "specs": {
       "case_mm": 41
-     },
-     "promo_until": "2026-12-10"
+     }
     },
     {
      "label": "46mm",
@@ -27723,6 +27846,55 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-11-vivo-x500-pro-rm5099-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-11",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2743?skuId=9701",
+   "title": "vivo X500 Pro 官网再降价，12+256GB 只要 RM5,099",
+   "summary": "vivo 大马官网 E-Store 把 X500 Pro（12+256GB）标为 RM5,099，划线价 RM5,999，比本周初的 RM5,799 再便宜 RM700；未注明截止日期。",
+   "device_ids": [
+    "vivo-x500-pro"
+   ]
+  },
+  {
+   "id": "2026-12-11-vivo-y-series-1212-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-11",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2699?skuId=9659",
+   "title": "vivo Y31s 5G 限时 RM999，Y21 5G 8+256GB 降至 RM1,199",
+   "summary": "vivo 官网 Flash Deals：Y31s 5G 6+128GB 紫 / 黑两色 RM999（原价 RM1,299），倒计时至 12 月 18 日；12.12 特价 Y21 5G 8+256GB RM1,199（原价 RM1,599）。",
+   "device_ids": [
+    "vivo-y31s-5g",
+    "vivo-y21-5g"
+   ]
+  },
+  {
+   "id": "2026-12-11-huawei-wearables-price-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-11",
+   "source": "HUAWEI Malaysia Store",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/",
+   "title": "华为官网穿戴调价：WATCH FIT 4 RM449、Band 11 RM139，GT 6 Pro 回到 RM1,299",
+   "summary": "华为大马官网：WATCH FIT 4 降至 RM449（NFC 版 RM499）、WATCH FIT 5 RM599 起、Band 11 RM139、Band 11 Pro RM229；WATCH GT 6 41mm 限时价结束回到 RM1,099，GT 6 Pro 标价 RM1,299 起。",
+   "device_ids": [
+    "huawei-watch-fit-4",
+    "huawei-watch-fit-4-nfc",
+    "huawei-watch-fit-5",
+    "huawei-band-11",
+    "huawei-band-11-pro",
+    "huawei-watch-gt-6",
+    "huawei-watch-gt6-pro"
+   ]
+  },
+  {
    "id": "2026-12-10-oppo-find-x10-rebate-my",
    "region": "MY",
    "category": "phone",
@@ -29643,6 +29815,20 @@ window.RADAR_DATA = {
    "summary": "11 吋 2.5K 90Hz 屏、Helio G200 Ultimate、8200mAh 电池并支持 4G LTE；8+128GB 售 RM1,199，附送 X Pencil 20 与 X KeyBoard 11。",
    "device_ids": [
     "infinix-xpad-30-pro"
+   ]
+  },
+  {
+   "id": "2026-11-10-nubia-a57-launch-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-11-10",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/409472/nubia-a57-official-malaysia/",
+   "title": "nubia A57 在马来西亚上市，RM549",
+   "summary": "nubia A57（4+128GB）11 月 9 日起在大马开卖，售价 RM549，配 6.75 吋 120Hz 屏、Unisoc T7250 Plus、5000mAh 电池与 IP64，并支持 LinkFree 离网通话；经 nubia 官方网店与 CelcomDigi 发售。",
+   "device_ids": [
+    "nubia-a57"
    ]
   },
   {

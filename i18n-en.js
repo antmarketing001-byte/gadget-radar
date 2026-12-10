@@ -94,7 +94,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "vivo E-Store cut RM200: RM5,799 (struck-through RM5,999); no end date shown"
+   "price_note": "vivo E-Store cut it again to RM5,099 (struck-through RM5,999); no end date shown"
   },
   "vivo-x500": {
    "features": [
@@ -1267,7 +1267,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "OPPO Store 12.12 Mega Sale until 15 December: RM1,799 / RM1,999, then back to RM1,999 (8+128GB) / RM2,299 (8+256GB)"
+   "price_note": "OPPO Store: 8+256GB RM1,999 (regular RM2,299, 1-31 Dec); 8+128GB currently shows Unavailable"
   },
   "oppo-reno16-f-5g-eco-edition": {
    "features": [
@@ -1716,7 +1716,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 6+128GB in purple at RM1,099 for a limited time (regular RM1,299) until 14 Dec, black RM1,199; 6+256GB RM1,299, 8+256GB RM1,499"
+   "price_note": "vivo E-Store Flash Deal: 6+128GB (Purple / Black) RM999 (regular RM1,299) until 18 Dec; 6+256GB RM1,299, 8+256GB RM1,499"
   },
   "xiaomi-17t": {
    "features": [
@@ -2162,7 +2162,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "SGS 5-star certification"
-   }
+   },
+   "price_note": "The OPPO Store currently lists only the 16+1TB version (RM7,799); 12+512GB is not shown"
   },
   "oppo-find-x9s": {
    "features": [
@@ -2837,7 +2838,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 8+256GB offer ended, back to RM1,599"
+   "price_note": "vivo E-Store 12.12 Special: 8+256GB RM1,199 (struck-through RM1,599); no end date shown"
   },
   "xiaomi-leica-leitzphone-powered-by-xiaomi": {
    "features": [
@@ -7881,7 +7882,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI online store promo price RM649 until 31 Dec (struck-through RM799)"
+   "price_note": "Huawei store now from RM599 (struck-through RM799); no end date shown"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -8030,7 +8031,7 @@ window.RADAR_EN = {
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
    ],
-   "price_note": "Huawei Store price RM189 (was RM139)"
+   "price_note": "Huawei store now RM139 (regular RM189); no end date shown"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -8042,7 +8043,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Heart Rate"
    ],
-   "price_note": "Huawei Store price RM269 (was RM229)"
+   "price_note": "Huawei store now RM229 (regular RM269); no end date shown"
   },
   "xiaomi-watch-5": {
    "features": [
@@ -8121,7 +8122,8 @@ window.RADAR_EN = {
     "TruSleep sleep analysis",
     "Emotional well-being",
     "Stress monitoring"
-   ]
+   ],
+   "price_note": "Huawei store now from RM1,299 (previously RM1,099)"
   },
   "honor-watch-5-ultra": {
    "specs": {
@@ -8276,7 +8278,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "HUAWEI Store limited-time price RM499 (regular RM599) until 10 Dec"
+   "price_note": "Huawei store now RM449 (regular RM599, non-NFC); no end date shown"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8293,7 +8295,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "HUAWEI Store limited-time price RM549 (regular RM599) until 10 Dec"
+   "price_note": "Huawei store now RM499 (regular RM599, NFC version); no end date shown"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -8327,7 +8329,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store: 41mm brown composite leather strap at RM599 for a limited time (listed regular price RM1,099) until 10 Dec, other 41mm versions RM899; 46mm back to RM1,099"
+   "price_note": "The 41mm offer ended on 10 Dec; the store now lists both 41mm and 46mm at RM1,099 (41mm brown composite leather is out of stock)"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -9713,6 +9715,48 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · DTS Sound",
     "certs": "Military-grade shock-resistance certification"
    }
+  },
+  "nubia-a57": {
+   "specs": {
+    "certs": "SGS 50-month sustained smoothness certification"
+   },
+   "features": [
+    "nubia LinkFree off-grid calls and texts (via Bluetooth, no network)",
+    "Wet / oily hand touch",
+    "Bypass charging",
+    "microSD up to 2TB",
+    "Side fingerprint + face unlock",
+    "4GB RAM + 8GB virtual RAM"
+   ],
+   "ai_features": [
+    "Circle to Search"
+   ]
+  },
+  "nubia-a77-5g": {
+   "price_note": "Sold at Unifi stores and unifi.com.my (Maxis to follow)",
+   "specs": {
+    "certs": "SGS 50-month sustained smoothness certification"
+   },
+   "features": [
+    "nubia LinkFree off-grid communication",
+    "3.5mm headphone jack",
+    "Bypass charging",
+    "NFC",
+    "microSD up to 2TB",
+    "Multi-camera simultaneous recording",
+    "Side fingerprint"
+   ],
+   "ai_features": [
+    "AI Translate",
+    "AI Memory (three-finger pinch)",
+    "AI Social Publisher",
+    "AI Smart Reply",
+    "AI text-to-wallpaper",
+    "AI Noise Reduction",
+    "AI Clear Call",
+    "Real-time scam call alerts",
+    "Circle to Search"
+   ]
   }
  },
  "news": {
@@ -10367,6 +10411,22 @@ window.RADAR_EN = {
   "2026-12-09-nothing-ear-note-launch": {
    "title": "Nothing Ear (note) launched: the charging case doubles as an AI recorder",
    "summary": "Nothing has launched the Ear (note) wireless earbuds, whose case records calls and meetings and turns them into AI notes, priced at USD 199 / GBP 179; Malaysian availability will be announced later."
+  },
+  "2026-12-11-vivo-x500-pro-rm5099-my": {
+   "title": "vivo X500 Pro cut again on the official store: 12+256GB now RM5,099",
+   "summary": "vivo Malaysia's E-Store lists the X500 Pro (12+256GB) at RM5,099, struck-through RM5,999 - RM700 below the RM5,799 shown earlier this week; no end date is given."
+  },
+  "2026-12-11-vivo-y-series-1212-my": {
+   "title": "vivo Y31s 5G down to RM999, Y21 5G 8+256GB now RM1,199",
+   "summary": "vivo E-Store Flash Deals: the Y31s 5G 6+128GB in Purple and Black is RM999 (regular RM1,299), counting down to 18 December; a 12.12 Special puts the Y21 5G 8+256GB at RM1,199 (regular RM1,599)."
+  },
+  "2026-12-11-huawei-wearables-price-my": {
+   "title": "Huawei store reprices wearables: WATCH FIT 4 RM449, Band 11 RM139, GT 6 Pro back to RM1,299",
+   "summary": "On Huawei's Malaysian store the WATCH FIT 4 drops to RM449 (NFC RM499), WATCH FIT 5 starts at RM599, Band 11 is RM139 and Band 11 Pro RM229; the WATCH GT 6 41mm offer has ended (back to RM1,099) and the GT 6 Pro is listed from RM1,299."
+  },
+  "2026-11-10-nubia-a57-launch-my": {
+   "title": "nubia A57 launches in Malaysia at RM549",
+   "summary": "The nubia A57 (4+128GB) went on sale in Malaysia on 9 November at RM549, with a 6.75\" 120Hz display, Unisoc T7250 Plus, 5000mAh battery, IP64 and LinkFree off-grid calling; sold through nubia's official online stores and CelcomDigi."
   }
  }
 };
