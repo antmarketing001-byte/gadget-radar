@@ -5165,7 +5165,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "TÜV Rheinland Flicker Free"
    },
-   "price_note": "Promo ended on 30 November; back to RM2,199 on the HUAWEI Store"
+   "price_note": "HUAWEI Store now RM1,599 (regular RM2,199, save RM600); no end date shown"
   },
   "huawei-matepad-mini-papermatte-edition": {
    "features": [
@@ -6847,7 +6847,8 @@ window.RADAR_EN = {
     "New Semi-Transparent Charging Case Lid Design",
     "Personalized Theme Pop-Ups",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "vivo Malaysia E-Store now RM69 (regular RM129); no end date shown"
   },
   "iqoo-buds-pro": {
    "features": [
@@ -8329,7 +8330,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
    },
-   "price_note": "The 41mm offer ended on 10 Dec; the store now lists both 41mm and 46mm at RM1,099 (41mm brown composite leather is out of stock)"
+   "price_note": "HUAWEI Store limited-time price: 46mm RM549, 41mm RM599 (both regularly RM1,099); no end date shown"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -9757,6 +9758,44 @@ window.RADAR_EN = {
     "Real-time scam call alerts",
     "Circle to Search"
    ]
+  },
+  "huawei-pura-x-max": {
+   "price_note": "Pre-sale opened on HUAWEI Malaysia on 10 Dec: RM100 deposit (until 6 Jan 2027, 14:59), balance 6–20 Jan, shipping expected by 9 Jan; Malaysian price not announced yet",
+   "specs": {
+    "thickness_note": "Folded thickness excludes the camera module",
+    "dimming": "PWM 1440 Hz",
+    "speakers": "Stereo speakers"
+   },
+   "features": [
+    "1440Hz PWM dimming",
+    "50W wireless charging",
+    "RYYB variable-aperture main camera (F1.4–F4.0)",
+    "3.5x optical zoom",
+    "True-to-Colour camera",
+    "120Hz LTPO on both screens",
+    "NFC"
+   ],
+   "ai_features": [
+    "AI Pose Ideas",
+    "AI Composition",
+    "AI Moving Picture"
+   ]
+  },
+  "nubia-neo-5-gt-aquacore-cooling-edition": {
+   "price_note": "nubia official store early-bird pre-order price RM1,699 (RRP RM1,985); pre-order 11 Dec – 9 Jan 2027, ships in about 30 working days; free nubia wireless earphones while stocks last",
+   "specs": {
+    "cooling": "AquaCore liquid cooling (piezoelectric micropump) + built-in fan + vapor chamber"
+   },
+   "features": [
+    "AquaCore liquid + air dual active cooling",
+    "Transparent back shows the coolant",
+    "550Hz shoulder triggers (under 5.5 ms latency)",
+    "Bypass charging",
+    "Air ducts rated IP54"
+   ],
+   "ai_features": [
+    "AI Copilot Demi 2.0"
+   ]
   }
  },
  "news": {
@@ -10427,6 +10466,30 @@ window.RADAR_EN = {
   "2026-11-10-nubia-a57-launch-my": {
    "title": "nubia A57 launches in Malaysia at RM549",
    "summary": "The nubia A57 (4+128GB) went on sale in Malaysia on 9 November at RM549, with a 6.75\" 120Hz display, Unisoc T7250 Plus, 5000mAh battery, IP64 and LinkFree off-grid calling; sold through nubia's official online stores and CelcomDigi."
+  },
+  "2026-12-12-nubia-neo-5-gt-aquacore-preorder-my": {
+   "title": "nubia Neo 5 GT AquaCore Cooling Edition up for pre-order in Malaysia at RM1,699",
+   "summary": "The new Neo 5 GT variant adds a piezoelectric micropump liquid-cooling loop while keeping the fan; other specs match the standard model (Dimensity 7400, 12+256GB, 6,210mAh). nubia's official store lists an early-bird price of RM1,699 (RRP RM1,985), with pre-orders until 9 Jan 2027."
+  },
+  "2026-12-12-huawei-watch-gt-6-promo-my": {
+   "title": "HUAWEI WATCH GT 6 now from RM549 on the official store",
+   "summary": "HUAWEI Malaysia's store lists the WATCH GT 6 at RM549 (46mm) and RM599 (41mm), down from RM1,099 for both; no end date is given."
+  },
+  "2026-12-12-huawei-matepad-11-5-s-price-my": {
+   "title": "HUAWEI MatePad 11.5 S 2026 drops to RM1,599 on the official store",
+   "summary": "HUAWEI Malaysia's store now sells the MatePad 11.5 S 2026 PaperMatte Edition (12+256GB, keyboard included) for RM1,599, RM600 below its RM2,199 regular price; no end date is given."
+  },
+  "2026-12-12-iqoo-buds-air-price-my": {
+   "title": "iQOO Buds Air drops to RM69 on the vivo store",
+   "summary": "vivo Malaysia's E-Store now lists the iQOO Buds Air at RM69 (regular RM129), RM10 below the previous RM79; no end date is given."
+  },
+  "2026-12-11-huawei-pura-x-max-presale-my": {
+   "title": "HUAWEI Pura X Max launches globally; RM100 deposit pre-sale opens in Malaysia",
+   "summary": "The book-style Pura X Max foldable has launched globally with a 7.7-inch inner screen, a 5.4-inch cover screen and a 5,300mAh battery. HUAWEI Malaysia has opened an RM100-deposit pre-sale (until 6 Jan 2027); the price is not announced yet."
+  },
+  "2026-12-11-xiaomi-18-china-launch": {
+   "title": "Xiaomi 18 officially launches in China from CNY5,499",
+   "summary": "The Xiaomi 18 packs the Snapdragon 8 Elite Gen 6, a 6.4-inch LTPO screen and a 7,250mAh battery, with 200MP main and 200MP periscope cameras. It starts at CNY5,499 in China; no global launch has been announced."
   }
  }
 };

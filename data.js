@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-11T04:30:00+08:00",
+ "updated": "2026-12-12T12:31:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -15744,17 +15744,18 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 S 2026",
    "launch_my": "2026-04",
-   "price_myr": 2199,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-s-2026.png",
-   "price_note": "优惠已于 11 月 30 日结束，华为官网恢复 RM2,199",
+   "price_note": "华为官网降至 RM1,599（原价 RM2,199，省 RM600），未写截止日期",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2199,
-     "price_date": "2026-12-01",
+     "price_myr": 1599,
+     "price_date": "2026-12-12",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 2199
     }
    ],
    "specs": {
@@ -21104,10 +21105,10 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "Buds Air",
    "launch_my": null,
-   "price_myr": 79,
+   "price_myr": 69,
    "status": "在售",
    "image": "img/earbuds/iqoo-buds-air.png",
-   "price_note": "",
+   "price_note": "vivo 官网 E-Store 现价 RM69（原价 RM129），未写截止日期",
    "specs": {
     "driver": "12mm, 20 Hz-20000 Hz",
     "codecs": "AAC/SBC",
@@ -21132,7 +21133,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 129,
-   "price_date": "2026-11-26"
+   "price_date": "2026-12-12"
   },
   {
    "id": "iqoo-buds-pro",
@@ -24881,29 +24882,31 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 1099,
+   "price_myr": 549,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "41mm 限时价已于 12 月 10 日结束，官网 41mm / 46mm 均为 RM1,099（41mm 棕色复合皮表带目前缺货）",
+   "price_note": "华为官网限时价：46mm RM549、41mm RM599（原价均 RM1,099），未写截止日期",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 1099,
-     "price_date": "2026-12-11",
+     "price_myr": 599,
+     "price_date": "2026-12-12",
      "specs": {
       "case_mm": 41
-     }
+     },
+     "price_old": 1099
     },
     {
      "label": "46mm",
-     "price_myr": 1099,
-     "price_date": "2026-12-08",
+     "price_myr": 549,
+     "price_date": "2026-12-12",
      "specs": {
       "case_mm": 46,
       "display_size_in": 1.47,
       "display_type": "AMOLED, 466 × 466, PPI 317",
       "battery_days": 21
-     }
+     },
+     "price_old": 1099
     }
    ],
    "specs": {
@@ -27842,9 +27845,205 @@ window.RADAR_DATA = {
     "https://consumer.huawei.com/my/wearables/watch-d3/",
     "https://consumer.huawei.com/my/wearables/watch-d3/specs/"
    ]
+  },
+  {
+   "id": "huawei-pura-x-max",
+   "category": "phone",
+   "brand": "Huawei",
+   "model": "Pura X Max",
+   "launch_my": "2026-12",
+   "price_myr": null,
+   "status": "预购",
+   "image": "img/phone/huawei-pura-x-max.png",
+   "price_note": "华为大马官网 12 月 10 日开放预售：订金 RM100（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款，预计 1 月 9 日前发货；马来西亚售价尚未公布",
+   "variants": [
+    {
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-12-12"
+    },
+    {
+     "label": "12+512GB",
+     "ram_gb": 12,
+     "storage_gb": 512,
+     "price_myr": null,
+     "price_date": "2026-12-12"
+    }
+   ],
+   "specs": {
+    "display_size_in": 7.7,
+    "display_type": "LTPO OLED",
+    "resolution": "2584×1828",
+    "refresh_hz": 120,
+    "chipset": "Kirin 9030 Pro",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "main_cam_mp": 50,
+    "ultrawide_mp": 12.5,
+    "tele_mp": 50,
+    "front_mp": 8,
+    "zoom_x": 3.5,
+    "battery_mah": 5300,
+    "wired_w": 66,
+    "wireless_w": 50,
+    "weight_g": 229,
+    "thickness_mm": null,
+    "ip": "IP58/IP59",
+    "os": "EMUI 16",
+    "cover_size_in": 5.4,
+    "cover_type": "LTPO OLED · 1848×1264",
+    "thickness_folded_mm": 11.2,
+    "thickness_unfolded_mm": 5.2,
+    "thickness_note": "折叠厚度不含镜头模组",
+    "dimming": "PWM 1440Hz",
+    "cooling": null,
+    "speakers": "立体声双扬声器",
+    "certs": null
+   },
+   "features": [
+    "1440Hz PWM 调光",
+    "50W 无线快充",
+    "RYYB 可变光圈主摄（F1.4–F4.0）",
+    "3.5 倍光学变焦",
+    "红枫原色摄像头",
+    "内外屏均为 120Hz LTPO",
+    "NFC"
+   ],
+   "ai_features": [
+    "AI 姿势建议 (AI Pose Ideas)",
+    "AI 构图 (AI Composition)",
+    "AI 动态照片 (AI Moving Picture)"
+   ],
+   "sources": [
+    "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
+    "https://consumer.huawei.com/my/offer/phones/pura-x-max-buy/",
+    "https://www.lowyat.net/2026/411396/huawei-pura-x-max-gets-global-launch/"
+   ]
+  },
+  {
+   "id": "nubia-neo-5-gt-aquacore-cooling-edition",
+   "category": "phone",
+   "brand": "nubia",
+   "model": "Neo 5 GT 5G AquaCore Cooling Edition",
+   "launch_my": "2026-12-11",
+   "price_myr": 1699,
+   "status": "预购",
+   "image": "img/phone/nubia-neo-5-gt-aquacore-cooling-edition.png",
+   "price_note": "nubia 官网商店早鸟预购价 RM1,699（建议零售价 RM1,985），预购期 12 月 11 日–2027 年 1 月 9 日，约 30 个工作日发货；另送 nubia 无线耳机（送完即止）",
+   "variants": [
+    {
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": 1699,
+     "price_old": 1985,
+     "price_date": "2026-12-12",
+     "promo_until": "2027-01-09"
+    }
+   ],
+   "specs": {
+    "display_size_in": 6.8,
+    "display_type": "AMOLED",
+    "resolution": null,
+    "refresh_hz": 144,
+    "brightness_nits": 4500,
+    "chipset": "Dimensity 7400",
+    "ram_gb": 12,
+    "storage_gb": 256,
+    "main_cam_mp": 50,
+    "ultrawide_mp": null,
+    "tele_mp": null,
+    "zoom_x": null,
+    "front_mp": 16,
+    "battery_mah": 6210,
+    "wired_w": 80,
+    "wireless_w": null,
+    "weight_g": null,
+    "thickness_mm": null,
+    "ip": "IP64",
+    "os": null,
+    "update_years": 5,
+    "dimming": null,
+    "cooling": "AquaCore 液冷（压电微泵）+ 内置散热风扇 + VC 均热板",
+    "speakers": null,
+    "certs": null
+   },
+   "features": [
+    "AquaCore 液冷 + 风冷双主动散热",
+    "背壳透明设计可见冷却液",
+    "550Hz 游戏肩键（延迟低于 5.5ms）",
+    "旁路充电",
+    "风道为 IP54"
+   ],
+   "ai_features": [
+    "AI 游戏助手 Demi 2.0 (AI Copilot Demi 2.0)"
+   ],
+   "sources": [
+    "https://mys.nubia.com/products/nubia-neo-5-gt-cooling-edition",
+    "https://www.lowyat.net/2026/411454/nubia-neo-5-gt-5g-aquacore-cooling/"
+   ]
   }
  ],
  "news": [
+  {
+   "id": "2026-12-12-nubia-neo-5-gt-aquacore-preorder-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-12",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411454/nubia-neo-5-gt-5g-aquacore-cooling/",
+   "title": "nubia Neo 5 GT AquaCore 液冷版大马开放预购，官网早鸟价 RM1,699",
+   "summary": "Neo 5 GT 新增液冷版，加入压电微泵液冷并保留风扇，规格与标准版相同（Dimensity 7400、12+256GB、6,210mAh）。nubia 官网商店早鸟价 RM1,699（建议零售价 RM1,985），预购至 2027 年 1 月 9 日。",
+   "device_ids": [
+    "nubia-neo-5-gt-aquacore-cooling-edition",
+    "nubia-neo-5-gt"
+   ]
+  },
+  {
+   "id": "2026-12-12-huawei-watch-gt-6-promo-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "优惠",
+   "date": "2026-12-12",
+   "source": "HUAWEI Store Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/watch-gt6-buy/",
+   "title": "华为 WATCH GT 6 官网限时价 RM549 起",
+   "summary": "华为大马官网把 WATCH GT 6 46mm 标为 RM549、41mm 标为 RM599，原价均为 RM1,099；未写截止日期。",
+   "device_ids": [
+    "huawei-watch-gt-6"
+   ]
+  },
+  {
+   "id": "2026-12-12-huawei-matepad-11-5-s-price-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-12",
+   "source": "HUAWEI Store Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/tablets/matepad-11-5-s-2026-buy/",
+   "title": "华为 MatePad 11.5 S 2026 官网降至 RM1,599",
+   "summary": "华为大马官网的 MatePad 11.5 S 2026 柔光版（12+256GB，附键盘）现价 RM1,599，比原价 RM2,199 便宜 RM600；未写截止日期。",
+   "device_ids": [
+    "huawei-matepad-11-5-s-2026"
+   ]
+  },
+  {
+   "id": "2026-12-12-iqoo-buds-air-price-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-12-12",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/products/accessories",
+   "title": "iQOO Buds Air 官网降至 RM69",
+   "summary": "vivo 大马官网 E-Store 的 iQOO Buds Air 现价 RM69（原价 RM129），比之前的 RM79 再便宜 RM10；未写截止日期。",
+   "device_ids": [
+    "iqoo-buds-air"
+   ]
+  },
   {
    "id": "2026-12-11-vivo-x500-pro-rm5099-my",
    "region": "MY",
@@ -27893,6 +28092,32 @@ window.RADAR_DATA = {
     "huawei-watch-gt-6",
     "huawei-watch-gt6-pro"
    ]
+  },
+  {
+   "id": "2026-12-11-huawei-pura-x-max-presale-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-11",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411396/huawei-pura-x-max-gets-global-launch/",
+   "title": "华为 Pura X Max 全球发布，大马官网开放 RM100 订金预售",
+   "summary": "书本式折叠屏 Pura X Max 已全球发布，7.7 英寸内屏、5.4 英寸外屏、5,300mAh 电池。华为大马官网已开放 RM100 订金预售（至 2027 年 1 月 6 日），售价尚未公布。",
+   "device_ids": [
+    "huawei-pura-x-max"
+   ]
+  },
+  {
+   "id": "2026-12-11-xiaomi-18-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-11",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411373/xiaomi-18-officially-launches-in-china/",
+   "title": "小米 18 在中国正式发布，人民币 5,499 元起",
+   "summary": "小米 18 搭载骁龙 8 Elite Gen 6、6.4 英寸 LTPO 屏和 7,250mAh 电池，配 2 亿像素主摄与 2 亿像素潜望长焦。中国售价人民币 5,499 元起，国际版尚未公布。",
+   "device_ids": []
   },
   {
    "id": "2026-12-10-oppo-find-x10-rebate-my",
