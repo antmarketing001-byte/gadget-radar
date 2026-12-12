@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-12T12:31:00+08:00",
+ "updated": "2026-12-13T04:24:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -766,7 +766,7 @@ window.RADAR_DATA = {
     "weight_g": null,
     "thickness_mm": null,
     "ip": "IP68 · IP69",
-    "os": null,
+    "os": "OriginOS 7",
     "update_years": null,
     "dimming": "DC 调光",
     "cooling": "VC 均热板",
@@ -867,7 +867,7 @@ window.RADAR_DATA = {
     "weight_g": 206,
     "thickness_mm": 7.99,
     "ip": null,
-    "os": null,
+    "os": "OriginOS 7",
     "update_years": null,
     "dimming": null,
     "cooling": "VC 均热板",
@@ -5722,16 +5722,16 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11 5G",
    "launch_my": "2026-05",
-   "price_myr": 1979,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网 E-Store：8+256GB 现价 RM1,979（原价 RM1,999）；12+256GB RM2,199",
+   "price_note": "vivo 官网 E-Store：8+256GB 降至 RM1,599（划线价 RM1,999）；12+256GB RM2,199；未注明截止日期",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1979,
+     "price_myr": 1599,
      "price_old": 1999,
-     "price_date": "2026-12-03",
+     "price_date": "2026-12-13",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -5803,24 +5803,24 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11x 5G",
    "launch_my": "2026-05",
-   "price_myr": 1299,
+   "price_myr": 1199,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网：8+128GB RM1,399（原价 RM1,499）、8+256GB RM1,299（划线价 RM1,599），截止日期未公布",
+   "price_note": "vivo 官网 E-Store：8+128GB 降至 RM1,199（划线价 RM1,499）、8+256GB RM1,399（划线价 RM1,599）；未注明截止日期",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1399,
+     "price_myr": 1199,
      "price_old": 1499,
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-13",
      "ram_gb": 8,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 1299,
+     "price_myr": 1399,
      "price_old": 1599,
-     "price_date": "2026-11-28",
+     "price_date": "2026-12-13",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -14273,16 +14273,16 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X Fold5",
    "launch_my": null,
-   "price_myr": 5999,
+   "price_myr": 4999,
    "status": "在售",
    "image": "img/phone/vivo-x-fold5.png",
-   "price_note": "",
+   "price_note": "vivo 官网 E-Store：16+512GB 降至 RM4,999（划线价 RM6,999）；未注明截止日期",
    "variants": [
     {
      "label": "16+512GB",
-     "price_myr": 5999,
+     "price_myr": 4999,
      "price_old": 6999,
-     "price_date": "2026-08-10",
+     "price_date": "2026-12-13",
      "ram_gb": 16,
      "storage_gb": 512
     }
@@ -24882,15 +24882,15 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 549,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "华为官网限时价：46mm RM549、41mm RM599（原价均 RM1,099），未写截止日期",
+   "price_note": "华为官网限时价：41mm 黑色氟橡胶表带 RM499（棕色复合皮表带 RM599）、46mm RM549（原价均 RM1,099），未写截止日期",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 599,
-     "price_date": "2026-12-12",
+     "price_myr": 499,
+     "price_date": "2026-12-13",
      "specs": {
       "case_mm": 41
      },
@@ -27987,6 +27987,49 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-13-iqoo-z11-z11x-price-cut-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-13",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2638",
+   "title": "iQOO Z11 与 Z11x 官网降价，Z11x 8+128GB 只要 RM1,199",
+   "summary": "vivo 大马官网 E-Store 把 iQOO Z11（8+256GB）降至 RM1,599（划线价 RM1,999），Z11x 8+128GB 降至 RM1,199、8+256GB 标 RM1,399；未注明截止日期。",
+   "device_ids": [
+    "iqoo-z11-5g",
+    "iqoo-z11x-5g"
+   ]
+  },
+  {
+   "id": "2026-12-13-vivo-x-fold5-rm4999-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-13",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2536",
+   "title": "vivo X Fold5 官网降至 RM4,999",
+   "summary": "vivo 大马官网 E-Store 把 X Fold5（16+512GB）标为 RM4,999，划线价 RM6,999，比之前的 RM5,999 再便宜 RM1,000；未注明截止日期。",
+   "device_ids": [
+    "vivo-x-fold5"
+   ]
+  },
+  {
+   "id": "2026-12-13-huawei-watch-gt-6-41mm-rm499-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-13",
+   "source": "HUAWEI Malaysia Store",
+   "url": "https://consumer.huawei.com/my/wearables/watch-gt6/buy/",
+   "title": "华为 WATCH GT 6 41mm 官网低至 RM499",
+   "summary": "华为大马官网把 WATCH GT 6 41mm 黑色氟橡胶表带版标为 RM499（棕色复合皮表带 RM599），46mm 仍是 RM549，原价均 RM1,099；未写截止日期。",
+   "device_ids": [
+    "huawei-watch-gt-6"
+   ]
+  },
   {
    "id": "2026-12-12-nubia-neo-5-gt-aquacore-preorder-my",
    "region": "MY",

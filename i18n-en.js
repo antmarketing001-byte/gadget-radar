@@ -1833,7 +1833,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: 8+256GB now RM1,979 (regular RM1,999); 12+256GB RM2,199"
+   "price_note": "vivo E-Store: 8+256GB cut to RM1,599 (struck-through RM1,999); 12+256GB RM2,199; no end date shown"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -1864,7 +1864,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 8+128GB RM1,399 (regular RM1,499), 8+256GB RM1,299 (struck-through RM1,599); end date not announced"
+   "price_note": "vivo E-Store: 8+128GB cut to RM1,199 (struck-through RM1,499), 8+256GB RM1,399 (struck-through RM1,599); no end date shown"
   },
   "oppo-a6c": {
    "features": [
@@ -4704,7 +4704,8 @@ window.RADAR_EN = {
    "specs": {
     "thickness_note": "Some colours 9.7 / 4.55 mm, 226 g",
     "certs": "TÜV Rheinland Full Care Display"
-   }
+   },
+   "price_note": "vivo E-Store: 16+512GB cut to RM4,999 (struck-through RM6,999); no end date shown"
   },
   "vivo-x200-pro": {
    "features": [
@@ -8330,7 +8331,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store limited-time price: 46mm RM549, 41mm RM599 (both regularly RM1,099); no end date shown"
+   "price_note": "HUAWEI Store limited-time price: 41mm Black Fluoroelastomer strap RM499 (Brown composite leather RM599), 46mm RM549 (all regularly RM1,099); no end date shown"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -10490,6 +10491,18 @@ window.RADAR_EN = {
   "2026-12-11-xiaomi-18-china-launch": {
    "title": "Xiaomi 18 officially launches in China from CNY5,499",
    "summary": "The Xiaomi 18 packs the Snapdragon 8 Elite Gen 6, a 6.4-inch LTPO screen and a 7,250mAh battery, with 200MP main and 200MP periscope cameras. It starts at CNY5,499 in China; no global launch has been announced."
+  },
+  "2026-12-13-iqoo-z11-z11x-price-cut-my": {
+   "title": "iQOO Z11 and Z11x cut on the official store: Z11x 8+128GB now RM1,199",
+   "summary": "vivo Malaysia's E-Store has cut the iQOO Z11 (8+256GB) to RM1,599 (struck-through RM1,999); the Z11x 8+128GB is now RM1,199 and the 8+256GB RM1,399. No end date is given."
+  },
+  "2026-12-13-vivo-x-fold5-rm4999-my": {
+   "title": "vivo X Fold5 drops to RM4,999 on the official store",
+   "summary": "vivo Malaysia's E-Store lists the X Fold5 (16+512GB) at RM4,999, struck-through RM6,999 - RM1,000 below the earlier RM5,999. No end date is given."
+  },
+  "2026-12-13-huawei-watch-gt-6-41mm-rm499-my": {
+   "title": "HUAWEI WATCH GT 6 41mm down to RM499 on the official store",
+   "summary": "HUAWEI Malaysia's store lists the WATCH GT 6 41mm with black fluoroelastomer strap at RM499 (brown composite leather RM599); the 46mm stays at RM549, all regularly RM1,099. No end date is shown."
   }
  }
 };
