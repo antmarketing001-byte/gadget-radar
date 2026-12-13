@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-13T04:24:00+08:00",
+ "updated": "2026-12-14T04:29:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -6644,23 +6644,22 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "Neo 5 GT",
    "launch_my": "2026-04",
-   "price_myr": 1999,
+   "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/nubia-neo-5-gt.png",
-   "price_note": "",
+   "price_note": "nubia 官网商店现价：RM1,799（12+256GB）/ RM1,999（12+512GB），目前缺货",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1999,
-     "price_old": 2199,
-     "price_date": "2026-11-02",
+     "price_myr": 1799,
+     "price_date": "2026-12-14",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2439,
-     "price_date": "2026-11-02",
+     "price_myr": 1999,
+     "price_date": "2026-12-14",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -9514,7 +9513,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-01",
    "price_myr": 849,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "variants": [
     {
      "label": "6+256GB",
@@ -10115,7 +10114,7 @@ window.RADAR_DATA = {
    "launch_my": "2025-11-13",
    "price_myr": 4399,
    "status": "在售",
-   "price_note": "16GB+512GB RM4,399（经 OPPO 马来西亚官网发售，充电器需另购）",
+   "price_note": "16GB+512GB RM4,399；OPPO 马来西亚官网商店显示已下架（12 月 14 日查），OnePlus 官网产品页仍在",
    "specs": {
     "display_size_in": 6.78,
     "display_type": "LTPO AMOLED",
@@ -10340,7 +10339,7 @@ window.RADAR_DATA = {
    "launch_my": "2025-10-29",
    "price_myr": 5099,
    "status": "在售",
-   "price_note": "16GB+512GB RM5,099",
+   "price_note": "16GB+512GB RM5,099；OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "specs": {
     "display_size_in": 6.78,
     "display_type": "AMOLED",
@@ -11982,16 +11981,16 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "nubia Neo 3 5G",
    "launch_my": null,
-   "price_myr": 999,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/phone/nubia-neo-3-5g.png",
-   "price_note": "",
+   "price_note": "nubia 官网商店现价 RM899（划线价 RM999），目前缺货",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 999,
-     "price_old": 1399,
-     "price_date": "2026-11-02",
+     "price_myr": 899,
+     "price_old": 999,
+     "price_date": "2026-12-14",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -12050,17 +12049,18 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "nubia Neo 3 GT",
    "launch_my": null,
-   "price_myr": 1499,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/nubia-neo-3-gt.png",
-   "price_note": "",
+   "price_note": "nubia 官网商店现价 RM1,099 起（划线价 RM1,199；部分颜色 RM1,199，划线价 RM1,399），目前缺货",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1499,
-     "price_date": "2026-10-12",
+     "price_myr": 1099,
+     "price_date": "2026-12-14",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1199
     }
    ],
    "specs": {
@@ -12106,16 +12106,16 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "nubia Neo 5 5G",
    "launch_my": null,
-   "price_myr": 1499,
+   "price_myr": 1199,
    "status": "在售",
    "image": "img/phone/nubia-neo-5-5g.png",
-   "price_note": "",
+   "price_note": "nubia 官网商店现价 RM1,199（划线价 RM1,299），目前缺货",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1499,
-     "price_old": 1589,
-     "price_date": "2026-11-02",
+     "price_myr": 1199,
+     "price_old": 1299,
+     "price_date": "2026-12-14",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -12169,23 +12169,22 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "nubia V80 Max",
    "launch_my": null,
-   "price_myr": 819,
+   "price_myr": 749,
    "status": "在售",
    "image": "img/phone/nubia-v80-max.png",
-   "price_note": "",
+   "price_note": "nubia 官网商店现价：RM749（8+128GB）/ RM999（8+256GB），目前缺货",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 819,
-     "price_date": "2026-11-05",
+     "price_myr": 749,
+     "price_date": "2026-12-14",
      "ram_gb": 8,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 899,
-     "price_old": 999,
-     "price_date": "2026-11-02",
+     "price_myr": 999,
+     "price_date": "2026-12-14",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -12406,7 +12405,7 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/oppo-reno14-pro-5g.png",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "variants": [
     {
      "label": "12+512GB",
@@ -12477,7 +12476,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 2599,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "variants": [
     {
      "label": "12+512GB",
@@ -12552,7 +12551,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 1799,
    "status": "在售",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "variants": [
     {
      "label": "12+256GB",
@@ -14201,16 +14200,15 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "V60 Lite 5G",
    "launch_my": null,
-   "price_myr": 1199,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/phone/vivo-v60-lite-5g.png",
-   "price_note": "",
+   "price_note": "vivo 官网商店恢复原价 RM1,499（8+256GB），目前缺货",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1199,
-     "price_old": 1499,
-     "price_date": "2026-09-28",
+     "price_myr": 1499,
+     "price_date": "2026-12-14",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -15747,7 +15745,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-s-2026.png",
-   "price_note": "华为官网降至 RM1,599（原价 RM2,199，省 RM600），未写截止日期",
+   "price_note": "华为官网限时价 RM1,599（原价 RM2,199），至 12 月 31 日",
    "variants": [
     {
      "label": "12+256GB",
@@ -15755,7 +15753,8 @@ window.RADAR_DATA = {
      "price_date": "2026-12-12",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_old": 2199
+     "price_old": 2199,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16973,7 +16972,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网：4+128GB 降至 RM899（原价 RM1,099，未标明截止日期）；8+128GB RM1,199（原价 RM1,299）限时价至 12 月 31 日",
+   "price_note": "华为官网限时价：4+128GB RM899（原价 RM1,099）至 12 月 14 日；8+128GB RM1,199（原价 RM1,299）至 12 月 31 日",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
@@ -16981,7 +16980,8 @@ window.RADAR_DATA = {
      "price_old": 1099,
      "price_date": "2026-12-10",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-14"
     },
     {
      "label": "8+128GB · Wi-Fi",
@@ -17510,7 +17510,7 @@ window.RADAR_DATA = {
    "price_myr": 2499,
    "status": "在售",
    "image": "img/tablet/oppo-pad-3-pro.png",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "variants": [
     {
      "label": "12+256GB",
@@ -21640,7 +21640,7 @@ window.RADAR_DATA = {
    "price_myr": 599,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-x3s.png",
-   "price_note": "",
+   "price_note": "OPPO 官网商店显示已下架（12 月 14 日查），官网产品介绍页仍在",
    "specs": {
     "driver": "Dual 动圈单元s with 强劲Dual DACs, 11mm + 6mm",
     "codecs": "Hi-Res Audio with LHDC 5.0, LHDC 5.0/AAC/SBC",
@@ -22352,9 +22352,9 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "INZONE Buds",
    "launch_my": null,
-   "price_myr": 899,
+   "price_myr": 699,
    "status": "在售",
-   "price_note": "",
+   "price_note": "Sony 大马官网现价 RM699（原价 RM899），未注明截止日期",
    "specs": {
     "weight_total_g": 63,
     "driver": "8.4mm",
@@ -22368,8 +22368,12 @@ window.RADAR_DATA = {
     "充电 10 分钟听 1 小时"
    ],
    "ai_features": [],
-   "sources": [],
-   "image": "img/earbuds/sony-inzone-buds.png"
+   "sources": [
+    "https://www.sony.com.my/gaming-gear/products/inzone-buds"
+   ],
+   "image": "img/earbuds/sony-inzone-buds.png",
+   "price_old": 899,
+   "price_date": "2026-12-14"
   },
   {
    "id": "sony-linkbuds-fit",
@@ -22458,7 +22462,7 @@ window.RADAR_DATA = {
    "price_myr": 399,
    "status": "在售",
    "image": "img/earbuds/sony-linkbuds-s.png",
-   "price_note": "",
+   "price_note": "Sony 大马官网现价 RM399（原价 RM929），未注明截止日期",
    "specs": {
     "weight_total_g": 44.6,
     "driver": "5mm",
@@ -22472,7 +22476,9 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 929,
+   "price_date": "2026-12-14"
   },
   {
    "id": "sony-wf-1000xm5",
@@ -23956,7 +23962,7 @@ window.RADAR_DATA = {
    "price_myr": 599,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网现价 RM599 起（划线价 RM799），截止日期未注明",
+   "price_note": "华为官网限时价 RM599 起（原价 RM799），至 12 月 14 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23985,7 +23991,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 799,
-   "price_date": "2026-12-11"
+   "price_date": "2026-12-11",
+   "promo_until": "2026-12-14"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -24248,7 +24255,7 @@ window.RADAR_DATA = {
    "price_myr": 139,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "华为官网现价 RM139（原价 RM189），截止日期未注明",
+   "price_note": "华为官网限时价 RM139（原价 RM189），至 12 月 14 日",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24274,7 +24281,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_date": "2026-12-11",
-   "price_old": 189
+   "price_old": 189,
+   "promo_until": "2026-12-14"
   },
   {
    "id": "huawei-band-11-pro",
@@ -24285,7 +24293,7 @@ window.RADAR_DATA = {
    "price_myr": 229,
    "status": "在售",
    "image": "img/watch/huawei-band-11-pro.png",
-   "price_note": "华为官网现价 RM229（原价 RM269），截止日期未注明",
+   "price_note": "华为官网限时价 RM229（原价 RM269），至 12 月 14 日",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24306,7 +24314,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_date": "2026-12-11",
-   "price_old": 269
+   "price_old": 269,
+   "promo_until": "2026-12-14"
   },
   {
    "id": "xiaomi-watch-5",
@@ -24775,7 +24784,7 @@ window.RADAR_DATA = {
    "price_myr": 449,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网现价 RM449（原价 RM599，非 NFC 版），截止日期未注明",
+   "price_note": "华为官网限时价 RM449（原价 RM599，非 NFC 版），至 12 月 14 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24802,7 +24811,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-11"
+   "price_date": "2026-12-11",
+   "promo_until": "2026-12-14"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24813,7 +24823,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网现价 RM499（原价 RM599，NFC 版），截止日期未注明",
+   "price_note": "华为官网限时价 RM499（原价 RM599，NFC 版），至 12 月 14 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24839,7 +24849,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-11"
+   "price_date": "2026-12-11",
+   "promo_until": "2026-12-14"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -24885,7 +24896,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "华为官网限时价：41mm 黑色氟橡胶表带 RM499（棕色复合皮表带 RM599）、46mm RM549（原价均 RM1,099），未写截止日期",
+   "price_note": "华为官网限时价至 12 月 31 日：41mm 黑色氟橡胶表带 RM499（原价 RM899）、棕色复合皮表带 RM599（原价 RM1,099）；46mm RM549（原价 RM1,099）",
    "variants": [
     {
      "label": "41mm",
@@ -24894,7 +24905,8 @@ window.RADAR_DATA = {
      "specs": {
       "case_mm": 41
      },
-     "price_old": 1099
+     "price_old": 899,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "46mm",
@@ -24906,7 +24918,8 @@ window.RADAR_DATA = {
       "display_type": "AMOLED, 466 × 466, PPI 317",
       "battery_days": 21
      },
-     "price_old": 1099
+     "price_old": 1099,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -27987,6 +28000,59 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-14-sony-inzone-buds-rm699-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-12-14",
+   "source": "Sony Malaysia",
+   "url": "https://www.sony.com.my/gaming-gear/products/inzone-buds",
+   "title": "Sony INZONE Buds 大马官网降至 RM699",
+   "summary": "Sony 大马官网把 INZONE Buds 游戏耳机（WF-G700N）标价降至 RM699，原价 RM899；未注明截止日期。",
+   "device_ids": [
+    "sony-inzone-buds"
+   ]
+  },
+  {
+   "id": "2026-12-14-nubia-store-price-adjust-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-14",
+   "source": "nubia Malaysia Store",
+   "url": "https://mys.nubia.com/",
+   "title": "nubia 大马官网商店多款 Neo 与 V80 Max 标价下调",
+   "summary": "nubia 大马官网商店现标：Neo 5 GT RM1,799 起、Neo 5 RM1,199、Neo 3 RM899、Neo 3 GT RM1,099 起、V80 Max RM749 起；这些机型目前都显示缺货。",
+   "device_ids": [
+    "nubia-neo-5-gt",
+    "nubia-neo-5-5g",
+    "nubia-neo-3-5g",
+    "nubia-neo-3-gt",
+    "nubia-v80-max"
+   ]
+  },
+  {
+   "id": "2026-12-14-oppo-store-removes-older-models-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-14",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/smartphones/",
+   "title": "OPPO 大马官网商店下架 Reno15、Find X9 Pro 等旧款",
+   "summary": "OPPO 大马官网商店的 Reno15、Reno15 F、Reno14 Pro、Find X9 Pro、A6x、Pad 3 Pro、Enco X3s 与 OnePlus 15 购买页显示“已下架”，各机型的官网介绍页仍在。",
+   "device_ids": [
+    "oppo-reno15-5g",
+    "oppo-reno15-f-5g",
+    "oppo-reno14-pro-5g",
+    "oppo-find-x9-pro",
+    "oppo-a6x",
+    "oppo-pad-3-pro",
+    "oppo-enco-x3s",
+    "oneplus-15"
+   ]
+  },
   {
    "id": "2026-12-13-iqoo-z11-z11x-price-cut-my",
    "region": "MY",

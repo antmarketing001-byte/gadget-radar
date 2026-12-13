@@ -2113,7 +2113,8 @@ window.RADAR_EN = {
    ],
    "ai_features": [
     "AI Gaming Coach"
-   ]
+   ],
+   "price_note": "nubia official store now RM1,799 (12+256GB) / RM1,999 (12+512GB); currently sold out"
   },
   "oneplus-15r": {
    "features": [
@@ -3097,7 +3098,8 @@ window.RADAR_EN = {
     "AI Perfect Shot",
     "AI Recompose",
     "AI Eraser 2.0"
-   ]
+   ],
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "poco-m8-5g": {
    "features": [
@@ -3266,7 +3268,7 @@ window.RADAR_EN = {
    }
   },
   "oneplus-15": {
-   "price_note": "16GB+512GB RM4,399 (sold via OPPO Malaysia's store; charger sold separately)",
+   "price_note": "16GB+512GB RM4,399; shown as removed from the OPPO Malaysia online store (checked 14 Dec); the OnePlus product page is still online",
    "features": [
     "Plus Key",
     "165Hz display",
@@ -3378,7 +3380,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star drop resistance"
-   }
+   },
+   "price_note": "16GB+512GB RM5,099; Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "iphone-17": {
    "price_note": "256GB RM4,299 (after the Sept 2026 price rise; launched at RM3,999)",
@@ -3897,7 +3900,8 @@ window.RADAR_EN = {
     "AI Sport Snapshot",
     "AI HDR",
     "AI Magic Editor"
-   ]
+   ],
+   "price_note": "nubia official store now RM899 (struck-through RM999); currently sold out"
   },
   "nubia-neo-3-gt": {
    "features": [
@@ -3919,7 +3923,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "nubia official store from RM1,099 (struck-through RM1,199; some colours RM1,199, struck-through RM1,399); currently sold out"
   },
   "nubia-neo-5-5g": {
    "features": [
@@ -3945,7 +3950,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "nubia official store now RM1,199 (struck-through RM1,299); currently sold out"
   },
   "nubia-v80-max": {
    "features": [
@@ -3956,7 +3962,8 @@ window.RADAR_EN = {
    "ai_features": [
     "nubia AI",
     "One-Swipe AI Memory"
-   ]
+   ],
+   "price_note": "nubia official store now RM749 (8+128GB) / RM999 (8+256GB); currently sold out"
   },
   "nubia-z70s-ultra-photographer-edition": {
    "features": [
@@ -4044,7 +4051,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber 5,300 mm² + graphite 18,755 mm²",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "oppo-reno15-5g": {
    "features": [
@@ -4078,7 +4086,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "oppo-reno15-f-5g": {
    "features": [
@@ -4110,7 +4119,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "oppo-reno15-pro-5g": {
    "features": [
@@ -4674,7 +4684,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance"
-   }
+   },
+   "price_note": "vivo E-Store back to the regular RM1,499 (8+256GB); currently out of stock"
   },
   "vivo-x-fold5": {
    "features": [
@@ -5166,7 +5177,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "TÜV Rheinland Flicker Free"
    },
-   "price_note": "HUAWEI Store now RM1,599 (regular RM2,199, save RM600); no end date shown"
+   "price_note": "HUAWEI Store limited-time price RM1,599 (regular RM2,199) until 31 Dec"
   },
   "huawei-matepad-mini-papermatte-edition": {
    "features": [
@@ -5523,7 +5534,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "HUAWEI Store: 4+128GB now RM899 (regular RM1,099, no end date shown); 8+128GB RM1,199 (regular RM1,299) limited-time price until 31 Dec"
+   "price_note": "Huawei store limited-time prices: 4+128GB RM899 (regular RM1,099) until 14 Dec; 8+128GB RM1,199 (regular RM1,299) until 31 Dec"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -5674,7 +5685,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Quad speakers"
-   }
+   },
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "oppo-pad-5-matte-display-edition": {
    "features": [
@@ -6986,7 +6998,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "Dual Dynamic Drivers with Powerful Dual DACs, 11mm + 6mm"
-   }
+   },
+   "price_note": "Shown as removed from the OPPO online store (checked 14 Dec); the product page is still on the official site"
   },
   "realme-buds-air6": {
    "features": [
@@ -7186,7 +7199,8 @@ window.RADAR_EN = {
   "sony-inzone-buds": {
    "features": [
     "10-min charge: 1 Hour"
-   ]
+   ],
+   "price_note": "Sony Malaysia now RM699 (regular RM899); no end date shown"
   },
   "sony-linkbuds-fit": {
    "features": [
@@ -7227,7 +7241,8 @@ window.RADAR_EN = {
    "features": [
     "Ambient Sound Mode Quick Attention DSEE",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "Sony Malaysia now RM399 (regular RM929); no end date shown"
   },
   "sony-wf-1000xm5": {
    "features": [
@@ -7884,7 +7899,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "Huawei store now from RM599 (struck-through RM799); no end date shown"
+   "price_note": "Huawei store limited-time price from RM599 (regular RM799) until 14 Dec"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -8033,7 +8048,7 @@ window.RADAR_EN = {
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
    ],
-   "price_note": "Huawei store now RM139 (regular RM189); no end date shown"
+   "price_note": "Huawei store limited-time price RM139 (regular RM189) until 14 Dec"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -8045,7 +8060,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Heart Rate"
    ],
-   "price_note": "Huawei store now RM229 (regular RM269); no end date shown"
+   "price_note": "Huawei store limited-time price RM229 (regular RM269) until 14 Dec"
   },
   "xiaomi-watch-5": {
    "features": [
@@ -8280,7 +8295,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store now RM449 (regular RM599, non-NFC); no end date shown"
+   "price_note": "Huawei store limited-time price RM449 (regular RM599, non-NFC version) until 14 Dec"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8297,7 +8312,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store now RM499 (regular RM599, NFC version); no end date shown"
+   "price_note": "Huawei store limited-time price RM499 (regular RM599, NFC version) until 14 Dec"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -8331,7 +8346,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store limited-time price: 41mm Black Fluoroelastomer strap RM499 (Brown composite leather RM599), 46mm RM549 (all regularly RM1,099); no end date shown"
+   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 41mm Black Fluoroelastomer strap RM499 (regular RM899), Brown composite leather RM599 (regular RM1,099); 46mm RM549 (regular RM1,099)"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -10503,6 +10518,18 @@ window.RADAR_EN = {
   "2026-12-13-huawei-watch-gt-6-41mm-rm499-my": {
    "title": "HUAWEI WATCH GT 6 41mm down to RM499 on the official store",
    "summary": "HUAWEI Malaysia's store lists the WATCH GT 6 41mm with black fluoroelastomer strap at RM499 (brown composite leather RM599); the 46mm stays at RM549, all regularly RM1,099. No end date is shown."
+  },
+  "2026-12-14-sony-inzone-buds-rm699-my": {
+   "title": "Sony INZONE Buds drop to RM699 on Sony Malaysia",
+   "summary": "Sony Malaysia's site now lists the INZONE Buds gaming earbuds (WF-G700N) at RM699, down from RM899. No end date is shown."
+  },
+  "2026-12-14-nubia-store-price-adjust-my": {
+   "title": "nubia Malaysia store lists lower prices for several Neo phones and the V80 Max",
+   "summary": "nubia's Malaysian online store now lists the Neo 5 GT from RM1,799, Neo 5 at RM1,199, Neo 3 at RM899, Neo 3 GT from RM1,099 and V80 Max from RM749; all of them currently show as sold out."
+  },
+  "2026-12-14-oppo-store-removes-older-models-my": {
+   "title": "OPPO Malaysia's online store removes the Reno15, Find X9 Pro and other older models",
+   "summary": "The buy pages for the Reno15, Reno15 F, Reno14 Pro, Find X9 Pro, A6x, Pad 3 Pro, Enco X3s and OnePlus 15 on OPPO Malaysia's online store now say the product has been removed; their product pages on the official site are still online."
   }
  }
 };
