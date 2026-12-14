@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-14T04:29:00+08:00",
+ "updated": "2026-12-15T04:25:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -14787,9 +14787,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Plus Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 3699,
+   "price_myr": 3999,
    "status": "在售",
-   "price_note": "Cyber Monday 结束，联想官网现价 RM3,699（标价 RM3,999，含翻盖键盘与 Tab Pen Pro 2）；截止日期未公布",
+   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM3,999（含翻盖键盘与 Tab Pen Pro 2），目前缺货",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro",
@@ -14824,8 +14824,7 @@ window.RADAR_DATA = {
     "https://www.lenovo.com/my/en/tablets/"
    ],
    "image": "img/tablet/yoga-tab-plus-gen2.png",
-   "price_old": 3999,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-15"
   },
   {
    "id": "legion-tab-gen5",
@@ -14833,9 +14832,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Legion Tab Gen 5 (8.8″)",
    "launch_my": "2026-11-03",
-   "price_myr": 3279,
+   "price_myr": 3399,
    "status": "在售",
-   "price_note": "Cyber Monday 结束，联想官网现价 RM3,279（标价 RM3,399，含保护套与贴膜）；截止日期未公布",
+   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM3,399（含保护套与贴膜），目前缺货",
    "specs": {
     "display_size_in": 8.8,
     "display_type": "IPS LCD",
@@ -14870,8 +14869,7 @@ window.RADAR_DATA = {
     "https://www.lenovo.com/my/en/tablets/"
    ],
    "image": "img/tablet/legion-tab-gen5.png",
-   "price_old": 3399,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-15"
   },
   {
    "id": "oppo-pad-mini",
@@ -16969,19 +16967,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad SE 11\"",
    "launch_my": null,
-   "price_myr": 899,
+   "price_myr": 949,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网限时价：4+128GB RM899（原价 RM1,099）至 12 月 14 日；8+128GB RM1,199（原价 RM1,299）至 12 月 31 日",
+   "price_note": "华为官网限时价：4+128GB RM949（原价 RM1,099）至 12 月 31 日；8+128GB 今天未在官网列出（此前 RM1,199，原价 RM1,299）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
-     "price_myr": 899,
+     "price_myr": 949,
      "price_old": 1099,
-     "price_date": "2026-12-10",
+     "price_date": "2026-12-15",
      "ram_gb": 4,
      "storage_gb": 128,
-     "promo_until": "2026-12-14"
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+128GB · Wi-Fi",
@@ -19439,10 +19437,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds SE 5 Max",
    "launch_my": "2026-11-03",
-   "price_myr": 144,
+   "price_myr": 189,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-5-max.png",
-   "price_note": "华为官网限时价 RM144（原价 RM249），至 12 月 14 日",
+   "price_note": "华为官网限时价 RM189（原价 RM249），至 12 月 31 日",
    "specs": {
     "driver": "10mm 动圈单元, 20 Hz - 20 kHz",
     "codecs": "LDAC, AAC, SBC, mSBC, Certified Hi-Res Audio Wireless",
@@ -19471,8 +19469,8 @@ window.RADAR_DATA = {
     "https://technave.com/gadget/HUAWEI-FreeBuds-SE-5-Max-Malaysia-Launch-Up-to-10-Hours-of-Battery-Life-and-Adaptive-ANC-priced-at-RM249-47800.html"
    ],
    "price_old": 249,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-headphone-1-pro",
@@ -20900,10 +20898,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds SE 4 ANC",
    "launch_my": null,
-   "price_myr": 159,
+   "price_myr": 109,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-4-anc.png",
-   "price_note": "华为官网优惠价 RM159，原价 RM249，至 12 月 14 日",
+   "price_note": "华为官网限时价 RM109（原价 RM249），至 12 月 31 日",
    "specs": {
     "driver": "10mm, 20-20KHz",
     "codecs": "AAC, SBC, mSBC",
@@ -20919,8 +20917,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 249,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-freeclip",
@@ -23405,10 +23403,10 @@ window.RADAR_DATA = {
    "brand": "Redmi",
    "model": "Watch 6 Lite",
    "launch_my": "2026-09",
-   "price_myr": 249,
+   "price_myr": 219,
    "status": "在售",
    "image": "img/watch/redmi-watch-6-lite.png",
-   "price_note": "官网现价 RM249（划线价 RM299）",
+   "price_note": "小米官网现价 RM219（划线价 RM299），未注明截止日期",
    "specs": {
     "display_size_in": 1.96,
     "display_type": "410 × 502, 332 PPI, AMOLED",
@@ -23435,7 +23433,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 299,
-   "price_date": "2026-12-02"
+   "price_date": "2026-12-15"
   },
   {
    "id": "xiaomi-smart-band-11-active",
@@ -23959,10 +23957,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 5",
    "launch_my": "2026-05",
-   "price_myr": 599,
+   "price_myr": 649,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网限时价 RM599 起（原价 RM799），至 12 月 14 日",
+   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23991,8 +23989,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 799,
-   "price_date": "2026-12-11",
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -24252,10 +24250,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11",
    "launch_my": "2026-03",
-   "price_myr": 139,
+   "price_myr": 189,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "华为官网限时价 RM139（原价 RM189），至 12 月 14 日",
+   "price_note": "华为官网 12 月 14 日限时价结束，聚合物表壳版恢复 RM189；铝合金表壳版限时 RM199（原价 RM219）至 12 月 31 日",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24280,9 +24278,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-11",
-   "price_old": 189,
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15"
   },
   {
    "id": "huawei-band-11-pro",
@@ -24290,10 +24286,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11 Pro",
    "launch_my": "2026-03",
-   "price_myr": 229,
+   "price_myr": 269,
    "status": "在售",
    "image": "img/watch/huawei-band-11-pro.png",
-   "price_note": "华为官网限时价 RM229（原价 RM269），至 12 月 14 日",
+   "price_note": "华为官网 12 月 14 日限时价结束，恢复 RM269",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24313,9 +24309,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-11",
-   "price_old": 269,
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15"
   },
   {
    "id": "xiaomi-watch-5",
@@ -24781,10 +24775,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4",
    "launch_my": null,
-   "price_myr": 449,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网限时价 RM449（原价 RM599，非 NFC 版），至 12 月 14 日",
+   "price_note": "华为官网限时价 RM499（原价 RM599，非 NFC 版），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24811,8 +24805,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-11",
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24820,10 +24814,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4 NFC",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 549,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网限时价 RM499（原价 RM599，NFC 版），至 12 月 14 日",
+   "price_note": "华为官网限时价 RM549（原价 RM599，NFC 版），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24849,8 +24843,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-11",
-   "promo_until": "2026-12-14"
+   "price_date": "2026-12-15",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -27119,17 +27113,17 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Watch S5 41mm",
    "launch_my": "2026-11",
-   "price_myr": 799,
+   "price_myr": 739,
    "status": "在售",
    "image": "img/watch/xiaomi-watch-s5-41mm.png",
-   "price_note": "mi.com 售价 RM799（标价 RM899）；陶瓷白 RM899（标价 RM999，暂缺货）；未见官方发布消息",
+   "price_note": "mi.com 现价 RM739（标价 RM899）；陶瓷白 RM839（标价 RM999），未注明截止日期；未见官方发布消息",
    "variants": [
     {
      "label": "41mm 不锈钢",
      "label_en": "41mm stainless steel",
-     "price_myr": 799,
+     "price_myr": 739,
      "price_old": 899,
-     "price_date": "2026-11-19",
+     "price_date": "2026-12-15",
      "specs": {
       "case_mm": 41
      }
@@ -27137,9 +27131,9 @@ window.RADAR_DATA = {
     {
      "label": "41mm 陶瓷白",
      "label_en": "41mm Ceramic White",
-     "price_myr": 899,
+     "price_myr": 839,
      "price_old": 999,
-     "price_date": "2026-11-19",
+     "price_date": "2026-12-15",
      "specs": {
       "case_mm": 41
      }
@@ -27189,11 +27183,11 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Xiaomi Clip",
    "launch_my": "2026-11",
-   "price_myr": 599,
+   "price_myr": 559,
    "price_old": 699,
    "status": "在售",
    "image": "img/earbuds/xiaomi-clip.png",
-   "price_note": "mi.com 售价 RM599（标价 RM699）；未见官方发布消息",
+   "price_note": "mi.com 售价 RM559（标价 RM699），未注明截止日期；未见官方发布消息",
    "specs": {
     "anc": null,
     "driver": null,
@@ -27215,7 +27209,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.mi.com/my/product/xiaomi-clip/specs/",
     "https://www.mi.com/my/event/xiaomi-new-smart-devices/"
-   ]
+   ],
+   "price_date": "2026-12-15"
   },
   {
    "id": "realme-watch-s5",
@@ -27551,10 +27546,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2659,
+   "price_myr": 2899,
    "status": "在售",
    "image": "img/tablet/lenovo-yoga-tab-gen2.png",
-   "price_note": "Cyber Monday 结束，联想官网现价 RM2,659（标价 RM2,899，含二合一键盘套装与 Tab Pen Pro 2）；截止日期未公布",
+   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,899（含二合一键盘套装与 Tab Pen Pro 2）",
    "specs": {
     "display_size_in": 11,
     "display_type": "PureSight Pro",
@@ -27589,8 +27584,7 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_old": 2899,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-15"
   },
   {
    "id": "lenovo-idea-tab-pro-gen2",
@@ -27598,10 +27592,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Idea Tab Pro Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 1949,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/tablet/lenovo-idea-tab-pro-gen2.png",
-   "price_note": "Cyber Monday 结束，联想官网现价 RM1,949（标价 RM2,299，入门套装，含二合一键盘与 Tab Pen Plus）；截止日期未公布",
+   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,299（入门套装，含二合一键盘与 Tab Pen Plus）",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro · Dolby Vision",
@@ -27641,8 +27635,7 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_old": 2299,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-15"
   },
   {
    "id": "lenovo-tab-plus-gen2",
@@ -27650,10 +27643,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Tab Plus Gen 2",
    "launch_my": "2026-06",
-   "price_myr": 1929,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/tablet/lenovo-tab-plus-gen2.png",
-   "price_note": "Cyber Monday 结束，联想官网现价 RM1,929（标价 RM2,299，附带肩带收纳包）；截止日期未公布",
+   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,299（附带肩带收纳包）",
    "specs": {
     "display_size_in": 12.1,
     "display_type": "LCD · Dolby Vision · HDR10",
@@ -27688,8 +27681,7 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_old": 2299,
-   "price_date": "2026-12-01"
+   "price_date": "2026-12-15"
   },
   {
    "id": "oppo-watch-5",
@@ -28000,6 +27992,61 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-15-huawei-year-end-wearables-price-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "优惠",
+   "date": "2026-12-15",
+   "source": "HUAWEI Malaysia Store",
+   "url": "https://consumer.huawei.com/my/offer/audios/freebuds-se-4-anc-buy/",
+   "title": "华为官网换上年终价：FreeBuds SE 4 ANC 只要 RM109",
+   "summary": "12 月 14 日的限时价结束后，华为大马官网换上新一轮至 12 月 31 日的价格：FreeBuds SE 4 ANC RM109、FreeBuds SE 5 Max RM189、WATCH FIT 4 RM499 起、WATCH FIT 5 RM649、MatePad SE 11 RM949；Band 11 与 Band 11 Pro 恢复原价 RM189 / RM269。",
+   "device_ids": [
+    "huawei-freebuds-se-4-anc",
+    "huawei-freebuds-se-5-max",
+    "huawei-watch-fit-4",
+    "huawei-watch-fit-4-nfc",
+    "huawei-watch-fit-5",
+    "huawei-matepad-se-11",
+    "huawei-band-11",
+    "huawei-band-11-pro"
+   ]
+  },
+  {
+   "id": "2026-12-15-xiaomi-wearables-price-cut-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-15",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-watch-s5-41mm/buy/",
+   "title": "小米官网穿戴降价：Watch S5 41mm RM739、Xiaomi Clip RM559",
+   "summary": "mi.com 大马官网下调多款穿戴价格：Xiaomi Watch S5 41mm 降至 RM739（陶瓷白 RM839），Xiaomi Clip 开放式耳机 RM559，REDMI Watch 6 Lite RM219；未注明截止日期。",
+   "device_ids": [
+    "xiaomi-watch-s5-41mm",
+    "xiaomi-clip",
+    "redmi-watch-6-lite"
+   ]
+  },
+  {
+   "id": "2026-12-15-lenovo-tablets-back-to-rrp-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-15",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想 12.12 优惠结束，平板官网恢复原价",
+   "summary": "联想大马官网的平板 12.12 优惠已结束：Tab Plus Gen 2 与 Idea Tab Pro Gen 2 回到 RM2,299，Yoga Tab Gen 2 RM2,899，Yoga Tab Plus Gen 2 RM3,999，Legion Tab Gen 5 RM3,399（后两款目前缺货）。",
+   "device_ids": [
+    "lenovo-tab-plus-gen2",
+    "lenovo-idea-tab-pro-gen2",
+    "lenovo-yoga-tab-gen2",
+    "yoga-tab-plus-gen2",
+    "legion-tab-gen5"
+   ]
+  },
   {
    "id": "2026-12-14-sony-inzone-buds-rm699-my",
    "region": "MY",

@@ -4878,7 +4878,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "Cyber Monday over; Lenovo.com price RM3,699 (list RM3,999, with clamshell keyboard and Tab Pen Pro 2); end date not announced",
+   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM3,999 (with clamshell keyboard and Tab Pen Pro 2); currently sold out",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -4889,7 +4889,7 @@ window.RADAR_EN = {
    }
   },
   "legion-tab-gen5": {
-   "price_note": "Cyber Monday over; Lenovo.com price RM3,279 (list RM3,399, with folio case and film); end date not announced",
+   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM3,399 (with folio case and film); currently sold out",
    "ai_features": [
     "Lenovo AI Engine+: game audio boost, call noise reduction, scene-based touch tuning"
    ],
@@ -5534,7 +5534,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Huawei store limited-time prices: 4+128GB RM899 (regular RM1,099) until 14 Dec; 8+128GB RM1,199 (regular RM1,299) until 31 Dec"
+   "price_note": "Huawei store limited-time prices: 4+128GB RM949 (regular RM1,099) until 31 Dec; 8+128GB not listed on the store today (previously RM1,199, regular RM1,299)"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -6187,7 +6187,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10mm Dynamic Driver Unit, 20 Hz - 20 kHz"
    },
-   "price_note": "HUAWEI Store limited-time price RM144 (regular RM249) until 14 Dec"
+   "price_note": "Huawei store limited-time price RM189 (regular RM249) until 31 Dec"
   },
   "nothing-headphone-1-pro": {
    "features": [
@@ -6793,7 +6793,7 @@ window.RADAR_EN = {
    "features": [
     "10-min charge: 4 Hour"
    ],
-   "price_note": "HUAWEI Store promo price RM159, regular price RM249 until 14 Dec"
+   "price_note": "Huawei store limited-time price RM109 (regular RM249) until 31 Dec"
   },
   "huawei-freeclip": {
    "features": [
@@ -7624,7 +7624,7 @@ window.RADAR_EN = {
     "gps": "GPS | Galileo | Glonass | BeiDou | QZSS, Built-in GNSS",
     "health_sensors": "Heart rate sensor, Accelerometer, Gyroscope, Ambient light sensor"
    },
-   "price_note": "Official store now RM249 (struck-through RM299)"
+   "price_note": "Xiaomi store now RM219 (struck-through RM299); no end date shown"
   },
   "xiaomi-smart-band-11-active": {
    "features": [
@@ -7899,7 +7899,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "Huawei store limited-time price from RM599 (regular RM799) until 14 Dec"
+   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 31 Dec"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -8048,7 +8048,7 @@ window.RADAR_EN = {
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
    ],
-   "price_note": "Huawei store limited-time price RM139 (regular RM189) until 14 Dec"
+   "price_note": "Huawei store limited-time price ended on 14 Dec; polymer-case version back to RM189; aluminium-case version RM199 (regular RM219) until 31 Dec"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -8060,7 +8060,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Heart Rate"
    ],
-   "price_note": "Huawei store limited-time price RM229 (regular RM269) until 14 Dec"
+   "price_note": "Huawei store limited-time price ended on 14 Dec; back to RM269"
   },
   "xiaomi-watch-5": {
    "features": [
@@ -8295,7 +8295,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM449 (regular RM599, non-NFC version) until 14 Dec"
+   "price_note": "Huawei store limited-time price RM499 (regular RM599, non-NFC version) until 31 Dec"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8312,7 +8312,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM499 (regular RM599, NFC version) until 14 Dec"
+   "price_note": "Huawei store limited-time price RM549 (regular RM599, NFC version) until 31 Dec"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -9332,7 +9332,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-watch-s5-41mm": {
-   "price_note": "RM799 on mi.com (list price RM899); Ceramic White RM899 (list RM999, out of stock); no official announcement seen",
+   "price_note": "RM739 on mi.com (list price RM899); Ceramic White RM839 (list RM999); no end date shown; no official announcement seen",
    "features": [
     "Stainless steel body with floating lugs",
     "NFC payments (Xiaomi Pay / Google Wallet)",
@@ -9355,7 +9355,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-clip": {
-   "price_note": "RM599 on mi.com (list price RM699); no official announcement seen",
+   "price_note": "RM559 on mi.com (list price RM699), no end date shown; no official announcement seen",
    "features": [
     "Open-ear clip-on design",
     "20Hz–48kHz frequency response",
@@ -9432,7 +9432,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-yoga-tab-gen2": {
-   "price_note": "Cyber Monday over; Lenovo.com price RM2,659 (list RM2,899, with 2-in-1 keyboard pack and Tab Pen Pro 2); end date not announced",
+   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,899 (with 2-in-1 keyboard pack and Tab Pen Pro 2)",
    "features": [
     "Detachable 2-in-1 keyboard",
     "microSD up to 2TB",
@@ -9443,7 +9443,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-idea-tab-pro-gen2": {
-   "price_note": "Cyber Monday over; Lenovo.com price RM1,949 (list RM2,299, base bundle with 2-in-1 keyboard pack and Tab Pen Plus); end date not announced",
+   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,299 (starter bundle with 2-in-1 keyboard and Tab Pen Plus)",
    "features": [
     "Optional matte anti-glare display",
     "Smart Key on the keyboard",
@@ -9460,7 +9460,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-tab-plus-gen2": {
-   "price_note": "Cyber Monday over; Lenovo.com price RM1,929 (list RM2,299, with sleeve); end date not announced",
+   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,299 (with sleeve)",
    "features": [
     "360° rotating kickstand",
     "Bluetooth speaker mode",
@@ -10530,6 +10530,18 @@ window.RADAR_EN = {
   "2026-12-14-oppo-store-removes-older-models-my": {
    "title": "OPPO Malaysia's online store removes the Reno15, Find X9 Pro and other older models",
    "summary": "The buy pages for the Reno15, Reno15 F, Reno14 Pro, Find X9 Pro, A6x, Pad 3 Pro, Enco X3s and OnePlus 15 on OPPO Malaysia's online store now say the product has been removed; their product pages on the official site are still online."
+  },
+  "2026-12-15-huawei-year-end-wearables-price-my": {
+   "title": "Huawei store switches to year-end prices: FreeBuds SE 4 ANC now RM109",
+   "summary": "After the limited-time prices that ended on 14 Dec, HUAWEI Malaysia's online store now lists a new set of prices until 31 Dec: FreeBuds SE 4 ANC RM109, FreeBuds SE 5 Max RM189, WATCH FIT 4 from RM499, WATCH FIT 5 RM649 and MatePad SE 11 RM949. Band 11 and Band 11 Pro are back to their regular RM189 / RM269."
+  },
+  "2026-12-15-xiaomi-wearables-price-cut-my": {
+   "title": "Xiaomi cuts wearable prices: Watch S5 41mm RM739, Xiaomi Clip RM559",
+   "summary": "Xiaomi Malaysia's online store has lowered several wearables: the Xiaomi Watch S5 41mm is now RM739 (Ceramic White RM839), the Xiaomi Clip open earbuds RM559 and the REDMI Watch 6 Lite RM219. No end date is shown."
+  },
+  "2026-12-15-lenovo-tablets-back-to-rrp-my": {
+   "title": "Lenovo's 12.12 tablet deals end; prices back to list",
+   "summary": "Lenovo Malaysia's 12.12 tablet deals have ended: the Tab Plus Gen 2 and Idea Tab Pro Gen 2 are back to RM2,299, the Yoga Tab Gen 2 to RM2,899, the Yoga Tab Plus Gen 2 to RM3,999 and the Legion Tab Gen 5 to RM3,399 (the last two are currently sold out)."
   }
  }
 };
