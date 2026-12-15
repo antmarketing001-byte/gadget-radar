@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-15T04:25:00+08:00",
+ "updated": "2026-12-16T04:22:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -511,16 +511,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "POCO X8s",
    "launch_my": "2026-11-10",
-   "price_myr": 1499,
+   "price_myr": 1599,
    "status": "在售",
-   "price_note": "官网现价 RM1,499（8+256GB，划线价 RM1,699）/ RM1,799（12+512GB），未标明截止日期",
+   "price_note": "mi.com 官网现价 RM1,599（8+256GB，划线价 RM1,699） / RM1,799（12+512GB，划线价 RM1,899）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_myr": 1499,
-     "price_date": "2026-12-02",
+     "price_myr": 1599,
+     "price_date": "2026-12-16",
      "price_old": 1699
     },
     {
@@ -1120,7 +1120,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-10",
    "price_myr": 6699,
    "status": "在售",
-   "price_note": "OPPO 官网 12.12 Mega Sale 回扣 RM300 至 12 月 15 日：RM6,699，之后恢复 RM6,999",
+   "price_note": "OPPO 官网现价 RM6,699（16+512GB，划线价 RM6,999）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "16+512GB",
@@ -1128,8 +1128,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-10",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_old": 6999,
-     "promo_until": "2026-12-15"
+     "price_old": 6999
     }
    ],
    "specs": {
@@ -1190,24 +1189,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C95 Pro",
    "launch_my": "2026-10",
-   "price_myr": 799,
+   "price_myr": 829,
    "status": "在售",
    "image": "img/phone/poco-c95-pro.png",
-   "price_note": "官网现价 RM799（6+128GB）/ RM979（8+256GB），划线价 RM999 / RM1,199，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM829（6+128GB，划线价 RM999） / RM999（8+256GB，划线价 RM1,199）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 799,
+     "price_myr": 829,
      "price_old": 999,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 979,
+     "price_myr": 999,
      "price_old": 1199,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -1952,7 +1951,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-09",
    "price_myr": 999,
    "status": "在售",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM999，之后恢复 RM1,099",
+   "price_note": "OPPO 官网现价 RM999（4+128GB，划线价 RM1,099）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "4+128GB",
@@ -1960,8 +1959,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 4,
      "storage_gb": 128,
-     "price_old": 1099,
-     "promo_until": "2026-12-15"
+     "price_old": 1099
     }
    ],
    "specs": {
@@ -2018,7 +2016,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/phone/oppo-a7-pro-5g.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM1,599 / RM1,799，之后恢复 RM1,699（6+256GB）/ RM1,899（8+256GB）",
+   "price_note": "OPPO 官网现价 RM1,599（6+256GB，划线价 RM1,699） / RM1,799（8+256GB，划线价 RM1,899）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "6+256GB",
@@ -2026,8 +2024,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 6,
      "storage_gb": 256,
-     "price_old": 1699,
-     "promo_until": "2026-12-15"
+     "price_old": 1699
     },
     {
      "label": "8+256GB",
@@ -2035,8 +2032,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1899,
-     "promo_until": "2026-12-15"
+     "price_old": 1899
     }
    ],
    "specs": {
@@ -2104,7 +2100,7 @@ window.RADAR_DATA = {
    "price_myr": 2299,
    "status": "在售",
    "image": "img/phone/oppo-a7-pro-max-5g.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM2,299，之后恢复 RM2,499",
+   "price_note": "OPPO 官网现价 RM2,299（8+256GB，划线价 RM2,499）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "8+256GB",
@@ -2112,8 +2108,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 2499,
-     "promo_until": "2026-12-15"
+     "price_old": 2499
     }
    ],
    "specs": {
@@ -2176,23 +2171,23 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Pro",
    "launch_my": "2026-09",
-   "price_myr": 2699,
+   "price_myr": 2899,
    "status": "在售",
    "image": "img/phone/poco-f9-pro.png",
-   "price_note": "官网现价 RM2,699（12+256GB）/ RM2,999（12+512GB），划线价 RM3,299 / RM3,499，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,899（12+256GB，划线价 RM3,299） / RM3,299（12+512GB，划线价 RM3,499）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2699,
-     "price_date": "2026-12-02",
+     "price_myr": 2899,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3299
     },
     {
      "label": "12+512GB",
-     "price_myr": 2999,
-     "price_date": "2026-12-02",
+     "price_myr": 3299,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 3499
@@ -2248,31 +2243,31 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Ultra",
    "launch_my": "2026-09",
-   "price_myr": 3399,
+   "price_myr": 3599,
    "status": "在售",
    "image": "img/phone/poco-f9-ultra.png",
-   "price_note": "官网现价 RM3,399 / RM3,899 / RM4,599（12+256GB / 16+512GB / 16+1TB），划线价 RM3,799 / RM4,299 / RM5,099，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM3,599（12+256GB，划线价 RM3,799） / RM3,999（16+512GB，划线价 RM4,299） / RM4,799（16+1TB，划线价 RM5,099）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3399,
-     "price_date": "2026-12-02",
+     "price_myr": 3599,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3799
     },
     {
      "label": "16+512GB",
-     "price_myr": 3899,
-     "price_date": "2026-12-02",
+     "price_myr": 3999,
+     "price_date": "2026-12-16",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 4299
     },
     {
      "label": "16+1TB",
-     "price_myr": 4599,
-     "price_date": "2026-12-02",
+     "price_myr": 4799,
+     "price_date": "2026-12-16",
      "ram_gb": 16,
      "storage_gb": 1024,
      "price_old": 5099
@@ -2332,24 +2327,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8",
    "launch_my": "2026-09",
-   "price_myr": 1499,
+   "price_myr": 1559,
    "status": "在售",
    "image": "img/phone/poco-x8.png",
-   "price_note": "官网现价 RM1,499（8+256GB）/ RM1,699（12+256GB），划线价 RM1,599 / RM1,799，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM1,559（8+256GB，划线价 RM1,599） / RM1,749（12+256GB，划线价 RM1,799）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1499,
+     "price_myr": 1559,
      "price_old": 1599,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "12+256GB",
-     "price_myr": 1699,
+     "price_myr": 1749,
      "price_old": 1799,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -4146,7 +4141,7 @@ window.RADAR_DATA = {
    "price_myr": 2399,
    "status": "在售",
    "image": "img/phone/oppo-reno16-5g.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM2,399 / RM2,599 / RM3,199，之后恢复 RM2,699（8+256GB）/ RM2,999（12+256GB）/ RM3,499（12+512GB）",
+   "price_note": "OPPO 官网现价 RM2,399（8+256GB，划线价 RM2,699） / RM2,599（12+256GB，划线价 RM2,999） / RM3,199（12+512GB，划线价 RM3,499）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "8+256GB",
@@ -4154,8 +4149,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 2699,
-     "promo_until": "2026-12-15"
+     "price_old": 2699
     },
     {
      "label": "12+256GB",
@@ -4163,8 +4157,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_old": 2999,
-     "promo_until": "2026-12-15"
+     "price_old": 2999
     },
     {
      "label": "12+512GB",
@@ -4172,8 +4165,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_old": 3499,
-     "promo_until": "2026-12-15"
+     "price_old": 3499
     }
    ],
    "specs": {
@@ -4241,7 +4233,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 1799,
    "status": "在售",
-   "price_note": "OPPO 官网：8+256GB 限时 RM1,999（原价 RM2,299，12 月 1–31 日）；8+128GB 目前显示 Unavailable",
+   "price_note": "OPPO 官网现价 RM1,799（8+128GB，划线价 RM1,999，12.12 价延续中，未标明截止日期）/ RM1,999（8+256GB，划线价 RM2,299，优惠至 12 月 31 日）",
    "variants": [
     {
      "label": "8+256GB",
@@ -4258,8 +4250,7 @@ window.RADAR_DATA = {
      "storage_gb": 128,
      "price_myr": 1799,
      "price_date": "2026-12-02",
-     "price_old": 1999,
-     "promo_until": "2026-12-15"
+     "price_old": 1999
     }
    ],
    "specs": {
@@ -4330,7 +4321,7 @@ window.RADAR_DATA = {
    "price_myr": 1699,
    "status": "在售",
    "image": "img/phone/oppo-reno16-f-5g-eco-edition.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM1,699，之后恢复 RM1,899",
+   "price_note": "OPPO 官网现价 RM1,699（8+128GB，划线价 RM1,899）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "8+128GB",
@@ -4338,8 +4329,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 8,
      "storage_gb": 128,
-     "price_old": 1899,
-     "promo_until": "2026-12-15"
+     "price_old": 1899
     }
    ],
    "specs": {
@@ -5474,16 +5464,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Xiaomi 17T",
    "launch_my": "2026-06",
-   "price_myr": 2099,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/phone/xiaomi-17t.png",
-   "price_note": "官网现价 RM2,099（12+256GB，划线价 RM2,399）/ RM2,499（12+512GB），未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,199（12+256GB，划线价 RM2,399） / RM2,499（12+512GB）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2099,
+     "price_myr": 2199,
      "price_old": 2399,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -5952,7 +5942,7 @@ window.RADAR_DATA = {
    "price_myr": 449,
    "status": "在售",
    "image": "img/phone/poco-c81-pro.png",
-   "price_note": "小米官网现价 RM449（4+64GB，目前缺货、显示 Notify Me）/ RM679（4+128GB）/ RM759（4+256GB），划线价 RM459 / RM699 / RM799，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM449（4+64GB，划线价 RM459） / RM699（4+128GB） / RM799（4+256GB）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "4+64GB",
@@ -5964,19 +5954,17 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+128GB",
-     "price_myr": 679,
-     "price_date": "2026-12-02",
+     "price_myr": 699,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
-     "storage_gb": 128,
-     "price_old": 699
+     "storage_gb": 128
     },
     {
      "label": "4+256GB",
-     "price_myr": 759,
-     "price_date": "2026-12-02",
+     "price_myr": 799,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
-     "storage_gb": 256,
-     "price_old": 799
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -8028,32 +8016,32 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro",
    "launch_my": "2026-03",
-   "price_myr": 1799,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/poco-x8-pro.png",
-   "price_note": "官网现价 RM1,799 / RM2,059 / RM2,199（8+256GB / 8+512GB / 12+512GB），划线价 RM1,999 / RM2,299 / RM2,499，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM1,899（8+256GB，划线价 RM1,999） / RM2,199（8+512GB，划线价 RM2,299） / RM2,299（12+512GB，划线价 RM2,499）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1799,
+     "price_myr": 1899,
      "price_old": 1999,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 2059,
+     "price_myr": 2199,
      "price_old": 2299,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 8,
      "storage_gb": 512
     },
     {
      "label": "12+512GB",
-     "price_myr": 2199,
+     "price_myr": 2299,
      "price_old": 2499,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -8120,24 +8108,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro Max",
    "launch_my": "2026-03",
-   "price_myr": 2399,
+   "price_myr": 2549,
    "status": "在售",
    "image": "img/phone/poco-x8-pro-max.png",
-   "price_note": "官网现价 RM2,399（12+256GB）/ RM2,599（12+512GB），划线价 RM2,699 / RM2,999，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,549（12+256GB，划线价 RM2,699） / RM2,799（12+512GB，划线价 RM2,999）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2399,
+     "price_myr": 2549,
      "price_old": 2699,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
+     "price_myr": 2799,
      "price_old": 2999,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -10171,24 +10159,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Pro",
    "launch_my": "2025-11",
-   "price_myr": 2399,
+   "price_myr": 2699,
    "status": "在售",
    "image": "img/phone/poco-f8-pro.png",
-   "price_note": "官网现价 RM2,399（12+256GB）/ RM2,599（12+512GB），划线价 RM2,899 / RM3,099，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,699（12+256GB，划线价 RM2,899） / RM2,799（12+512GB，划线价 RM3,099）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2399,
+     "price_myr": 2699,
      "price_old": 2899,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
+     "price_myr": 2799,
      "price_old": 3099,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -10249,23 +10237,23 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Ultra",
    "launch_my": "2025-11",
-   "price_myr": 2999,
+   "price_myr": 3199,
    "status": "在售",
    "image": "img/phone/poco-f8-ultra.png",
-   "price_note": "官网现价 RM2,999（12+256GB）/ RM3,299（16+512GB），划线价 RM3,299 / RM3,599，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM3,199（12+256GB，划线价 RM3,299） / RM3,549（16+512GB，划线价 RM3,599）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2999,
-     "price_date": "2026-12-02",
+     "price_myr": 3199,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3299
     },
     {
      "label": "16+512GB",
-     "price_myr": 3299,
-     "price_date": "2026-12-02",
+     "price_myr": 3549,
+     "price_date": "2026-12-16",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 3599
@@ -12620,18 +12608,16 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Reno15 Pro 5G",
    "launch_my": null,
-   "price_myr": 2499,
+   "price_myr": 3299,
    "status": "在售",
-   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：RM2,499，之后恢复 RM3,299",
+   "price_note": "OPPO 官网现价 RM3,299（12+512GB）；12.12 专属优惠已于 12 月 15 日结束",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 2499,
-     "price_date": "2026-12-09",
+     "price_myr": 3299,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
-     "storage_gb": 512,
-     "price_old": 3299,
-     "promo_until": "2026-12-15"
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -12698,26 +12684,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C71",
    "launch_my": null,
-   "price_myr": 629,
+   "price_myr": 659,
    "status": "在售",
    "image": "img/phone/poco-c71.png",
-   "price_note": "官网现价 RM629（4+64GB）/ RM679（4+128GB），划线价 RM659 / RM699，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM659（4+64GB） / RM699（4+128GB）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 629,
-     "price_date": "2026-12-02",
+     "price_myr": 659,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
-     "storage_gb": 64,
-     "price_old": 659
+     "storage_gb": 64
     },
     {
      "label": "4+128GB",
-     "price_myr": 679,
-     "price_date": "2026-12-02",
+     "price_myr": 699,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
-     "storage_gb": 128,
-     "price_old": 699
+     "storage_gb": 128
     }
    ],
    "specs": {
@@ -15851,18 +15835,17 @@ window.RADAR_DATA = {
    "brand": "Redmi",
    "model": "Pad 2 9.7",
    "launch_my": "2026-04",
-   "price_myr": 599,
+   "price_myr": 649,
    "status": "在售",
    "image": "img/tablet/redmi-pad-2-9-7.png",
-   "price_note": "官网售价上调：Wi-Fi 版 RM599（4+64GB，划线价 RM649）/ RM749（4+128GB），4G 版 RM699（划线价 RM749）/ RM849",
+   "price_note": "mi.com 官网现价 RM649（4+64GB） / RM749（4+128GB） / RM749（4+64GB · 4G） / RM849（4+128GB · 4G）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 599,
-     "price_date": "2026-12-02",
+     "price_myr": 649,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
-     "storage_gb": 64,
-     "price_old": 649
+     "storage_gb": 64
     },
     {
      "label": "4+128GB",
@@ -15873,15 +15856,14 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+64GB · 4G",
-     "price_myr": 699,
-     "price_date": "2026-12-02",
+     "price_myr": 749,
+     "price_date": "2026-12-16",
      "ram_gb": 4,
      "storage_gb": 64,
      "specs": {
       "weight_g": 401,
       "cellular": true
-     },
-     "price_old": 749
+     }
     },
     {
      "label": "4+128GB · 4G",
@@ -16199,18 +16181,17 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad 8",
    "launch_my": "2026-03",
-   "price_myr": 1699,
+   "price_myr": 1799,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-8.png",
-   "price_note": "官网现价 RM1,699（8+128GB，划线价 RM1,799）/ RM2,099（8+256GB），未标明截止日期",
+   "price_note": "mi.com 官网现价 RM1,799（8+128GB） / RM2,099（8+256GB）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1699,
-     "price_date": "2026-12-02",
+     "price_myr": 1799,
+     "price_date": "2026-12-16",
      "ram_gb": 8,
-     "storage_gb": 128,
-     "price_old": 1799
+     "storage_gb": 128
     },
     {
      "label": "8+256GB",
@@ -17441,7 +17422,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 1599,
    "status": "在售",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM1,599，之后恢复 RM1,999",
+   "price_note": "OPPO 官网现价 RM1,599（8+256GB，划线价 RM1,999）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "variants": [
     {
      "label": "8+256GB",
@@ -17449,8 +17430,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-02",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1999,
-     "promo_until": "2026-12-15"
+     "price_old": 1999
     }
    ],
    "specs": {
@@ -19060,23 +19040,23 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad 7 Pro",
    "launch_my": null,
-   "price_myr": 2199,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-7-pro.png",
-   "price_note": "官网现价 RM2,199（8+256GB）/ RM2,299（12+512GB），划线价 RM2,499 / RM2,699，未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,299（8+256GB，划线价 RM2,499） / RM2,599（12+512GB，划线价 RM2,699）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 2199,
-     "price_date": "2026-12-02",
+     "price_myr": 2299,
+     "price_date": "2026-12-16",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 2499
     },
     {
      "label": "12+512GB",
-     "price_myr": 2299,
-     "price_date": "2026-12-02",
+     "price_myr": 2599,
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 2699
@@ -19136,16 +19116,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad Mini",
    "launch_my": null,
-   "price_myr": 2099,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-mini.png",
-   "price_note": "官网现价 RM2,099（划线价 RM2,299），未标明截止日期",
+   "price_note": "mi.com 官网现价 RM2,199（12+512GB，划线价 RM2,299）；12.12 优惠价已结束（12 月 16 日查）",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 2099,
+     "price_myr": 2199,
      "price_old": 2299,
-     "price_date": "2026-12-02",
+     "price_date": "2026-12-16",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -19592,10 +19572,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 129,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：RM129，之后恢复 RM249",
+   "price_note": "OPPO 官网现价 RM149（划线价 RM249）；12.12 专属价 RM129 已结束，目前划线价 RM249、未标明截止日期",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -19621,9 +19601,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-09",
-   "price_old": 249,
-   "promo_until": "2026-12-15"
+   "price_date": "2026-12-16",
+   "price_old": 249
   },
   {
    "id": "honor-choice-headphones-max",
@@ -19733,7 +19712,7 @@ window.RADAR_DATA = {
    "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air5s.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM249，之后恢复 RM299",
+   "price_note": "OPPO 官网现价 RM249（划线价 RM299）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "specs": {
     "driver": "12 mm 动圈单元, 20Hz~20KHz, 122 dB@1kHz",
     "codecs": "AAC, SBC, Adaptive Sound Enhancement, OPPO Alive Audio",
@@ -19756,8 +19735,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_date": "2026-12-02",
-   "price_old": 299,
-   "promo_until": "2026-12-15"
+   "price_old": 299
   },
   {
    "id": "honor-choice-earbuds-clip-2-pro",
@@ -20185,7 +20163,7 @@ window.RADAR_DATA = {
    "price_myr": 599,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-clip2-open-earbuds.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM599，之后恢复 RM799",
+   "price_note": "OPPO 官网现价 RM599（划线价 RM799）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "specs": {
     "driver": "11mm + 9mm, 20~40kHz",
     "codecs": "LHDC 5.0/AAC/SBC, Sound Tuning by Dynaudio, Hi-Res Audio",
@@ -20212,8 +20190,7 @@ window.RADAR_DATA = {
     "https://www.oppo.com/my/product/oppo-enco-clip2-open-earbuds.P.P1100809"
    ],
    "price_date": "2026-12-02",
-   "price_old": 799,
-   "promo_until": "2026-12-15"
+   "price_old": 799
   },
   {
    "id": "redmi-buds-8-active",
@@ -21501,10 +21478,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Air4",
    "launch_my": null,
-   "price_myr": 149,
+   "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air4.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale（12 月 1–15 日）：RM149，之后恢复 RM249；12 月 12 日晚 8 点另有 RM122 限量秒杀",
+   "price_note": "OPPO 官网现价 RM249；12.12 Mega Sale 已于 12 月 15 日结束",
    "specs": {
     "weight_total_g": 46.2,
     "driver": "12.4mm",
@@ -21523,9 +21500,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-09",
-   "price_old": 249,
-   "promo_until": "2026-12-15"
+   "price_date": "2026-12-16"
   },
   {
    "id": "oppo-enco-air5-pro",
@@ -21572,7 +21547,7 @@ window.RADAR_DATA = {
    "price_myr": 99,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3.png",
-   "price_note": "OPPO 官网 12.12 Mega Sale 至 12 月 15 日：RM99，之后恢复 RM129",
+   "price_note": "OPPO 官网现价 RM99（划线价 RM129）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
    "specs": {
     "weight_total_g": 39.2,
     "driver": "12.4mm",
@@ -21592,8 +21567,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_date": "2026-12-02",
-   "price_old": 129,
-   "promo_until": "2026-12-15"
+   "price_old": 129
   },
   {
    "id": "oppo-enco-buds3-pro",
@@ -25181,34 +25155,30 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch S",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/watch/oppo-watch-s.png",
-   "price_note": "OPPO 官网 12.12 专属优惠（12 月 9–15 日）：幻影黑、空气银 RM499，银光色 RM599，之后恢复 RM699",
+   "price_note": "OPPO 官网现价 RM699（银光色） / RM599（幻影黑，划线价 RM699） / RM599（空气银，划线价 RM699）；12.12 专属优惠已于 12 月 15 日结束，未标明现价截止日期",
    "variants": [
     {
      "label": "银光色",
      "label_en": "Silver Gleam",
-     "price_myr": 599,
-     "price_date": "2026-12-09",
-     "price_old": 699,
-     "promo_until": "2026-12-15"
+     "price_myr": 699,
+     "price_date": "2026-12-16"
     },
     {
      "label": "幻影黑",
      "label_en": "Phantom Black",
-     "price_myr": 499,
-     "price_date": "2026-12-09",
-     "price_old": 699,
-     "promo_until": "2026-12-15"
+     "price_myr": 599,
+     "price_date": "2026-12-16",
+     "price_old": 699
     },
     {
      "label": "空气银",
      "label_en": "Air Silver",
-     "price_myr": 499,
-     "price_date": "2026-12-09",
-     "price_old": 699,
-     "promo_until": "2026-12-15"
+     "price_myr": 599,
+     "price_date": "2026-12-16",
+     "price_old": 699
     }
    ],
    "specs": {
@@ -25798,7 +25768,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/watch/vivo-watch-3.png",
-   "price_note": "",
+   "price_note": "vivo 官网 E-Store 限时价 RM699（划线价 RM899）至 12 月 31 日；另有 RM799（划线价 RM999）款式；目前显示缺货",
    "specs": {
     "display_size_in": 1.43,
     "display_type": "AMOLED",
@@ -25826,7 +25796,10 @@ window.RADAR_DATA = {
     "噪音检测"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [],
+   "price_old": 899,
+   "promo_until": "2026-12-31",
+   "price_date": "2026-12-16"
   },
   {
    "id": "vivo-watch-gt",
@@ -27297,7 +27270,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "即将上市",
    "image": "img/earbuds/sony-mdr-3r.png",
-   "price_note": "有线耳机（USB-C）；Sony 大马官网：银色 RM299、黑色 RM399，两色都显示「Notify Me」，尚未开卖；预计 2027 年 1 月到货",
+   "price_note": "有线耳机（USB-C）；Sony 大马官网：银色 RM299、另一款 RM399，均显示「Notify Me」，官网标示预计 2027 年 1 月到货",
    "variants": [
     {
      "label": "银色",
@@ -27811,11 +27784,11 @@ window.RADAR_DATA = {
    "category": "watch",
    "brand": "Huawei",
    "model": "WATCH D3",
-   "launch_my": "2026-12",
-   "price_myr": null,
-   "status": "预购",
+   "launch_my": "2026-12-15",
+   "price_myr": 1999,
+   "status": "在售",
    "image": "img/watch/huawei-watch-d3.png",
-   "price_note": "华为官网 12 月 8 日开放预售：订金 RM100（至 12 月 15 日 10:29），12 月 15–31 日付尾款，预计 2027 年 1 月 6 日前发货；马来西亚售价尚未公布",
+   "price_note": "华为官网 12 月 15 日开卖：RM1,999（三款表带同价），购买送 FreeBuds SE 2 等赠品",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 408 × 480, PPI 328",
@@ -27848,8 +27821,10 @@ window.RADAR_DATA = {
    "sources": [
     "https://consumer.huawei.com/my/offer/Wearables/watch-d3-buy/",
     "https://consumer.huawei.com/my/wearables/watch-d3/",
-    "https://consumer.huawei.com/my/wearables/watch-d3/specs/"
-   ]
+    "https://consumer.huawei.com/my/wearables/watch-d3/specs/",
+    "https://pokde.net/gadget/wearable/huawei-watch-d3-malaysia-launch"
+   ],
+   "price_date": "2026-12-16"
   },
   {
    "id": "huawei-pura-x-max",
@@ -27993,6 +27968,56 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-16-poco-xiaomi-1212-prices-end-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-16",
+   "source": "Xiaomi Malaysia (mi.com)",
+   "url": "https://www.mi.com/my/product/poco-f9-pro/buy/",
+   "title": "小米官网 12.12 价结束：POCO F9 Pro 回到 RM2,899 起",
+   "summary": "mi.com 大马官网的 12.12 价已结束，多款 POCO 与小米机型价格回调：POCO F9 Pro RM2,899 起、POCO F9 Ultra RM3,599 起、POCO X8 Pro RM1,899 起、POCO F8 Ultra RM3,199 起、Xiaomi 17T RM2,199，Xiaomi Pad 7 Pro 与 Pad mini 也回到 RM2,299 / RM2,199 起。",
+   "device_ids": [
+    "poco-f9-pro",
+    "poco-f9-ultra",
+    "poco-x8-pro",
+    "poco-x8-pro-max",
+    "poco-f8-pro",
+    "poco-f8-ultra",
+    "poco-x8",
+    "poco-x8s",
+    "poco-c95-pro",
+    "poco-c81-pro",
+    "poco-c71",
+    "xiaomi-17t",
+    "xiaomi-pad-8",
+    "xiaomi-pad-7-pro",
+    "xiaomi-pad-mini",
+    "redmi-pad-2-9-7"
+   ]
+  },
+  {
+   "id": "2026-12-16-oppo-1212-sale-ends-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-16",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/store/",
+   "title": "OPPO 12.12 Mega Sale 结束：Reno15 Pro 恢复 RM3,299，多款折扣价仍保留",
+   "summary": "OPPO 大马官网的 12.12 优惠已到期：Reno15 Pro 回到 RM3,299、Enco Air4 回到 RM249、Enco Buds3s 调至 RM149、Watch S 回到 RM599 起；Find X10 Pro Max（RM6,699）、Reno16 系列、A7 Pro 系列等仍显示 12.12 价，未标明新截止日期。",
+   "device_ids": [
+    "oppo-reno15-pro-5g",
+    "oppo-enco-air4",
+    "oppo-enco-buds3s",
+    "oppo-watch-s",
+    "oppo-find-x10-pro-max",
+    "oppo-reno16-5g",
+    "oppo-a7-pro-5g",
+    "oppo-a7-pro-max-5g"
+   ]
+  },
+  {
    "id": "2026-12-15-huawei-year-end-wearables-price-my",
    "region": "MY",
    "category": "earbuds",
@@ -28045,6 +28070,20 @@ window.RADAR_DATA = {
     "lenovo-yoga-tab-gen2",
     "yoga-tab-plus-gen2",
     "legion-tab-gen5"
+   ]
+  },
+  {
+   "id": "2026-12-15-huawei-watch-d3-on-sale-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2026-12-15",
+   "source": "HUAWEI Malaysia Store",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/watch-d3-buy/",
+   "title": "华为 WATCH D3 大马开卖，官网售价 RM1,999",
+   "summary": "12 月 8 日起订金预售的华为 WATCH D3 于 12 月 15 日在大马正式开卖，华为官网售价 RM1,999（摩卡金复合皮表带、金色复合皮表带、黑色氟橡胶表带同价），购买送 FreeBuds SE 2 等赠品。",
+   "device_ids": [
+    "huawei-watch-d3"
    ]
   },
   {
