@@ -4,7 +4,7 @@
 window.RADAR_EN = {
  "devices": {
   "poco-x8s": {
-   "price_note": "mi.com price now RM1,599 (8+256GB, struck-through RM1,699) / RM1,799 (12+512GB, struck-through RM1,899); the 12.12 prices have ended (checked 16 Dec)",
+   "price_note": "mi.com price now RM1,499 (8+256GB, struck-through RM1,699) / RM1,799 (12+512GB, struck-through RM1,899); cut again on the official store from 17 Dec, no end date shown",
    "features": [
     "Game Turbo",
     "Enhanced touch (up to 480Hz sampling)",
@@ -63,7 +63,7 @@ window.RADAR_EN = {
    ]
   },
   "iqoo-16": {
-   "price_note": "Launched in Malaysia on 8 December; vivo E-Store pre-order period until 17 December (ships from 16 December): pre-order prices RM5,499 / RM5,899 / RM6,399, regular RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB); free iQOO Buds, iQOO Cooler and other gifts",
+   "price_note": "Launched and on sale in Malaysia from 8 December (shipping from 16 December); vivo E-Store launch prices until 17 December: RM5,499 / RM5,899 / RM6,399, then back to RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB); free iQOO Buds, iQOO Cooler and other gifts",
    "features": [
     "Direct-drive power (bypasses the battery while gaming)",
     "5,000Hz touch sampling"
@@ -197,7 +197,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM829 (6+128GB, struck-through RM999) / RM999 (8+256GB, struck-through RM1,199); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM799 (6+128GB, struck-through RM999) / RM979 (8+256GB, struck-through RM1,199); cut again on the official store from 17 Dec, no end date shown"
   },
   "redmi-17c-5g": {
    "features": [
@@ -560,7 +560,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM2,899 (12+256GB, struck-through RM3,299) / RM3,299 (12+512GB, struck-through RM3,499); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,699 (12+256GB, struck-through RM3,299) / RM2,999 (12+512GB, struck-through RM3,499); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-f9-ultra": {
    "features": [
@@ -587,7 +587,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM3,599 (12+256GB, struck-through RM3,799) / RM3,999 (16+512GB, struck-through RM4,299) / RM4,799 (16+1TB, struck-through RM5,099); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM3,399 (12+256GB, struck-through RM3,799) / RM3,899 (16+512GB, struck-through RM4,299) / RM4,599 (16+1TB, struck-through RM5,099); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-x8": {
    "features": [
@@ -623,7 +623,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV SÜD 5-star battery · TÜV SÜD 5-star mechanical damage resistance · TÜV SÜD water-resistance endurance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,559 (8+256GB, struck-through RM1,599) / RM1,749 (12+256GB, struck-through RM1,799); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM1,499 (8+256GB, struck-through RM1,599) / RM1,699 (12+256GB, struck-through RM1,799); cut again on the official store from 17 Dec, no end date shown"
   },
   "redmi-note-17": {
    "features": [
@@ -1400,7 +1400,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "SGS 5-star premium performance"
-   }
+   },
+   "price_note": "HONOR official store price now RM3,099 (12+256GB, newly added) / RM3,299 (12+512GB, previously RM3,999); voucher code AMYMolly2026 takes another RM200 off at checkout"
   },
   "honor-magic-v6": {
    "features": [
@@ -1756,7 +1757,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM2,199 (12+256GB, struck-through RM2,399) / RM2,499 (12+512GB); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,099 (12+256GB, struck-through RM2,399) / RM2,499 (12+512GB); cut again on the official store from 17 Dec, no end date shown"
   },
   "xiaomi-17t-pro": {
    "features": [
@@ -1900,7 +1901,7 @@ window.RADAR_EN = {
     "speakers": "Single speaker",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM449 (4+64GB, struck-through RM459) / RM699 (4+128GB) / RM799 (4+256GB); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM449 (4+64GB, struck-through RM459) / RM679 (4+128GB, struck-through RM699) / RM759 (4+256GB, struck-through RM799); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-m8s-5g": {
    "features": [
@@ -2629,7 +2630,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,899 (8+256GB, struck-through RM1,999) / RM2,199 (8+512GB, struck-through RM2,299) / RM2,299 (12+512GB, struck-through RM2,499); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM1,799 (8+256GB, struck-through RM1,999) / RM2,059 (8+512GB, struck-through RM2,299) / RM2,199 (12+512GB, struck-through RM2,499); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-x8-pro-max": {
    "features": [
@@ -2667,7 +2668,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM2,549 (12+256GB, struck-through RM2,699) / RM2,799 (12+512GB, struck-through RM2,999); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,399 (12+256GB, struck-through RM2,699) / RM2,599 (12+512GB, struck-through RM2,999); cut again on the official store from 17 Dec, no end date shown"
   },
   "realme-16-pro-5g": {
    "features": [
@@ -3318,7 +3319,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM2,699 (12+256GB, struck-through RM2,899) / RM2,799 (12+512GB, struck-through RM3,099); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,399 (12+256GB, struck-through RM2,899) / RM2,599 (12+512GB, struck-through RM3,099); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-f8-ultra": {
    "features": [
@@ -3356,7 +3357,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM3,199 (12+256GB, struck-through RM3,299) / RM3,549 (16+512GB, struck-through RM3,599); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,999 (12+256GB, struck-through RM3,299) / RM3,299 (16+512GB, struck-through RM3,599); cut again on the official store from 17 Dec, no end date shown"
   },
   "oppo-find-x9-pro": {
    "features": [
@@ -4171,7 +4172,7 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Single speaker"
    },
-   "price_note": "mi.com price now RM659 (4+64GB) / RM699 (4+128GB); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM629 (4+64GB, struck-through RM659) / RM679 (4+128GB, struck-through RM699); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-c85": {
    "features": [
@@ -5214,7 +5215,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "mi.com price now RM649 (4+64GB) / RM749 (4+128GB) / RM749 (4+64GB · 4G) / RM849 (4+128GB · 4G); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM599 (4+64GB, struck-through RM649) / RM749 (4+128GB) / RM699 (4+64GB · 4G, struck-through RM749) / RM849 (4+128GB · 4G); cut again on the official store from 17 Dec, no end date shown"
   },
   "xiaomi-pad-8-pro": {
    "features": [
@@ -5316,7 +5317,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,799 (8+128GB) / RM2,099 (8+256GB); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM1,699 (8+128GB, struck-through RM1,799) / RM2,099 (8+256GB); cut again on the official store from 17 Dec, no end date shown"
   },
   "poco-pad-m1": {
    "features": [
@@ -6056,7 +6057,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "mi.com price now RM2,299 (8+256GB, struck-through RM2,499) / RM2,599 (12+512GB, struck-through RM2,699); the 12.12 prices have ended (checked 16 Dec)"
+   "price_note": "mi.com price now RM2,199 (8+256GB, struck-through RM2,499) / RM2,499 (12+512GB, struck-through RM2,699); cut again on the official store from 17 Dec, no end date shown"
   },
   "xiaomi-pad-mini": {
    "features": [
@@ -6241,7 +6242,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "OPPO official store price now RM149 (struck-through RM249); the RM129 12.12 deal has ended; RM249 is shown struck-through with no end date"
+   "price_note": "OPPO official store price now RM129 (struck-through RM249), no end date shown"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6950,7 +6951,7 @@ window.RADAR_EN = {
     "2 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "OPPO official store price now RM249; the 12.12 Mega Sale ended on 15 Dec"
+   "price_note": "OPPO official store price now RM149 (struck-through RM249), no end date shown"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -9609,7 +9610,7 @@ window.RADAR_EN = {
    }
   },
   "iqoo-16s": {
-   "price_note": "Launched in Malaysia on 8 December; vivo E-Store pre-order period until 17 December (ships from 16 December): pre-order prices RM2,999 / RM3,399, regular RM3,199 (8+256GB) / RM3,499 (12+256GB); free iQOO Buds and other gifts",
+   "price_note": "Launched and on sale in Malaysia from 8 December (shipping from 16 December); vivo E-Store launch prices until 17 December: RM2,999 / RM3,399, then back to RM3,199 (8+256GB) / RM3,499 (12+256GB); free iQOO Buds and other gifts",
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
@@ -10555,6 +10556,38 @@ window.RADAR_EN = {
   "2026-12-15-huawei-watch-d3-on-sale-my": {
    "title": "HUAWEI WATCH D3 goes on sale in Malaysia at RM1,999",
    "summary": "After a deposit pre-sale from 8 Dec, the HUAWEI WATCH D3 went on sale in Malaysia on 15 Dec at RM1,999 on the HUAWEI Store (same price for the Mocha Gold and Gold composite leather straps and the black HNBR strap), with gifts including FreeBuds SE 2."
+  },
+  "2026-12-17-poco-year-end-price-cut-my": {
+   "title": "Xiaomi store cuts POCO prices again: F9 Pro from RM2,699, F8 Pro from RM2,399",
+   "summary": "A day after the 12.12 prices ended, mi.com cut the POCO F9 Pro / F9 Ultra / F8 Pro / F8 Ultra / X8 Pro / X8 Pro Max and more again, plus the Xiaomi 17T, Pad 8 and Pad 7 Pro; no end date is shown."
+  },
+  "2026-12-17-oppo-enco-earbuds-price-my": {
+   "title": "OPPO store earbuds price cut: Enco Buds3s RM129, Enco Air4 RM149",
+   "summary": "On the OPPO Malaysia store the Enco Buds3s drops to RM129 and the Enco Air4 to RM149 (both struck-through RM249), with no end date shown."
+  },
+  "2026-12-17-honor-600-pro-molly-price-my": {
+   "title": "HONOR 600 Pro MOLLY Limited Edition drops to RM3,299, new 12+256GB at RM3,099",
+   "summary": "HONOR Malaysia now lists the 600 Pro MOLLY Limited Edition 12+512GB at RM3,299 (previously RM3,999) and adds a 12+256GB version at RM3,099; a voucher code takes another RM200 off at checkout."
+  },
+  "2026-12-14-realme-17-ultra-coming-my": {
+   "title": "realme 17 Ultra coming to Malaysia, design revealed",
+   "summary": "realme Malaysia teased the realme 17 Ultra, its first Ultra in the number series, a gaming-focused flagship in Ultra Red and Ultra Silver with a ring-shaped breathing light; price and date not announced."
+  },
+  "2026-12-16-samsung-galaxy-ai-paid-plan-pause": {
+   "title": "Samsung may be pausing plans to charge for Galaxy AI",
+   "summary": "References to Galaxy AI Premium plans were removed from the latest One UI beta, hinting that Samsung may pause or drop plans to charge users for Galaxy AI."
+  },
+  "2026-12-16-iphone-20-pro-esim-only": {
+   "title": "Rumour: entire iPhone 20 Pro lineup to drop physical SIM",
+   "summary": "A Weibo tipster claims every iPhone 20 Pro model will be eSIM-only worldwide, with no physical SIM tray."
+  },
+  "2026-12-15-ios-27-3-siri-ai": {
+   "title": "iOS / iPadOS 27.3 out: Siri AI handles more complex cross-app requests",
+   "summary": "iOS 27.3 lets Siri handle more complex requests such as organising emails, managing photos and controlling several smart-home accessories at once, adds Face Unlock and other features for iPhone Duo, and redesigns the Health app."
+  },
+  "2026-12-14-apple-iphone-18-18e-q1-2027": {
+   "title": "Gurman: iPhone 18 and iPhone 18e to launch in Q1 2027",
+   "summary": "Bloomberg's Mark Gurman says Apple will launch the iPhone 18, iPhone 18e and new MacBooks by March 2027, with three iPads following in the first half of the year."
   }
  }
 };
