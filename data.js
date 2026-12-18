@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-18T08:48:00+08:00",
+ "updated": "2026-12-19T04:22:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -5386,7 +5386,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-06",
    "price_myr": 999,
    "status": "在售",
-   "price_note": "vivo 官网 6+128GB（紫 / 黑）Flash Deals 限时 RM999（原价 RM1,299）至 12 月 18 日；6+256GB RM1,299、8+256GB RM1,499",
+   "price_note": "vivo 官网 6+128GB（紫 / 黑）Flash Deal 原定 12 月 18 日结束，现仍卖 RM999（原价 RM1,299），未写新的截止日期；6+256GB RM1,299、8+256GB RM1,499",
    "variants": [
     {
      "label": "6+128GB",
@@ -5395,8 +5395,7 @@ window.RADAR_DATA = {
      "launch_my": "2026-08",
      "price_date": "2026-12-11",
      "ram_gb": 6,
-     "storage_gb": 128,
-     "promo_until": "2026-12-18"
+     "storage_gb": 128
     },
     {
      "label": "6+256GB",
@@ -5716,16 +5715,15 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11 5G",
    "launch_my": "2026-05",
-   "price_myr": 1599,
+   "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网 E-Store：8+256GB 降至 RM1,599（划线价 RM1,999）；12+256GB RM2,199；未注明截止日期",
+   "price_note": "vivo 官网 E-Store 8+256GB 降价结束，恢复 RM1,999；12+256GB RM2,199",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1599,
-     "price_old": 1999,
-     "price_date": "2026-12-13",
+     "price_myr": 1999,
+     "price_date": "2026-12-19",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -5797,24 +5795,22 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11x 5G",
    "launch_my": "2026-05",
-   "price_myr": 1199,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网 E-Store：8+128GB 降至 RM1,199（划线价 RM1,499）、8+256GB RM1,399（划线价 RM1,599）；未注明截止日期",
+   "price_note": "vivo 官网 E-Store 降价结束，恢复 RM1,499（8+128GB）/ RM1,599（8+256GB）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1199,
-     "price_old": 1499,
-     "price_date": "2026-12-13",
+     "price_myr": 1499,
+     "price_date": "2026-12-19",
      "ram_gb": 8,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 1399,
-     "price_old": 1599,
-     "price_date": "2026-12-13",
+     "price_myr": 1599,
+     "price_date": "2026-12-19",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -19584,10 +19580,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 129,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网现价 RM129（划线价 RM249），未标明截止日期",
+   "price_note": "OPPO 官网现价 RM149（划线价 RM249），未标明截止日期",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -19613,7 +19609,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-17",
+   "price_date": "2026-12-19",
    "price_old": 249
   },
   {
@@ -21092,10 +21088,10 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "Buds Air",
    "launch_my": null,
-   "price_myr": 69,
+   "price_myr": 79,
    "status": "在售",
    "image": "img/earbuds/iqoo-buds-air.png",
-   "price_note": "vivo 官网 E-Store 现价 RM69（原价 RM129），未写截止日期",
+   "price_note": "vivo 官网 E-Store 现价 RM79（原价 RM129），未写截止日期",
    "specs": {
     "driver": "12mm, 20 Hz-20000 Hz",
     "codecs": "AAC/SBC",
@@ -21120,7 +21116,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 129,
-   "price_date": "2026-12-12"
+   "price_date": "2026-12-19"
   },
   {
    "id": "iqoo-buds-pro",
@@ -21490,10 +21486,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Air4",
    "launch_my": null,
-   "price_myr": 149,
+   "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air4.png",
-   "price_note": "OPPO 官网现价 RM149（划线价 RM249），未标明截止日期",
+   "price_note": "OPPO 官网 RM149 优惠价已结束，恢复 RM249",
    "specs": {
     "weight_total_g": 46.2,
     "driver": "12.4mm",
@@ -21512,8 +21508,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-17",
-   "price_old": 249
+   "price_date": "2026-12-19"
   },
   {
    "id": "oppo-enco-air5-pro",
@@ -24874,19 +24869,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 549,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "华为官网限时价至 12 月 31 日：41mm 黑色氟橡胶表带 RM499（原价 RM899）、棕色复合皮表带 RM599（原价 RM1,099）；46mm RM549（原价 RM1,099）",
+   "price_note": "华为官网限时价至 12 月 31 日：目前只列出 41mm 棕色复合皮表带版 RM599（原价 RM1,099）；41mm 黑色氟橡胶表带版（RM499）与 46mm（RM549）已不在官网商店列出",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 499,
-     "price_date": "2026-12-13",
+     "price_myr": 599,
+     "price_date": "2026-12-19",
      "specs": {
       "case_mm": 41
      },
-     "price_old": 899,
+     "price_old": 1099,
      "promo_until": "2026-12-31"
     },
     {
@@ -27793,6 +27788,56 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "huawei-watch-air",
+   "category": "watch",
+   "brand": "Huawei",
+   "model": "WATCH Air",
+   "launch_my": "2027-01-06",
+   "price_myr": null,
+   "status": "预购",
+   "image": "img/watch/huawei-watch-air.png",
+   "price_note": "华为大马官网 12 月 17 日开放预购（至 2027 年 1 月 5 日），1 月 6 日正式发布；预购享 RM100 回扣及赠品（另购表带、Health+ 会员、1 年 Worry-Free Care 等）；马来西亚售价尚未公布",
+   "specs": {
+    "display_size_in": 1.92,
+    "display_type": "LTPO 2.0 AMOLED, 480 × 408, PPI 328",
+    "brightness_nits": 3500,
+    "battery_days": 5,
+    "weight_g": 27,
+    "water": "5 ATM, IP69",
+    "gps": "GPS (L1 + L5 双频)/GLONASS/BeiDou (B1I + B1C + B2a 三频)/Galileo (E1 + E5a 双频)/QZSS/NavIC"
+   },
+   "features": [
+    "钛合金一体机身、蓝宝石玻璃",
+    "机身厚 6.9mm、约 27g（不含表带）",
+    "110+ 运动模式（含高尔夫、跑步、骑行、球拍运动）",
+    "蓝牙通话（扬声器 + 麦克风）",
+    "NFC",
+    "蓝牙 6.0",
+    "无线快充",
+    "兼容 Android 与 iOS"
+   ],
+   "health": [
+    "30 秒健康快测（11 项指标）",
+    "身体准备度评分",
+    "进阶睡眠分析",
+    "心电图（ECG）分析",
+    "脉搏波心律分析",
+    "动脉硬化评估",
+    "糖尿病风险研究",
+    "心率",
+    "睡眠监测",
+    "压力监测"
+   ],
+   "ai_features": [
+    "AI 运动分析"
+   ],
+   "sources": [
+    "https://consumer.huawei.com/my/offer/Wearables/watch-air-buy/",
+    "https://consumer.huawei.com/my/wearables/watch-air/specs/",
+    "https://www.lowyat.net/2026/411854/huawei-pura-x-max-watch-air-msia-date/"
+   ]
+  },
+  {
    "id": "huawei-watch-d3",
    "category": "watch",
    "brand": "Huawei",
@@ -27848,7 +27893,7 @@ window.RADAR_DATA = {
    "price_myr": null,
    "status": "预购",
    "image": "img/phone/huawei-pura-x-max.png",
-   "price_note": "华为大马官网 12 月 10 日开放预售：订金 RM100（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款，预计 1 月 9 日前发货；马来西亚售价尚未公布",
+   "price_note": "华为大马官网 12 月 10 日开放预售：订金 RM100（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款，预计 1 月 9 日前发货；华为确认 2027 年 1 月 6 日在马来西亚正式发布，马来西亚售价尚未公布",
    "variants": [
     {
      "label": "12+256GB",
@@ -27912,7 +27957,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
     "https://consumer.huawei.com/my/offer/phones/pura-x-max-buy/",
-    "https://www.lowyat.net/2026/411396/huawei-pura-x-max-gets-global-launch/"
+    "https://www.lowyat.net/2026/411396/huawei-pura-x-max-gets-global-launch/",
+    "https://www.lowyat.net/2026/411854/huawei-pura-x-max-watch-air-msia-date/"
    ]
   },
   {
@@ -27980,6 +28026,37 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-19-iqoo-z11-buds-air-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-19",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2638",
+   "title": "iQOO Z11 / Z11x 官网降价结束，恢复 RM1,999 / RM1,499 起",
+   "summary": "vivo 大马官网 E-Store 的 iQOO Z11 8+256GB 由 RM1,599 回到 RM1,999，Z11x 回到 RM1,499（8+128GB）/ RM1,599（8+256GB）；iQOO Buds Air 现价 RM79（原价 RM129）。",
+   "device_ids": [
+    "iqoo-z11-5g",
+    "iqoo-z11x-5g",
+    "iqoo-buds-air"
+   ]
+  },
+  {
+   "id": "2026-12-19-oppo-enco-price-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-12-19",
+   "source": "OPPO Malaysia Store",
+   "url": "https://www.oppo.com/my/audio/",
+   "title": "OPPO 官网耳机优惠收窄：Enco Buds3s RM149、Enco Air4 恢复 RM249",
+   "summary": "OPPO 大马官网 Enco Buds3s 由 RM129 调为 RM149（划线价 RM249），Enco Air4 的 RM149 优惠价结束，恢复 RM249。",
+   "device_ids": [
+    "oppo-enco-buds3s",
+    "oppo-enco-air4"
+   ]
+  },
+  {
    "id": "2026-12-18-nubia-aquacore-preorder-rm1799-my",
    "region": "MY",
    "category": "phone",
@@ -28020,6 +28097,46 @@ window.RADAR_DATA = {
    "summary": "mi.com 上 Redmi Pad 2（Wi-Fi）8+256GB 由 RM1,099 降至 RM999（石墨灰仍标 RM1,099），与 4+256GB 同价；4G 版价格不变。",
    "device_ids": [
     "redmi-pad-2"
+   ]
+  },
+  {
+   "id": "2026-12-18-galaxy-z-trifold-2-rumour",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-18",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411918/samsung-galaxy-z-trifold-2-display/",
+   "title": "传三星 Galaxy Z TriFold 2 屏幕更大，保留内折设计",
+   "summary": "据 The Elec 报道，Galaxy Z TriFold 2 主屏将更宽更矮、尺寸略增，三星放弃 Z 字形折叠方案；背板或用碳纤维或钛金属，计划生产约 4 万台。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-18-redmi-pad-3-china-launch",
+   "region": "INTL",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2026-12-18",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
+   "title": "Redmi Pad 3 在中国发布：电池升级至 10,000mAh",
+   "summary": "Redmi Pad 3 延续 Pad 2 的 11 英寸 2.5K 90Hz 屏和 Helio G100 Ultra，主要升级为 10,000mAh 电池（18W 充电），最高 8+256GB，保留 3.5mm 耳机孔。",
+   "device_ids": [
+    "redmi-pad-2"
+   ]
+  },
+  {
+   "id": "2026-12-18-nubia-z90-global-date-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-18",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
+   "title": "传 nubia Z90 将于 1 月 14 日全球发布",
+   "summary": "泄露资料显示 nubia Z90 搭载骁龙 8 Elite Gen 5、200MP 主摄与 64MP 3 倍潜望长焦、7,100mAh 电池、80W 有线 / 50W 无线充电，机身 7.62mm、IP68/IP69。",
+   "device_ids": [
+    "nubia-z80-ultra"
    ]
   },
   {
@@ -28074,6 +28191,33 @@ window.RADAR_DATA = {
    "device_ids": [
     "honor-600-pro-molly-limited-edition"
    ]
+  },
+  {
+   "id": "2026-12-17-huawei-pura-x-max-watch-air-my-date",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-17",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411854/huawei-pura-x-max-watch-air-msia-date/",
+   "title": "华为 Pura X Max 与 WATCH Air 确定 1 月 6 日在马来西亚发布，现已开放预购",
+   "summary": "华为确认 Pura X Max 与 WATCH Air 于 2027 年 1 月 6 日在大马发布；Pura X Max 付订金送最高 RM6,585 礼品，WATCH Air 12 月 17 日至 1 月 5 日预购享 RM100 回扣及赠品，售价尚未公布。",
+   "device_ids": [
+    "huawei-pura-x-max",
+    "huawei-watch-air"
+   ]
+  },
+  {
+   "id": "2026-12-17-oneplus-turbo-7-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-17",
+   "source": "GSMArena",
+   "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php",
+   "title": "OnePlus Turbo 7 系列在中国发布，标准版配 10,000mAh 电池",
+   "summary": "Turbo 7 是一加首款 10,000mAh 电池手机，6.78 英寸 165Hz AMOLED、80W 快充、50MP 主摄 + 8MP 超广角；Turbo 7 Pro 搭载骁龙 8 Gen 5 与 200MP 主摄。",
+   "device_ids": []
   },
   {
    "id": "2026-12-16-poco-xiaomi-1212-prices-end-my",

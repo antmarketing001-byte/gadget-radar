@@ -1717,7 +1717,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store Flash Deal: 6+128GB (Purple / Black) RM999 (regular RM1,299) until 18 Dec; 6+256GB RM1,299, 8+256GB RM1,499"
+   "price_note": "vivo E-Store: the 6+128GB (Purple / Black) Flash Deal was due to end on 18 Dec but is still RM999 (regular RM1,299), with no new end date shown; 6+256GB RM1,299, 8+256GB RM1,499"
   },
   "xiaomi-17t": {
    "features": [
@@ -1834,7 +1834,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: 8+256GB cut to RM1,599 (struck-through RM1,999); 12+256GB RM2,199; no end date shown"
+   "price_note": "vivo E-Store: the 8+256GB price cut has ended, back to RM1,999; 12+256GB RM2,199"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -1865,7 +1865,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 8+128GB cut to RM1,199 (struck-through RM1,499), 8+256GB RM1,399 (struck-through RM1,599); no end date shown"
+   "price_note": "vivo E-Store: the price cut has ended, back to RM1,499 (8+128GB) / RM1,599 (8+256GB)"
   },
   "oppo-a6c": {
    "features": [
@@ -6243,7 +6243,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "OPPO official store price now RM129 (struck-through RM249), no end date shown"
+   "price_note": "OPPO official store price now RM149 (struck-through RM249), no end date shown"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6863,7 +6863,7 @@ window.RADAR_EN = {
     "Personalized Theme Pop-Ups",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "vivo Malaysia E-Store now RM69 (regular RM129); no end date shown"
+   "price_note": "vivo Malaysia E-Store now RM79 (regular RM129); no end date shown"
   },
   "iqoo-buds-pro": {
    "features": [
@@ -6952,7 +6952,7 @@ window.RADAR_EN = {
     "2 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "OPPO official store price now RM149 (struck-through RM249), no end date shown"
+   "price_note": "The RM149 offer on the OPPO official store has ended; back to RM249"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -8348,7 +8348,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou(B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 41mm Black Fluoroelastomer strap RM499 (regular RM899), Brown composite leather RM599 (regular RM1,099); 46mm RM549 (regular RM1,099)"
+   "price_note": "HUAWEI Store limited-time price until 31 Dec: only the 41mm Brown composite leather version is listed now, RM599 (regular RM1,099); the 41mm Black fluoroelastomer version (RM499) and the 46mm (RM549) are no longer listed on the store"
   },
   "huawei-watch-ultimate-design-royal-gold-edition": {
    "features": [
@@ -9779,7 +9779,7 @@ window.RADAR_EN = {
    ]
   },
   "huawei-pura-x-max": {
-   "price_note": "Pre-sale opened on HUAWEI Malaysia on 10 Dec: RM100 deposit (until 6 Jan 2027, 14:59), balance 6–20 Jan, shipping expected by 9 Jan; Malaysian price not announced yet",
+   "price_note": "Pre-sale opened on HUAWEI Malaysia on 10 Dec: RM100 deposit (until 6 Jan 2027, 14:59), balance 6–20 Jan, shipping expected by 9 Jan; Huawei confirmed the Malaysian launch for 6 Jan 2027; Malaysian price not announced yet",
    "specs": {
     "thickness_note": "Folded thickness excludes the camera module",
     "dimming": "PWM 1440 Hz",
@@ -9814,6 +9814,37 @@ window.RADAR_EN = {
    ],
    "ai_features": [
     "AI Copilot Demi 2.0"
+   ]
+  },
+  "huawei-watch-air": {
+   "price_note": "Pre-orders opened on HUAWEI Malaysia on 17 Dec (until 5 Jan 2027) ahead of the 6 Jan launch; pre-order buyers get an RM100 rebate plus gifts (extra strap, Health+ membership, 1-year Worry-Free Care, etc.); Malaysian price not announced yet",
+   "specs": {
+    "gps": "GPS (L1 + L5 dual-band)/GLONASS/BeiDou (B1I + B1C + B2a tri-band)/Galileo (E1 + E5a dual-band)/QZSS/NavIC"
+   },
+   "features": [
+    "Titanium alloy unibody, sapphire glass",
+    "6.9 mm thin, about 27 g (without strap)",
+    "110+ workout modes (incl. golf, running, cycling, racket sports)",
+    "Bluetooth calling (speaker + microphone)",
+    "NFC",
+    "Bluetooth 6.0",
+    "Wireless fast charging",
+    "Works with Android and iOS"
+   ],
+   "health": [
+    "30s Health Glance (11 indicators)",
+    "Physical Readiness Score",
+    "Advanced Sleep Analysis",
+    "ECG Analysis",
+    "Pulse Wave Arrhythmia Analysis",
+    "Arterial Stiffness Assessment",
+    "Diabetes Risk Study",
+    "Heart rate",
+    "Sleep monitoring",
+    "Stress monitoring"
+   ],
+   "ai_features": [
+    "AI Workout Analysis"
    ]
   }
  },
@@ -10605,6 +10636,34 @@ window.RADAR_EN = {
   "2026-12-13-xiaomi-18-pro-max-1tb-teaser-my": {
    "title": "Xiaomi Malaysia teases a 16+1TB Xiaomi 18 Pro Max",
    "summary": "Xiaomi Malaysia hinted \"16+1\", pointing to a 16GB+1TB Xiaomi 18 Pro Max; Malaysia currently only has the 12+256GB and 12+512GB models. Price and sale date are not announced, and mi.com does not list it yet."
+  },
+  "2026-12-19-iqoo-z11-buds-air-price-my": {
+   "title": "iQOO Z11 / Z11x price cuts end on the official store, back to RM1,999 / from RM1,499",
+   "summary": "On the vivo Malaysia E-Store the iQOO Z11 8+256GB is back to RM1,999 from RM1,599, and the Z11x is back to RM1,499 (8+128GB) / RM1,599 (8+256GB); iQOO Buds Air is now RM79 (regular RM129)."
+  },
+  "2026-12-19-oppo-enco-price-my": {
+   "title": "OPPO store earbud deals shrink: Enco Buds3s RM149, Enco Air4 back to RM249",
+   "summary": "On the OPPO Malaysia store the Enco Buds3s goes from RM129 to RM149 (struck-through RM249), and the Enco Air4's RM149 offer has ended, back to RM249."
+  },
+  "2026-12-18-galaxy-z-trifold-2-rumour": {
+   "title": "Samsung Galaxy Z TriFold 2 rumoured to get a bigger screen and keep its inward fold",
+   "summary": "The Elec reports the Galaxy Z TriFold 2's main screen will be wider, shorter and slightly larger, and that Samsung dropped a Z-shaped fold; the back may use carbon fibre or titanium, with about 40,000 units planned."
+  },
+  "2026-12-18-redmi-pad-3-china-launch": {
+   "title": "Redmi Pad 3 launches in China with a 10,000mAh battery",
+   "summary": "The Redmi Pad 3 keeps the Pad 2's 11-inch 2.5K 90Hz screen and Helio G100 Ultra; the main upgrade is a 10,000mAh battery (18W charging), with up to 8+256GB and a 3.5mm headphone jack."
+  },
+  "2026-12-18-nubia-z90-global-date-leak": {
+   "title": "nubia Z90 tipped for a 14 January global launch",
+   "summary": "Leaked material shows the nubia Z90 with Snapdragon 8 Elite Gen 5, a 200MP main camera and 64MP 3x periscope, a 7,100mAh battery, 80W wired / 50W wireless charging, a 7.62mm body and IP68/IP69."
+  },
+  "2026-12-17-huawei-pura-x-max-watch-air-my-date": {
+   "title": "Huawei Pura X Max and WATCH Air confirmed for 6 January in Malaysia, pre-orders open",
+   "summary": "Huawei confirmed the Pura X Max and WATCH Air launch in Malaysia on 6 January 2027; Pura X Max deposits come with gifts worth up to RM6,585, and WATCH Air pre-orders from 17 Dec to 5 Jan get an RM100 rebate plus gifts. Prices are not announced yet."
+  },
+  "2026-12-17-oneplus-turbo-7-china-launch": {
+   "title": "OnePlus Turbo 7 series launches in China; the standard model packs 10,000mAh",
+   "summary": "The Turbo 7 is OnePlus' first phone with a 10,000mAh battery, with a 6.78-inch 165Hz AMOLED, 80W charging and 50MP main + 8MP ultrawide cameras; the Turbo 7 Pro has Snapdragon 8 Gen 5 and a 200MP main camera."
   }
  }
 };
