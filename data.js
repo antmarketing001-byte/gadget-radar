@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-17T04:20:00+08:00",
+ "updated": "2026-12-18T08:48:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -745,7 +745,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 5499,
    "status": "在售",
-   "price_note": "12 月 8 日大马发布并开卖（12 月 16 日起发货）；vivo 官网首发价至 12 月 17 日：RM5,499 / RM5,899 / RM6,399，之后恢复 RM5,799（12+256GB）/ RM6,199（12+512GB）/ RM6,599（16+512GB）；另送 iQOO Buds、iQOO Cooler 等赠品",
+   "price_note": "12 月 8 日大马发布并开卖；原定至 12 月 17 日的 vivo 官网首发价 RM5,499 / RM5,899 / RM6,399 在 12 月 18 日仍有效，官网未标新的截止日期；原价 RM5,799（12+256GB）/ RM6,199（12+512GB）/ RM6,599（16+512GB）",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
@@ -793,27 +793,24 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 256,
      "price_myr": 5499,
-     "price_date": "2026-12-09",
-     "price_old": 5799,
-     "promo_until": "2026-12-17"
+     "price_date": "2026-12-18",
+     "price_old": 5799
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_myr": 5899,
-     "price_date": "2026-12-09",
-     "price_old": 6199,
-     "promo_until": "2026-12-17"
+     "price_date": "2026-12-18",
+     "price_old": 6199
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_myr": 6399,
-     "price_date": "2026-12-09",
-     "price_old": 6599,
-     "promo_until": "2026-12-17"
+     "price_date": "2026-12-18",
+     "price_old": 6599
     }
    ]
   },
@@ -825,25 +822,23 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "12 月 8 日大马发布并开卖（12 月 16 日起发货）；vivo 官网首发价至 12 月 17 日：RM2,999 / RM3,399，之后恢复 RM3,199（8+256GB）/ RM3,499（12+256GB）；另送 iQOO Buds 等赠品",
+   "price_note": "12 月 8 日大马发布并开卖；原定至 12 月 17 日的 vivo 官网首发价 RM2,999 / RM3,399 在 12 月 18 日仍有效，官网未标新的截止日期；原价 RM3,199（8+256GB）/ RM3,499（12+256GB）",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_myr": 2999,
-     "price_date": "2026-12-09",
-     "price_old": 3199,
-     "promo_until": "2026-12-17"
+     "price_date": "2026-12-18",
+     "price_old": 3199
     },
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_myr": 3399,
-     "price_date": "2026-12-09",
-     "price_old": 3499,
-     "promo_until": "2026-12-17"
+     "price_date": "2026-12-18",
+     "price_old": 3499
     }
    ],
    "specs": {
@@ -18263,7 +18258,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/tablet/redmi-pad-2.png",
-   "price_note": "",
+   "price_note": "mi.com 12 月 18 日起 8+256GB（Wi-Fi）降至 RM999（石墨灰仍标 RM1,099），与 4+256GB 同价；未标明是否限时",
    "variants": [
     {
      "label": "4+128GB",
@@ -18305,8 +18300,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1099,
-     "price_date": "2026-09-14",
+     "price_myr": 999,
+     "price_date": "2026-12-18",
      "ram_gb": 8,
      "storage_gb": 256
     },
@@ -18355,7 +18350,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/tablet/xiaomi-redmi-pad"
+    "https://nanoreview.net/en/tablet/xiaomi-redmi-pad",
+    "https://www.mi.com/my/product/redmi-pad-2/buy/"
    ]
   },
   {
@@ -27925,19 +27921,18 @@ window.RADAR_DATA = {
    "brand": "nubia",
    "model": "Neo 5 GT 5G AquaCore Cooling Edition",
    "launch_my": "2026-12-11",
-   "price_myr": 1699,
+   "price_myr": 1799,
    "status": "预购",
    "image": "img/phone/nubia-neo-5-gt-aquacore-cooling-edition.png",
-   "price_note": "nubia 官网商店早鸟预购价 RM1,699（建议零售价 RM1,985），预购期 12 月 11 日–2027 年 1 月 9 日，约 30 个工作日发货；另送 nubia 无线耳机（送完即止）",
+   "price_note": "nubia 官网商店预购价现为 RM1,799（建议零售价 RM1,985），早鸟价 RM1,699 已结束；仍为预购，约 30 天发货",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 1699,
+     "price_myr": 1799,
      "price_old": 1985,
-     "price_date": "2026-12-12",
-     "promo_until": "2027-01-09"
+     "price_date": "2026-12-18"
     }
    ],
    "specs": {
@@ -27984,6 +27979,49 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-18-nubia-aquacore-preorder-rm1799-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-18",
+   "source": "nubia Malaysia Store",
+   "url": "https://mys.nubia.com/products/nubia-neo-5-gt-cooling-edition",
+   "title": "nubia Neo 5 GT AquaCore 早鸟价结束，官网预购价调至 RM1,799",
+   "summary": "nubia 大马官网商店的 Neo 5 GT 5G AquaCore 液冷版（12+256GB）预购价由早鸟 RM1,699 调为 RM1,799，建议零售价 RM1,985，仍为预购、约 30 天发货。",
+   "device_ids": [
+    "nubia-neo-5-gt-aquacore-cooling-edition"
+   ]
+  },
+  {
+   "id": "2026-12-18-iqoo-16-launch-price-extended-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-18",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2787",
+   "title": "iQOO 16 / 16s 首发价延长：官网仍卖 RM5,499 / RM2,999 起",
+   "summary": "原定 12 月 17 日结束的 vivo 官网首发价在 12 月 18 日仍有效：iQOO 16 RM5,499 起（原价 RM5,799），iQOO 16s RM2,999 起（原价 RM3,199），官网未标新的截止日期。",
+   "device_ids": [
+    "iqoo-16",
+    "iqoo-16s"
+   ]
+  },
+  {
+   "id": "2026-12-18-redmi-pad-2-8-256-rm999-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2026-12-18",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/redmi-pad-2/buy/",
+   "title": "Redmi Pad 2 8+256GB 官网降至 RM999",
+   "summary": "mi.com 上 Redmi Pad 2（Wi-Fi）8+256GB 由 RM1,099 降至 RM999（石墨灰仍标 RM1,099），与 4+256GB 同价；4G 版价格不变。",
+   "device_ids": [
+    "redmi-pad-2"
+   ]
+  },
   {
    "id": "2026-12-17-poco-year-end-price-cut-my",
    "region": "MY",
@@ -28315,6 +28353,20 @@ window.RADAR_DATA = {
    "summary": "华为大马官网把 WATCH GT 6 41mm 黑色氟橡胶表带版标为 RM499（棕色复合皮表带 RM599），46mm 仍是 RM549，原价均 RM1,099；未写截止日期。",
    "device_ids": [
     "huawei-watch-gt-6"
+   ]
+  },
+  {
+   "id": "2026-12-13-xiaomi-18-pro-max-1tb-teaser-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-13",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/13/xiaomi-18-pro-max-with-16gb-ram-and-1tb-storage-is-coming-to-malaysia-soon/",
+   "title": "小米大马预热 Xiaomi 18 Pro Max 16+1TB 新版本",
+   "summary": "Xiaomi Malaysia 以「16+1」暗示将推出 Xiaomi 18 Pro Max 16GB+1TB 版本，目前大马只有 12+256GB / 12+512GB；售价与开卖日期未公布，mi.com 尚未上架。",
+   "device_ids": [
+    "xiaomi-18-pro-max"
    ]
   },
   {

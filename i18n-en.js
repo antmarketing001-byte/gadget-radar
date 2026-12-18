@@ -63,7 +63,7 @@ window.RADAR_EN = {
    ]
   },
   "iqoo-16": {
-   "price_note": "Launched and on sale in Malaysia from 8 December (shipping from 16 December); vivo E-Store launch prices until 17 December: RM5,499 / RM5,899 / RM6,399, then back to RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB); free iQOO Buds, iQOO Cooler and other gifts",
+   "price_note": "Launched and on sale in Malaysia on 8 December; the vivo E-Store launch prices RM5,499 / RM5,899 / RM6,399, first due to end on 17 December, were still live on 18 December with no new end date shown; regular prices RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB)",
    "features": [
     "Direct-drive power (bypasses the battery while gaming)",
     "5,000Hz touch sampling"
@@ -5867,7 +5867,8 @@ window.RADAR_EN = {
     "dimming": "PWM 14999 Hz",
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "From 18 Dec mi.com lists the 8+256GB (Wi-Fi) at RM999 (Graphite Gray still RM1,099), the same as the 4+256GB; no end date shown"
   },
   "redmi-pad-pro": {
    "features": [
@@ -9610,7 +9611,7 @@ window.RADAR_EN = {
    }
   },
   "iqoo-16s": {
-   "price_note": "Launched and on sale in Malaysia from 8 December (shipping from 16 December); vivo E-Store launch prices until 17 December: RM2,999 / RM3,399, then back to RM3,199 (8+256GB) / RM3,499 (12+256GB); free iQOO Buds and other gifts",
+   "price_note": "Launched and on sale in Malaysia on 8 December; the vivo E-Store launch prices RM2,999 / RM3,399, first due to end on 17 December, were still live on 18 December with no new end date shown; regular prices RM3,199 (8+256GB) / RM3,499 (12+256GB)",
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
@@ -9800,7 +9801,7 @@ window.RADAR_EN = {
    ]
   },
   "nubia-neo-5-gt-aquacore-cooling-edition": {
-   "price_note": "nubia official store early-bird pre-order price RM1,699 (RRP RM1,985); pre-order 11 Dec – 9 Jan 2027, ships in about 30 working days; free nubia wireless earphones while stocks last",
+   "price_note": "nubia official store pre-order price is now RM1,799 (RRP RM1,985); the RM1,699 early-bird price has ended; still a pre-order, ships in about 30 days",
    "specs": {
     "cooling": "AquaCore liquid cooling (piezoelectric micropump) + built-in fan + vapor chamber"
    },
@@ -10588,6 +10589,22 @@ window.RADAR_EN = {
   "2026-12-14-apple-iphone-18-18e-q1-2027": {
    "title": "Gurman: iPhone 18 and iPhone 18e to launch in Q1 2027",
    "summary": "Bloomberg's Mark Gurman says Apple will launch the iPhone 18, iPhone 18e and new MacBooks by March 2027, with three iPads following in the first half of the year."
+  },
+  "2026-12-18-nubia-aquacore-preorder-rm1799-my": {
+   "title": "nubia Neo 5 GT AquaCore early-bird price ends, store pre-order price now RM1,799",
+   "summary": "The nubia Malaysia store now lists the Neo 5 GT 5G AquaCore Liquid Cooling Edition (12+256GB) at RM1,799 for pre-order, up from the RM1,699 early-bird price (RRP RM1,985); it is still a pre-order shipping in about 30 days."
+  },
+  "2026-12-18-iqoo-16-launch-price-extended-my": {
+   "title": "iQOO 16 / 16s launch prices extended: still from RM5,499 / RM2,999 on the official store",
+   "summary": "The vivo E-Store launch prices that were due to end on 17 December were still live on 18 December: iQOO 16 from RM5,499 (regular RM5,799) and iQOO 16s from RM2,999 (regular RM3,199), with no new end date shown."
+  },
+  "2026-12-18-redmi-pad-2-8-256-rm999-my": {
+   "title": "Redmi Pad 2 8+256GB drops to RM999 on mi.com",
+   "summary": "mi.com now sells the Redmi Pad 2 (Wi-Fi) 8+256GB at RM999, down from RM1,099 (Graphite Gray still RM1,099), the same as the 4+256GB; 4G prices are unchanged."
+  },
+  "2026-12-13-xiaomi-18-pro-max-1tb-teaser-my": {
+   "title": "Xiaomi Malaysia teases a 16+1TB Xiaomi 18 Pro Max",
+   "summary": "Xiaomi Malaysia hinted \"16+1\", pointing to a 16GB+1TB Xiaomi 18 Pro Max; Malaysia currently only has the 12+256GB and 12+512GB models. Price and sale date are not announced, and mi.com does not list it yet."
   }
  }
 };
