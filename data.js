@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-19T04:22:00+08:00",
+ "updated": "2026-12-20T04:22:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -4615,24 +4615,17 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "600 Pro MOLLY Limited Edition",
    "launch_my": "2026-06",
-   "price_myr": 3099,
+   "price_myr": 3999,
    "status": "在售",
    "image": "img/phone/honor-600-pro-molly-limited-edition.png",
-   "price_note": "HONOR 官网现价 RM3,099（12+256GB，新增版本）/ RM3,299（12+512GB，此前 RM3,999）；结账另可用优惠码 AMYMolly2026 减 RM200",
+   "price_note": "HONOR 官网现价 RM3,999（12+512GB，MOLLY 限量版只有这一个版本）",
    "variants": [
     {
-     "label": "12+256GB",
-     "ram_gb": 12,
-     "storage_gb": 256,
-     "price_myr": 3099,
-     "price_date": "2026-12-17"
-    },
-    {
      "label": "12+512GB",
-     "price_myr": 3299,
-     "price_date": "2026-12-17",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_myr": 3999,
+     "price_date": "2026-12-20"
     }
    ],
    "specs": {
@@ -5384,16 +5377,16 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "Y31s 5G",
    "launch_my": "2026-06",
-   "price_myr": 999,
+   "price_myr": 1099,
    "status": "在售",
-   "price_note": "vivo 官网 6+128GB（紫 / 黑）Flash Deal 原定 12 月 18 日结束，现仍卖 RM999（原价 RM1,299），未写新的截止日期；6+256GB RM1,299、8+256GB RM1,499",
+   "price_note": "vivo 官网 6+128GB Flash Deal 结束，现价 RM1,099（原价 RM1,299）；6+256GB RM1,299、8+256GB RM1,499",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 999,
+     "price_myr": 1099,
      "price_old": 1299,
      "launch_my": "2026-08",
-     "price_date": "2026-12-11",
+     "price_date": "2026-12-20",
      "ram_gb": 6,
      "storage_gb": 128
     },
@@ -5715,17 +5708,18 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11 5G",
    "launch_my": "2026-05",
-   "price_myr": 1999,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网 E-Store 8+256GB 降价结束，恢复 RM1,999；12+256GB RM2,199",
+   "price_note": "vivo 官网 E-Store 8+256GB 再降至 RM1,599（划线价 RM1,999，目前缺货）；12+256GB RM2,199；未注明截止日期",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1999,
-     "price_date": "2026-12-19",
+     "price_myr": 1599,
+     "price_date": "2026-12-20",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1999
     },
     {
      "label": "12+256GB",
@@ -5795,17 +5789,18 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11x 5G",
    "launch_my": "2026-05",
-   "price_myr": 1499,
+   "price_myr": 1199,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网 E-Store 降价结束，恢复 RM1,499（8+128GB）/ RM1,599（8+256GB）",
+   "price_note": "vivo 官网 E-Store 8+128GB 再降至 RM1,199（划线价 RM1,499）；8+256GB RM1,599；未注明截止日期",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1499,
-     "price_date": "2026-12-19",
+     "price_myr": 1199,
+     "price_date": "2026-12-20",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 1499
     },
     {
      "label": "8+256GB",
@@ -14259,16 +14254,16 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X Fold5",
    "launch_my": null,
-   "price_myr": 4999,
+   "price_myr": 5999,
    "status": "在售",
    "image": "img/phone/vivo-x-fold5.png",
-   "price_note": "vivo 官网 E-Store：16+512GB 降至 RM4,999（划线价 RM6,999）；未注明截止日期",
+   "price_note": "vivo 官网 E-Store：16+512GB 现价 RM5,999（划线价 RM6,999，此前优惠价 RM4,999）；未注明截止日期",
    "variants": [
     {
      "label": "16+512GB",
-     "price_myr": 4999,
+     "price_myr": 5999,
      "price_old": 6999,
-     "price_date": "2026-12-13",
+     "price_date": "2026-12-20",
      "ram_gb": 16,
      "storage_gb": 512
     }
@@ -14775,9 +14770,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Plus Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 3999,
+   "price_myr": 3699,
    "status": "在售",
-   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM3,999（含翻盖键盘与 Tab Pen Pro 2），目前缺货",
+   "price_note": "联想官网 New Year Sale：结账用 eCoupon NYSALE 现价 RM3,699（含翻盖键盘与 Tab Pen Pro 2），此前 RM3,999；官网参考价 RM4,799，未注明截止日期",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro",
@@ -14812,7 +14807,8 @@ window.RADAR_DATA = {
     "https://www.lenovo.com/my/en/tablets/"
    ],
    "image": "img/tablet/yoga-tab-plus-gen2.png",
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-20",
+   "price_old": 3999
   },
   {
    "id": "legion-tab-gen5",
@@ -14820,9 +14816,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Legion Tab Gen 5 (8.8″)",
    "launch_my": "2026-11-03",
-   "price_myr": 3399,
+   "price_myr": 3599,
    "status": "在售",
-   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM3,399（含保护套与贴膜），目前缺货",
+   "price_note": "联想官网已恢复供货：结账用 eCoupon NYSALE 现价 RM3,599（含保护套与贴膜），此前标价 RM3,399；官网参考价 RM4,599",
    "specs": {
     "display_size_in": 8.8,
     "display_type": "IPS LCD",
@@ -14857,7 +14853,7 @@ window.RADAR_DATA = {
     "https://www.lenovo.com/my/en/tablets/"
    ],
    "image": "img/tablet/legion-tab-gen5.png",
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-20"
   },
   {
    "id": "oppo-pad-mini",
@@ -27278,7 +27274,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "即将上市",
    "image": "img/earbuds/sony-mdr-3r.png",
-   "price_note": "有线耳机（USB-C）；Sony 大马官网：银色 RM299、另一款 RM399，均显示「Notify Me」，官网标示预计 2027 年 1 月到货",
+   "price_note": "有线耳机（USB-C）；Sony 大马官网：银色 RM299、另一款 RM399，均显示「Notify Me」，官网标示预计 2027 年 2 月底到货",
    "variants": [
     {
      "label": "银色",
@@ -27527,10 +27523,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2899,
+   "price_myr": 2659,
    "status": "在售",
    "image": "img/tablet/lenovo-yoga-tab-gen2.png",
-   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,899（含二合一键盘套装与 Tab Pen Pro 2）",
+   "price_note": "联想官网 New Year Sale：结账用 eCoupon NYSALE 现价 RM2,659（含二合一键盘套装与 Tab Pen Pro 2），此前 RM2,899；官网参考价 RM3,899，未注明截止日期",
    "specs": {
     "display_size_in": 11,
     "display_type": "PureSight Pro",
@@ -27565,7 +27561,8 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-20",
+   "price_old": 2899
   },
   {
    "id": "lenovo-idea-tab-pro-gen2",
@@ -27573,10 +27570,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Idea Tab Pro Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 2299,
+   "price_myr": 1999,
    "status": "在售",
    "image": "img/tablet/lenovo-idea-tab-pro-gen2.png",
-   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,299（入门套装，含二合一键盘与 Tab Pen Plus）",
+   "price_note": "联想官网 New Year Sale：结账用 eCoupon NYSALE 现价 RM1,999（含二合一键盘与 Tab Pen Plus），此前 RM2,299；官网参考价 RM2,499，未注明截止日期",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro · Dolby Vision",
@@ -27616,7 +27613,8 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-20",
+   "price_old": 2299
   },
   {
    "id": "lenovo-tab-plus-gen2",
@@ -27624,10 +27622,10 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Tab Plus Gen 2",
    "launch_my": "2026-06",
-   "price_myr": 2299,
+   "price_myr": 1929,
    "status": "在售",
    "image": "img/tablet/lenovo-tab-plus-gen2.png",
-   "price_note": "联想官网 12.12 优惠结束，恢复标价 RM2,299（附带肩带收纳包）",
+   "price_note": "联想官网 New Year Sale：结账用 eCoupon NYSALE 现价 RM1,929（附带肩带收纳包），此前 RM2,299；官网参考价 RM2,799，未注明截止日期",
    "specs": {
     "display_size_in": 12.1,
     "display_type": "LCD · Dolby Vision · HDR10",
@@ -27662,7 +27660,8 @@ window.RADAR_DATA = {
     "https://pokde.net/gadget/tablet/lenovo-tablet-lineup-malaysia-launch",
     "https://www.lenovo.com/my/en/tablets/"
    ],
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-20",
+   "price_old": 2299
   },
   {
    "id": "oppo-watch-5",
@@ -28026,6 +28025,56 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-20-vivo-xfold5-iqoo-z11x-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-20",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2536",
+   "title": "vivo 官网调价：X Fold5 回到 RM5,999，iQOO Z11x 再降至 RM1,199",
+   "summary": "vivo 大马官网 E-Store：X Fold5 16+512GB 由 RM4,999 调至 RM5,999（划线价 RM6,999）；iQOO Z11x 8+128GB 再降至 RM1,199，Z11 8+256GB 标 RM1,599（目前缺货）；Y31s 5G 6+128GB 闪购结束，现价 RM1,099。",
+   "device_ids": [
+    "vivo-x-fold5",
+    "iqoo-z11x-5g",
+    "iqoo-z11-5g",
+    "vivo-y31s-5g"
+   ]
+  },
+  {
+   "id": "2026-12-20-lenovo-new-year-sale-tablets-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "优惠",
+   "date": "2026-12-20",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/tablets/",
+   "title": "联想官网新年优惠：Yoga Tab Plus Gen 2 套装 RM3,699，Tab Plus Gen 2 RM1,929",
+   "summary": "联想大马官网 New Year Sale 平板套装结账用 eCoupon NYSALE：Yoga Tab Plus Gen 2 RM3,699、Yoga Tab Gen 2 RM2,659、Idea Tab Pro Gen 2 RM1,999、Tab Plus Gen 2 RM1,929；Legion Tab Gen 5 恢复供货，现价 RM3,599；未注明截止日期。",
+   "device_ids": [
+    "yoga-tab-plus-gen2",
+    "lenovo-yoga-tab-gen2",
+    "lenovo-idea-tab-pro-gen2",
+    "lenovo-tab-plus-gen2",
+    "legion-tab-gen5"
+   ]
+  },
+  {
+   "id": "2026-12-20-honor-600-pro-molly-price-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-20",
+   "source": "HONOR Malaysia",
+   "url": "https://www.honor.com/my/phones/honor-600-pro-molly/buy/",
+   "title": "HONOR 600 Pro MOLLY 限量版官网价为 RM3,999",
+   "summary": "HONOR 大马官网的 MOLLY 限量版只有 12+512GB 一个版本，现价 RM3,999；RM3,099 / RM3,299 是普通版 HONOR 600 Pro（12+256GB / 12+512GB）的官网价。",
+   "device_ids": [
+    "honor-600-pro-molly-limited-edition",
+    "honor-600-pro"
+   ]
+  },
+  {
    "id": "2026-12-19-iqoo-z11-buds-air-price-my",
    "region": "MY",
    "category": "phone",
@@ -28055,6 +28104,18 @@ window.RADAR_DATA = {
     "oppo-enco-buds3s",
     "oppo-enco-air4"
    ]
+  },
+  {
+   "id": "2026-12-19-apple-micron-memory-partnership",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-19",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411964/apple-and-micron-enter-partnership-with-us8-5-billion-investment-into-us-made-chips/",
+   "title": "苹果与美光扩大合作，约 85 亿美元在美国生产内存",
+   "summary": "苹果与美光宣布扩大合作，预计共投入约 85 亿美元，在美光弗吉尼亚州工厂生产苹果首批 LPDDR5X 内存，计划 2028 至 2030 年生产，以减少对涨价中的内存市场的依赖。",
+   "device_ids": []
   },
   {
    "id": "2026-12-18-nubia-aquacore-preorder-rm1799-my",

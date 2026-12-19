@@ -1401,7 +1401,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS 5-star premium performance"
    },
-   "price_note": "HONOR official store price now RM3,099 (12+256GB, newly added) / RM3,299 (12+512GB, previously RM3,999); voucher code AMYMolly2026 takes another RM200 off at checkout"
+   "price_note": "HONOR store price RM3,999 (12+512GB, the only version of the MOLLY Limited Edition)"
   },
   "honor-magic-v6": {
    "features": [
@@ -1717,7 +1717,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: the 6+128GB (Purple / Black) Flash Deal was due to end on 18 Dec but is still RM999 (regular RM1,299), with no new end date shown; 6+256GB RM1,299, 8+256GB RM1,499"
+   "price_note": "vivo store: the 6+128GB Flash Deal has ended, now RM1,099 (regular RM1,299); 6+256GB RM1,299, 8+256GB RM1,499"
   },
   "xiaomi-17t": {
    "features": [
@@ -1834,7 +1834,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: the 8+256GB price cut has ended, back to RM1,999; 12+256GB RM2,199"
+   "price_note": "vivo E-Store: 8+256GB cut again to RM1,599 (struck-through RM1,999, currently out of stock); 12+256GB RM2,199; no end date stated"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -1865,7 +1865,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: the price cut has ended, back to RM1,499 (8+128GB) / RM1,599 (8+256GB)"
+   "price_note": "vivo E-Store: 8+128GB cut again to RM1,199 (struck-through RM1,499); 8+256GB RM1,599; no end date stated"
   },
   "oppo-a6c": {
    "features": [
@@ -4717,7 +4717,7 @@ window.RADAR_EN = {
     "thickness_note": "Some colours 9.7 / 4.55 mm, 226 g",
     "certs": "TÜV Rheinland Full Care Display"
    },
-   "price_note": "vivo E-Store: 16+512GB cut to RM4,999 (struck-through RM6,999); no end date shown"
+   "price_note": "vivo E-Store: 16+512GB now RM5,999 (struck-through RM6,999; the earlier deal price was RM4,999); no end date stated"
   },
   "vivo-x200-pro": {
    "features": [
@@ -4879,7 +4879,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM3,999 (with clamshell keyboard and Tab Pen Pro 2); currently sold out",
+   "price_note": "Lenovo.com New Year Sale: RM3,699 with eCoupon NYSALE at checkout (with clamshell keyboard and Tab Pen Pro 2), previously RM3,999; reference value RM4,799; no end date stated",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -4890,7 +4890,7 @@ window.RADAR_EN = {
    }
   },
   "legion-tab-gen5": {
-   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM3,399 (with folio case and film); currently sold out",
+   "price_note": "Back in stock on Lenovo.com: RM3,599 with eCoupon NYSALE at checkout (with folio case and film), previously listed at RM3,399; reference value RM4,599",
    "ai_features": [
     "Lenovo AI Engine+: game audio boost, call noise reduction, scene-based touch tuning"
    ],
@@ -9407,7 +9407,7 @@ window.RADAR_EN = {
    }
   },
   "sony-mdr-3r": {
-   "price_note": "Wired USB-C headphones; Sony Malaysia store: silver RM299, the other version RM399, both showing \"Notify Me\", with arrival estimated for Jan 2027",
+   "price_note": "Wired USB-C headphones; Sony Malaysia store: silver RM299, the other version RM399, both showing \"Notify Me\", with arrival now estimated for end of Feb 2027",
    "features": [
     "Wired USB-C, no charging or pairing",
     "In-line remote and mic",
@@ -9435,7 +9435,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-yoga-tab-gen2": {
-   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,899 (with 2-in-1 keyboard pack and Tab Pen Pro 2)",
+   "price_note": "Lenovo.com New Year Sale: RM2,659 with eCoupon NYSALE at checkout (with 2-in-1 keyboard pack and Tab Pen Pro 2), previously RM2,899; reference value RM3,899; no end date stated",
    "features": [
     "Detachable 2-in-1 keyboard",
     "microSD up to 2TB",
@@ -9446,7 +9446,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-idea-tab-pro-gen2": {
-   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,299 (starter bundle with 2-in-1 keyboard and Tab Pen Plus)",
+   "price_note": "Lenovo.com New Year Sale: RM1,999 with eCoupon NYSALE at checkout (with 2-in-1 keyboard and Tab Pen Plus), previously RM2,299; reference value RM2,499; no end date stated",
    "features": [
     "Optional matte anti-glare display",
     "Smart Key on the keyboard",
@@ -9463,7 +9463,7 @@ window.RADAR_EN = {
    }
   },
   "lenovo-tab-plus-gen2": {
-   "price_note": "Lenovo.com 12.12 sale over; back to the list price RM2,299 (with sleeve)",
+   "price_note": "Lenovo.com New Year Sale: RM1,929 with eCoupon NYSALE at checkout (with sleeve), previously RM2,299; reference value RM2,799; no end date stated",
    "features": [
     "360° rotating kickstand",
     "Bluetooth speaker mode",
@@ -10664,6 +10664,22 @@ window.RADAR_EN = {
   "2026-12-17-oneplus-turbo-7-china-launch": {
    "title": "OnePlus Turbo 7 series launches in China; the standard model packs 10,000mAh",
    "summary": "The Turbo 7 is OnePlus' first phone with a 10,000mAh battery, with a 6.78-inch 165Hz AMOLED, 80W charging and 50MP main + 8MP ultrawide cameras; the Turbo 7 Pro has Snapdragon 8 Gen 5 and a 200MP main camera."
+  },
+  "2026-12-20-vivo-xfold5-iqoo-z11x-price-my": {
+   "title": "vivo store price changes: X Fold5 back to RM5,999, iQOO Z11x cut again to RM1,199",
+   "summary": "vivo Malaysia E-Store: the X Fold5 16+512GB goes from RM4,999 to RM5,999 (struck-through RM6,999); the iQOO Z11x 8+128GB is cut again to RM1,199 and the Z11 8+256GB is listed at RM1,599 (currently out of stock); the Y31s 5G 6+128GB flash deal has ended, now RM1,099."
+  },
+  "2026-12-20-lenovo-new-year-sale-tablets-my": {
+   "title": "Lenovo New Year Sale: Yoga Tab Plus Gen 2 bundle RM3,699, Tab Plus Gen 2 RM1,929",
+   "summary": "Lenovo.com Malaysia New Year Sale tablet bundles with eCoupon NYSALE at checkout: Yoga Tab Plus Gen 2 RM3,699, Yoga Tab Gen 2 RM2,659, Idea Tab Pro Gen 2 RM1,999, Tab Plus Gen 2 RM1,929; Legion Tab Gen 5 is back in stock at RM3,599; no end date stated."
+  },
+  "2026-12-20-honor-600-pro-molly-price-my": {
+   "title": "HONOR 600 Pro MOLLY Limited Edition is RM3,999 on the official store",
+   "summary": "On HONOR Malaysia's store the MOLLY Limited Edition comes only as 12+512GB and costs RM3,999; RM3,099 / RM3,299 are the official prices of the regular HONOR 600 Pro (12+256GB / 12+512GB)."
+  },
+  "2026-12-19-apple-micron-memory-partnership": {
+   "title": "Apple and Micron expand partnership with about US$8.5 billion for US-made memory",
+   "summary": "Apple and Micron announced an expanded partnership worth an estimated US$8.5 billion, under which Micron's Virginia plant will make Apple's first batch of LPDDR5X memory from 2028 to 2030, reducing Apple's reliance on a memory market where prices keep rising."
   }
  }
 };
