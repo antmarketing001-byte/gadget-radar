@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-21T04:18:00+08:00",
+ "updated": "2026-12-22T04:17:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -890,14 +890,14 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro",
    "launch_my": "2026-10-27",
-   "price_myr": 5099,
+   "price_myr": 5799,
    "status": "在售",
-   "price_note": "vivo 官网 E-Store 再降至 RM5,099（划线价 RM5,999），截止日期未注明",
+   "price_note": "vivo 官网 E-Store 现价 RM5,799（划线价 RM5,999），此前优惠价 RM5,099 已结束；未注明截止日期",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5099,
-     "price_date": "2026-12-11",
+     "price_myr": 5799,
+     "price_date": "2026-12-22",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 5999
@@ -28024,6 +28024,51 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-22-vivo-x500-pro-rm5799-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-22",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2743",
+   "title": "vivo X500 Pro 官网优惠结束，回到 RM5,799",
+   "summary": "vivo 大马官网 E-Store：X500 Pro 12+256GB 由 12 月 11 日起的 RM5,099 调回 RM5,799（划线价 RM5,999）；X500 Pro Max 仍为 RM6,199 起。",
+   "device_ids": [
+    "vivo-x500-pro"
+   ]
+  },
+  {
+   "id": "2026-12-21-samsung-buds-active-galaxy-studio-bluetooth-sig",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "传闻",
+   "date": "2026-12-21",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/411980/samsung-buds-active-studio-bluetooth/",
+   "title": "三星 Galaxy Buds Active 与 Galaxy Studio 头戴耳机通过蓝牙认证",
+   "summary": "型号 SM-R545 的 Galaxy Buds Active（IP68 运动耳机）与 SM-U700 的 Galaxy Studio 头戴耳机（支持头部追踪、3.5mm 与 USB-C 有线）已通过蓝牙 SIG 认证，离发布更近一步；售价与上市日期未公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-21-soyacincau-awards-2026-best-phones",
+   "region": "MY",
+   "category": "phone",
+   "kind": "评测",
+   "date": "2026-12-21",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/21/soyacincau-awards-2026-the-best-phones-of-the-year/",
+   "title": "SoyaCincau 2026 年度最佳手机：iPhone 18 Pro Max 夺旗舰金奖",
+   "summary": "大马科技媒体 SoyaCincau 年度评选：旗舰组 iPhone 18 Pro Max 金奖、OPPO Find X10 Pro Max 银奖、vivo X500 Pro Max 铜奖；折叠屏组 Galaxy Z Fold8 金奖、OPPO Find N6 银奖、HONOR Magic V6 铜奖。",
+   "device_ids": [
+    "iphone-18-pro-max",
+    "oppo-find-x10-pro-max",
+    "vivo-x500-pro-max",
+    "galaxy-z-fold8",
+    "oppo-find-n6",
+    "honor-magic-v6"
+   ]
+  },
   {
    "id": "2026-12-20-vivo-xfold5-iqoo-z11x-price-my",
    "region": "MY",

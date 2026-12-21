@@ -94,7 +94,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "vivo E-Store cut it again to RM5,099 (struck-through RM5,999); no end date shown"
+   "price_note": "vivo E-Store now RM5,799 (struck-through RM5,999); the earlier RM5,099 deal has ended; no end date stated"
   },
   "vivo-x500": {
    "features": [
@@ -10680,6 +10680,18 @@ window.RADAR_EN = {
   "2026-12-19-apple-micron-memory-partnership": {
    "title": "Apple and Micron expand partnership with about US$8.5 billion for US-made memory",
    "summary": "Apple and Micron announced an expanded partnership worth an estimated US$8.5 billion, under which Micron's Virginia plant will make Apple's first batch of LPDDR5X memory from 2028 to 2030, reducing Apple's reliance on a memory market where prices keep rising."
+  },
+  "2026-12-22-vivo-x500-pro-rm5799-my": {
+   "title": "vivo X500 Pro store deal ends, back to RM5,799",
+   "summary": "vivo Malaysia E-Store: the X500 Pro 12+256GB goes from the RM5,099 price it had since 11 December back to RM5,799 (struck-through RM5,999); the X500 Pro Max still starts at RM6,199."
+  },
+  "2026-12-21-samsung-buds-active-galaxy-studio-bluetooth-sig": {
+   "title": "Samsung Galaxy Buds Active and Galaxy Studio headphones pass Bluetooth certification",
+   "summary": "The Galaxy Buds Active (SM-R545, IP68 workout earbuds) and the Galaxy Studio headphones (SM-U700, with head tracking and 3.5 mm / USB-C wired audio) have been Bluetooth SIG certified, a step closer to launch; price and release date are not announced."
+  },
+  "2026-12-21-soyacincau-awards-2026-best-phones": {
+   "title": "SoyaCincau Awards 2026 best phones: iPhone 18 Pro Max takes flagship gold",
+   "summary": "Malaysian tech site SoyaCincau's awards: in the flagship category the iPhone 18 Pro Max wins Gold, the OPPO Find X10 Pro Max Silver and the vivo X500 Pro Max Bronze; among foldables the Galaxy Z Fold8 wins Gold, the OPPO Find N6 Silver and the HONOR Magic V6 Bronze."
   }
  }
 };
