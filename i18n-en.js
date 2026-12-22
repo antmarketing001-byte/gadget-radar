@@ -1160,7 +1160,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "HUAWEI Store limited-time prices until 31 Dec: 12+256GB RM2,999, 12+512GB RM3,299, then back to RM3,699 / RM3,999"
+   "price_note": "HUAWEI Store limited-time prices until 23 Dec: 12+256GB RM2,999, 12+512GB RM3,299, then back to RM3,699 / RM3,999"
   },
   "huawei-pura-90s-pro-max": {
    "features": [
@@ -1799,7 +1799,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
-   }
+   },
+   "price_note": "Infinix festive price RM1,899 (12+256GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "iqoo-z11-5g": {
    "features": [
@@ -2482,7 +2483,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Infinix festive price RM2,999 (12+512GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "infinix-note-60-pro": {
    "features": [
@@ -2506,7 +2508,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Infinix festive price RM1,499 (8+256GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "iqoo-15r": {
    "features": [
@@ -2840,7 +2843,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store 12.12 Special: 8+256GB RM1,199 (struck-through RM1,599); no end date shown"
+   "price_note": "vivo E-Store 12.12 Special has ended: 8+256GB back to RM1,599; 6+128GB now RM799 (struck-through RM899)"
   },
   "xiaomi-leica-leitzphone-powered-by-xiaomi": {
    "features": [
@@ -2967,7 +2970,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Infinix festive price RM1,099 (8+256GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "redmagic-11-air": {
    "features": [
@@ -3081,7 +3085,7 @@ window.RADAR_EN = {
     "dimming": "PWM 1440 Hz",
     "cooling": "Vapor chamber 3,550 mm²"
    },
-   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 until 31 Dec"
+   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 until 23 Dec"
   },
   "oppo-a6x": {
    "features": [
@@ -5178,7 +5182,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "TÜV Rheinland Flicker Free"
    },
-   "price_note": "HUAWEI Store limited-time price RM1,599 (regular RM2,199) until 31 Dec"
+   "price_note": "HUAWEI Store shows \"no longer available\" on 23 Dec; the last limited-time price was RM1,599 (regular RM2,199)"
   },
   "huawei-matepad-mini-papermatte-edition": {
    "features": [
@@ -5482,7 +5486,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
    },
-   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 until 31 Dec"
+   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 until 23 Dec"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5504,7 +5508,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
    },
-   "price_note": "HUAWEI Store limited-time price RM1,599 (8+256GB) until 31 Dec, then back to RM1,899"
+   "price_note": "HUAWEI Store limited-time price RM1,599 (8+256GB) until 23 Dec, then back to RM1,899"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -5552,7 +5556,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "certs": "TÜV Rheinland Low Blue Light"
-   }
+   },
+   "price_note": "Infinix festive price RM699 (4+128GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "infinix-xpad-edge": {
    "features": [
@@ -5576,7 +5581,8 @@ window.RADAR_EN = {
     "AI Summary",
     "AI Writing",
     "AI Art"
-   ]
+   ],
+   "price_note": "Infinix festive price RM1,499 (8+256GB) from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "infinix-xpad-gt": {
    "features": [
@@ -6214,7 +6220,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm multi-hole equalization dynamic driver, 20–40000 Hz"
    },
-   "price_note": "HUAWEI Store price RM399 (struck-through RM499), until 31 Dec"
+   "price_note": "HUAWEI Store price RM399 (struck-through RM499), until 23 Dec"
   },
   "nothing-ear-3a": {
    "features": [
@@ -6635,7 +6641,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM699, regular price RM749 until 31 Dec"
+   "price_note": "HUAWEI Store promo price RM699, regular price RM749 until 23 Dec"
   },
   "redmi-buds-8-lite": {
    "features": [
@@ -6789,7 +6795,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm quad-magnet dynamic driver unit, 20 Hz to 40 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM299, regular price RM329 until 31 Dec"
+   "price_note": "HUAWEI Store promo price RM299, regular price RM329 until 23 Dec"
   },
   "huawei-freebuds-se-4-anc": {
    "features": [
@@ -7559,7 +7565,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer, Gyroscope, Magnetometer, Optical heart rate, Barometer"
    },
-   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199), until 31 Dec"
+   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199), until 23 Dec"
   },
   "huawei-watch-gt-7-pro": {
    "features": [
@@ -7586,7 +7592,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer sensor, Gyroscope sensor, Magnetometer, Optical heart rate"
    },
-   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499), until 31 Dec"
+   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499), until 23 Dec"
   },
   "redmi-watch-6-active": {
    "features": [
@@ -7901,7 +7907,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 31 Dec"
+   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 30 Dec"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -7928,7 +7934,7 @@ window.RADAR_EN = {
     "water": "Mid-frame: Aluminum alloy, Bezel: Titanium alloy, 5 ATM",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099), until 31 Dec"
+   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099), until 23 Dec"
   },
   "huawei-watch-ultimate-design-spring-edition": {
    "features": [
@@ -7997,7 +8003,7 @@ window.RADAR_EN = {
     "water": "5 ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store limited-time price RM1,099 (regular RM1,499) until 31 Dec"
+   "price_note": "HUAWEI Store limited-time price RM1,099 (regular RM1,499) until 23 Dec"
   },
   "oppo-watch-x3": {
    "features": [
@@ -8050,7 +8056,7 @@ window.RADAR_EN = {
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
    ],
-   "price_note": "Huawei store limited-time price ended on 14 Dec; polymer-case version back to RM189; aluminium-case version RM199 (regular RM219) until 31 Dec"
+   "price_note": "Huawei store limited-time price ended on 14 Dec; polymer-case version back to RM189; aluminium-case version RM199 (regular RM219) until 30 Dec"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -8280,7 +8286,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 until 31 Dec"
+   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 until 23 Dec"
   },
   "huawei-watch-fit-4": {
    "features": [
@@ -8297,7 +8303,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM499 (regular RM599, non-NFC version) until 31 Dec"
+   "price_note": "Huawei store limited-time price RM499 (regular RM599, non-NFC version) until 30 Dec"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8314,7 +8320,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM549 (regular RM599, NFC version) until 31 Dec"
+   "price_note": "Huawei store limited-time price RM549 (regular RM599, NFC version) until 30 Dec"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -8421,7 +8427,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "gps": "Built-in Multi-GNSS"
-   }
+   },
+   "price_note": "Infinix festive price RM299 from 12 Dec 2026 to 9 Jan 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores"
   },
   "infinix-xband": {
    "features": [
@@ -9803,7 +9810,8 @@ window.RADAR_EN = {
   "nubia-neo-5-gt-aquacore-cooling-edition": {
    "price_note": "nubia official store pre-order price is now RM1,799 (RRP RM1,985); the RM1,699 early-bird price has ended; still a pre-order, ships in about 30 days",
    "specs": {
-    "cooling": "AquaCore liquid cooling (piezoelectric micropump) + built-in fan + vapor chamber"
+    "cooling": "AquaCore liquid cooling (piezoelectric micropump) + built-in fan + vapor chamber",
+    "speakers": "Stereo speakers · DTS:X Ultra"
    },
    "features": [
     "AquaCore liquid + air dual active cooling",
@@ -9846,6 +9854,21 @@ window.RADAR_EN = {
    "ai_features": [
     "AI Workout Analysis"
    ]
+  },
+  "huawei-freeclip-2-color-play": {
+   "features": [
+    "Red and blue Acoustic Balls",
+    "Red, blue and yellow decorative clips",
+    "Bright yellow charging case",
+    "Airy C-bridge Design",
+    "Adaptive Volume",
+    "Crystal-clear Calls",
+    "Dual-device Connections"
+   ],
+   "specs": {
+    "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
+   },
+   "price_note": "HUAWEI Malaysia store opened the pre-sale on 15 Dec: RM50 deposit (until 6 Jan 2027, 14:59), balance due 6–20 Jan; official launch on 6 Jan with pre-order gifts worth up to RM149; Malaysian price not announced yet"
   }
  },
  "news": {
@@ -10692,6 +10715,38 @@ window.RADAR_EN = {
   "2026-12-21-soyacincau-awards-2026-best-phones": {
    "title": "SoyaCincau Awards 2026 best phones: iPhone 18 Pro Max takes flagship gold",
    "summary": "Malaysian tech site SoyaCincau's awards: in the flagship category the iPhone 18 Pro Max wins Gold, the OPPO Find X10 Pro Max Silver and the vivo X500 Pro Max Bronze; among foldables the Galaxy Z Fold8 wins Gold, the OPPO Find N6 Silver and the HONOR Magic V6 Bronze."
+  },
+  "2026-12-23-huawei-year-end-deals-end-dates-my": {
+   "title": "Several HUAWEI Store year-end deals now end on 23 December",
+   "summary": "The HUAWEI Malaysia store has moved the end date of its deals on the Pura 90s Pro (from RM2,999), Pura 90s Pro Max (RM4,499), Mate X7 (RM6,688), MatePad Air, WATCH GT 7 and more from 31 to 23 December; the WATCH FIT 4 and FIT 5 deals now end on 30 December. Prices are unchanged for now."
+  },
+  "2026-12-23-vivo-y21-5g-rm1599-my": {
+   "title": "vivo Y21 5G special ends, 8+256GB back to RM1,599",
+   "summary": "vivo Malaysia E-Store: the 12.12 Special of RM1,199 on the Y21 5G 8+256GB has ended and it is back to RM1,599; the 6+128GB is still listed at RM799 (struck-through RM899)."
+  },
+  "2026-12-22-huawei-freeclip-2-color-play-my": {
+   "title": "Huawei FreeClip 2 Color Play arrives in Malaysia on 6 January",
+   "summary": "It pairs red and blue Acoustic Balls with a bright yellow case, plus red, blue and yellow decorative clips. The Malaysian store is already taking RM50 deposits, with pre-order gifts worth up to RM149; the price is not announced yet."
+  },
+  "2026-12-22-soyacincau-awards-2026-best-tablets": {
+   "title": "SoyaCincau Awards 2026 best tablets: HONOR Pad 20 Pro takes gold",
+   "summary": "Malaysian tech site SoyaCincau's awards: the HONOR Pad 20 Pro (RM2,499) wins Gold, the OLED iPad mini Silver and the Xiaomi Pad 8 Pro Bronze."
+  },
+  "2026-12-22-redmi-note-18-china-launch": {
+   "title": "Redmi Note 18 series launches in China, Pro Max packs 10,080 mAh",
+   "summary": "The Note 18 Pro Max has a Dimensity 7550-Ultra, a 6.83-inch 1.5K 120 Hz AMOLED and a 10,080 mAh battery. The Note 18 Pro has 9,350 mAh and starts at CNY 1,799; the Note 18 has a 7-inch display and 8,888 mAh from CNY 1,499. No word on a Malaysian launch yet."
+  },
+  "2026-12-22-ios-27-3-1-security-update": {
+   "title": "iOS / iPadOS 27.3.1 is out: fixes a flaw possibly used in attacks, update soon",
+   "summary": "Apple's security update fixes a flaw that may have been used in attacks on specific people, and a WebKit bug that could expose a user's IP address even with Private Relay turned on."
+  },
+  "2026-12-22-nothing-phone-5a-lite-leak": {
+   "title": "Nothing Phone (5a) Lite leak points to a step down in specs",
+   "summary": "A DevCheck listing shows a 6.67-inch HD+ 120 Hz screen, Dimensity 6300 Apex, 4+128GB and a 5,200 mAh battery, with no NFC. It is tipped for as early as late January; Nothing has not confirmed it."
+  },
+  "2026-12-14-infinix-festive-deals-my": {
+   "title": "Infinix festive deals until 9 January: GT 50 Pro from RM1,899, NOTE 60 Ultra RM2,999",
+   "summary": "From 12 December 2026 to 9 January 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores: NOTE 60 Pro from RM1,499, NOTE Edge RM1,099, XPAD Edge RM1,499, XPAD 30E from RM699, GT Watch 5 Pro RM299."
   }
  }
 };

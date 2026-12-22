@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-22T04:17:00+08:00",
+ "updated": "2026-12-23T04:18:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -688,7 +688,7 @@ window.RADAR_DATA = {
     "thickness_mm": 8.59,
     "ip": "IP68/IP69/IP69K",
     "os": "MagicOS 11 (Android 17)",
-    "update_years": null,
+    "update_years": 7,
     "dimming": "PWM 4320Hz · DC 调光",
     "cooling": "VC 均热板",
     "speakers": "立体声双扬声器",
@@ -751,7 +751,7 @@ window.RADAR_DATA = {
     "display_type": "2K LTPO AMOLED",
     "resolution": "3168×1440",
     "refresh_hz": 165,
-    "brightness_nits": null,
+    "brightness_nits": 10000,
     "chipset": "Snapdragon 8 Elite Extreme Gen 6",
     "ram_gb": 16,
     "storage_gb": 512,
@@ -763,15 +763,16 @@ window.RADAR_DATA = {
     "battery_mah": 8300,
     "wired_w": 100,
     "wireless_w": 40,
-    "weight_g": null,
-    "thickness_mm": null,
+    "weight_g": 222.5,
+    "thickness_mm": 8.3,
     "ip": "IP68 · IP69",
     "os": "OriginOS 7",
-    "update_years": null,
+    "update_years": 5,
     "dimming": "DC 调光",
     "cooling": "VC 均热板",
     "speakers": "立体声双扬声器",
-    "certs": null
+    "certs": null,
+    "antutu": 4690000
    },
    "features": [
     "直驱供电（游戏时绕过电池）",
@@ -846,9 +847,9 @@ window.RADAR_DATA = {
     "display_type": "AMOLED",
     "resolution": "2750×1260",
     "refresh_hz": 144,
-    "brightness_nits": null,
+    "brightness_nits": 5000,
     "chipset": "Snapdragon 8s Gen 4",
-    "antutu": null,
+    "antutu": 2370000,
     "ram_gb": 12,
     "storage_gb": 256,
     "main_cam_mp": 50,
@@ -861,9 +862,9 @@ window.RADAR_DATA = {
     "wireless_w": null,
     "weight_g": 206,
     "thickness_mm": 7.99,
-    "ip": null,
+    "ip": "IP68 · IP69",
     "os": "OriginOS 7",
-    "update_years": null,
+    "update_years": 5,
     "dimming": null,
     "cooling": "VC 均热板",
     "speakers": "立体声双扬声器",
@@ -882,7 +883,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/",
     "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
     "https://nanoreview.net/en/phone/vivo-iqoo-16s"
-   ]
+   ],
+   "image": "img/phone/iqoo-16s.png"
   },
   {
    "id": "vivo-x500-pro",
@@ -3937,7 +3939,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "华为官网限时价至 12 月 31 日：12+256GB RM2,999、12+512GB RM3,299，之后恢复 RM3,699 / RM3,999",
+   "price_note": "华为官网限时价至 12 月 23 日：12+256GB RM2,999、12+512GB RM3,299，之后恢复 RM3,699 / RM3,999",
    "variants": [
     {
      "label": "12+256GB",
@@ -3946,7 +3948,7 @@ window.RADAR_DATA = {
      "price_myr": 2999,
      "price_old": 3699,
      "price_date": "2026-12-01",
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     },
     {
      "label": "12+512GB",
@@ -3955,7 +3957,7 @@ window.RADAR_DATA = {
      "price_myr": 3299,
      "price_old": 3999,
      "price_date": "2026-12-05",
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -4022,7 +4024,7 @@ window.RADAR_DATA = {
      "price_date": "2026-09-14",
      "ram_gb": 12,
      "storage_gb": 512,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -5623,18 +5625,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "GT 50 Pro",
    "launch_my": "2026-05-05",
-   "price_myr": 2115,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/infinix-gt-50-pro.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM1,899（12+256GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2115,
+     "price_myr": 1899,
      "price_old": 2319,
-     "price_date": "2026-10-14",
+     "price_date": "2026-12-23",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2027-01-09"
     },
     {
      "label": "12+512GB",
@@ -5699,7 +5702,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/391714/infinix-gt-50-pro-malaysia/",
     "https://soyacincau.com/2026/05/05/infinix-gt-50-pro-malaysia-price-specs-promo-launch",
     "https://productnation.co/my/31363/infinix-gt-50-pro-launch-malaysia/",
-    "https://nanoreview.net/en/phone/infinix-gt-50-pro"
+    "https://nanoreview.net/en/phone/infinix-gt-50-pro",
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
    ]
   },
   {
@@ -7650,18 +7654,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "NOTE 60 Ultra",
    "launch_my": "2026-03",
-   "price_myr": 3309,
+   "price_myr": 2999,
    "status": "在售",
    "image": "img/phone/infinix-note-60-ultra.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM2,999（12+512GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 3309,
+     "price_myr": 2999,
      "price_old": 3549,
-     "price_date": "2026-10-12",
+     "price_date": "2026-12-23",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2027-01-09"
     }
    ],
    "specs": {
@@ -7713,7 +7718,8 @@ window.RADAR_DATA = {
     "AI 主题生成"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/infinix-note-60-ultra"
+    "https://nanoreview.net/en/phone/infinix-note-60-ultra",
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
    ]
   },
   {
@@ -7722,18 +7728,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "Note 60 Pro",
    "launch_my": "2026-03",
-   "price_myr": 1562,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/phone/infinix-note-60-pro.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM1,499（8+256GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1562,
+     "price_myr": 1499,
      "price_old": 1699,
-     "price_date": "2026-10-15",
+     "price_date": "2026-12-23",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2027-01-09"
     },
     {
      "label": "12+256GB",
@@ -7786,7 +7793,8 @@ window.RADAR_DATA = {
     "AI 主题生成"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/infinix-note-60-pro"
+    "https://nanoreview.net/en/phone/infinix-note-60-pro",
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
    ]
   },
   {
@@ -8701,7 +8709,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/phone/vivo-y21-5g.png",
-   "price_note": "vivo 官网 12.12 特价：8+256GB RM1,199（划线价 RM1,599），截止日期未注明",
+   "price_note": "vivo 官网 12.12 特价已结束，8+256GB 恢复 RM1,599；6+128GB 现价 RM799（划线价 RM899）",
    "variants": [
     {
      "label": "6+128GB",
@@ -8720,12 +8728,11 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1199,
+     "price_myr": 1599,
      "launch_my": "2026-04",
-     "price_date": "2026-12-11",
+     "price_date": "2026-12-23",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "price_old": 1599
+     "storage_gb": 256
     },
     {
      "label": "4+256GB",
@@ -9023,18 +9030,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "NOTE Edge",
    "launch_my": "2026-02",
-   "price_myr": 1489,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/infinix-note-edge.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM1,099（8+256GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1489,
+     "price_myr": 1099,
      "price_old": 1619,
-     "price_date": "2026-10-12",
+     "price_date": "2026-12-23",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2027-01-09"
     }
    ],
    "specs": {
@@ -9084,7 +9092,8 @@ window.RADAR_DATA = {
     "Infinix AI 工作室"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/infinix-note-edge"
+    "https://nanoreview.net/en/phone/infinix-note-edge",
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
    ]
   },
   {
@@ -9437,7 +9446,7 @@ window.RADAR_DATA = {
    "price_myr": 6688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "华为官网优惠价 RM6,688，原价 RM8,688，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM6,688，原价 RM8,688，至 12 月 23 日",
    "variants": [
     {
      "label": "16+512GB",
@@ -9446,7 +9455,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-01",
      "ram_gb": 16,
      "storage_gb": 512,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -15349,7 +15358,7 @@ window.RADAR_DATA = {
      "price_date": "2026-11-02",
      "ram_gb": 8,
      "storage_gb": 256,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -15497,7 +15506,7 @@ window.RADAR_DATA = {
      "price_date": "2026-11-28",
      "ram_gb": 12,
      "storage_gb": 512,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -15727,7 +15736,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-s-2026.png",
-   "price_note": "华为官网限时价 RM1,599（原价 RM2,199），至 12 月 31 日",
+   "price_note": "华为官网商店 12 月 23 日显示「已无法购买」；此前限时价 RM1,599（原价 RM2,199）",
    "variants": [
     {
      "label": "12+256GB",
@@ -16777,7 +16786,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网优惠价 RM1,299，原价 RM1,599，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM1,299，原价 RM1,599，至 12 月 23 日",
    "variants": [
     {
      "label": "8+128GB",
@@ -16786,7 +16795,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-01",
      "ram_gb": 8,
      "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -16839,7 +16848,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网限时价 RM1,599（8+256GB），至 12 月 31 日，之后恢复 RM1,899",
+   "price_note": "华为官网限时价 RM1,599（8+256GB），至 12 月 23 日，之后恢复 RM1,899",
    "variants": [
     {
      "label": "8+256GB",
@@ -16848,7 +16857,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1899,
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -17015,18 +17024,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "XPAD 30E",
    "launch_my": null,
-   "price_myr": 808,
+   "price_myr": 699,
    "status": "在售",
    "image": "img/tablet/infinix-xpad-30e.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM699（4+128GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "4+128GB",
-     "price_myr": 808,
+     "price_myr": 699,
      "price_old": 899,
-     "price_date": "2026-10-12",
+     "price_date": "2026-12-23",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2027-01-09"
     },
     {
      "label": "8+256GB",
@@ -17071,7 +17081,9 @@ window.RADAR_DATA = {
     "AI 一键辅导",
     "AI 屏幕识别"
    ],
-   "sources": []
+   "sources": [
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+   ]
   },
   {
    "id": "infinix-xpad-edge",
@@ -17079,18 +17091,19 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "XPAD Edge",
    "launch_my": null,
-   "price_myr": 1710,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/tablet/infinix-xpad-edge.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM1,499（8+256GB），2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1710,
+     "price_myr": 1499,
      "price_old": 1899,
-     "price_date": "2026-10-12",
+     "price_date": "2026-12-23",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2027-01-09"
     }
    ],
    "specs": {
@@ -17137,7 +17150,9 @@ window.RADAR_DATA = {
     "AI 写作",
     "AI 艺术创作"
    ],
-   "sources": []
+   "sources": [
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+   ]
   },
   {
    "id": "infinix-xpad-gt",
@@ -19505,7 +19520,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-09",
    "price_myr": 399,
    "status": "在售",
-   "price_note": "华为官网现价 RM399（划线价 RM499），至 12 月 31 日",
+   "price_note": "华为官网现价 RM399（划线价 RM499），至 12 月 23 日",
    "specs": {
     "driver": "11 mm 多孔均衡动圈单元, 20–40000 Hz",
     "codecs": "Authentic sound, LDAC, HWA Audio Wireless, Hi-Res",
@@ -19528,7 +19543,7 @@ window.RADAR_DATA = {
    "image": "img/earbuds/huawei-freebuds-neo.png",
    "price_old": 499,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "nothing-ear-3a",
@@ -20432,6 +20447,41 @@ window.RADAR_DATA = {
    ]
   },
   {
+   "id": "huawei-freeclip-2-color-play",
+   "category": "earbuds",
+   "brand": "Huawei",
+   "model": "FreeClip 2 Color Play",
+   "launch_my": "2027-01-06",
+   "price_myr": null,
+   "status": "预购",
+   "image": "img/earbuds/huawei-freeclip-2-color-play.png",
+   "price_note": "华为大马官网 12 月 15 日开放预售：订金 RM50（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款；1 月 6 日正式推出，预购赠品最高值 RM149；马来西亚售价尚未公布",
+   "specs": {
+    "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
+    "battery_buds_h": 9,
+    "battery_total_h": 38,
+    "ip": "IP57 · IP54",
+    "bt_version": 6,
+    "multipoint": true,
+    "wireless_charging": true
+   },
+   "features": [
+    "红蓝撞色声学球体",
+    "红蓝黄装饰夹",
+    "亮黄色充电盒",
+    "C 形桥轻盈设计",
+    "自适应音量",
+    "清澈通话",
+    "双设备连接"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://consumer.huawei.com/my/offer/audios/freeclip2-buy/",
+    "https://consumer.huawei.com/my/headphones/freeclip2/specs/",
+    "https://www.lowyat.net/2026/412083/huawei-freeclip-2-color-play-6-jan-2027/"
+   ]
+  },
+  {
    "id": "huawei-freeclip-2",
    "category": "earbuds",
    "brand": "Huawei",
@@ -20440,7 +20490,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "华为官网优惠价 RM699，原价 RM749，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM699，原价 RM749，至 12 月 23 日",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20468,7 +20518,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 749,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -20841,7 +20891,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "华为官网优惠价 RM299，原价 RM329，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM299，原价 RM329，至 12 月 23 日",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -20871,7 +20921,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 329,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -23259,7 +23309,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7.png",
-   "price_note": "华为官网现价 RM1,099（划线价 RM1,199），至 12 月 31 日",
+   "price_note": "华为官网现价 RM1,099（划线价 RM1,199），至 12 月 23 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317, PPI 352",
@@ -23292,7 +23342,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 1199,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "huawei-watch-gt-7-pro",
@@ -23303,7 +23353,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7-pro.png",
-   "price_note": "华为官网现价 RM1,399（划线价 RM1,499），至 12 月 31 日",
+   "price_note": "华为官网现价 RM1,399（划线价 RM1,499），至 12 月 23 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317",
@@ -23336,7 +23386,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 1499,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "redmi-watch-6-active",
@@ -23780,7 +23830,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 1599,
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "vivo-watch-gt-2",
@@ -23938,7 +23988,7 @@ window.RADAR_DATA = {
    "price_myr": 649,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 30 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23968,7 +24018,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 799,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-30"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -23979,7 +24029,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5-pro.png",
-   "price_note": "华为官网现价 RM899（划线价 RM1,099），至 12 月 31 日",
+   "price_note": "华为官网现价 RM899（划线价 RM1,099），至 12 月 23 日",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 480 × 408, PPI 328",
@@ -24012,7 +24062,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 1099,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "huawei-watch-ultimate-design-spring-edition",
@@ -24104,7 +24154,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "华为官网限时价 RM1,099（原价 RM1,499），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM1,099（原价 RM1,499），至 12 月 23 日",
    "variants": [
     {
      "label": "43mm",
@@ -24114,7 +24164,7 @@ window.RADAR_DATA = {
      "specs": {
       "case_mm": 43
      },
-     "promo_until": "2026-12-31"
+     "promo_until": "2026-12-23"
     }
    ],
    "specs": {
@@ -24231,7 +24281,7 @@ window.RADAR_DATA = {
    "price_myr": 189,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "华为官网 12 月 14 日限时价结束，聚合物表壳版恢复 RM189；铝合金表壳版限时 RM199（原价 RM219）至 12 月 31 日",
+   "price_note": "华为官网 12 月 14 日限时价结束，聚合物表壳版恢复 RM189；铝合金表壳版限时 RM199（原价 RM219）至 12 月 30 日",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24718,7 +24768,7 @@ window.RADAR_DATA = {
    "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "华为官网优惠价 RM1,499，原价 RM1,999，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM1,499，原价 RM1,999，至 12 月 23 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24745,7 +24795,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 1999,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-23"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -24756,7 +24806,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网限时价 RM499（原价 RM599，非 NFC 版），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM499（原价 RM599，非 NFC 版），至 12 月 30 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24784,7 +24834,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 599,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-30"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24795,7 +24845,7 @@ window.RADAR_DATA = {
    "price_myr": 549,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网限时价 RM549（原价 RM599，NFC 版），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM549（原价 RM599，NFC 版），至 12 月 30 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24822,7 +24872,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 599,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-31"
+   "promo_until": "2026-12-30"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -25009,10 +25059,10 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "GTWatch 5 PRO",
    "launch_my": null,
-   "price_myr": 340,
+   "price_myr": 299,
    "status": "在售",
    "image": "img/watch/infinix-gtwatch-5-pro.png",
-   "price_note": "",
+   "price_note": "Infinix 佳节优惠价 RM299，2026 年 12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店",
    "specs": {
     "display_size_in": 1.43,
     "display_type": "AMOLED, 466 * 466",
@@ -25037,7 +25087,12 @@ window.RADAR_DATA = {
     "一键智能健康检测"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+   ],
+   "price_old": 340,
+   "price_date": "2026-12-23",
+   "promo_until": "2027-01-09"
   },
   {
    "id": "infinix-xband",
@@ -26547,7 +26602,7 @@ window.RADAR_DATA = {
     "refresh_hz": 120,
     "brightness_nits": 3000,
     "chipset": "Dimensity 7400 Turbo",
-    "antutu": null,
+    "antutu": 990000,
     "ram_gb": 6,
     "storage_gb": 256,
     "main_cam_mp": 50,
@@ -27998,13 +28053,13 @@ window.RADAR_DATA = {
     "wired_w": 80,
     "wireless_w": null,
     "weight_g": null,
-    "thickness_mm": null,
+    "thickness_mm": 8.4,
     "ip": "IP64",
-    "os": null,
+    "os": "MyOS 16",
     "update_years": 5,
     "dimming": null,
     "cooling": "AquaCore 液冷（压电微泵）+ 内置散热风扇 + VC 均热板",
-    "speakers": null,
+    "speakers": "立体声双扬声器 · DTS:X Ultra",
     "certs": null
    },
    "features": [
@@ -28025,6 +28080,42 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-23-huawei-year-end-deals-end-dates-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-23",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/phones/pura90s-pro-max-buy/",
+   "title": "华为官网多款年终价改为 12 月 23 日截止",
+   "summary": "华为大马官网把 Pura 90s Pro（RM2,999 起）、Pura 90s Pro Max（RM4,499）、Mate X7（RM6,688）、MatePad Air、WATCH GT 7 等优惠的截止日由 12 月 31 日改为 12 月 23 日；WATCH FIT 4 / FIT 5 改至 12 月 30 日，价格暂时不变。",
+   "device_ids": [
+    "huawei-pura-90s-pro",
+    "huawei-pura-90s-pro-max",
+    "huawei-mate-x7",
+    "matepad-air-2026",
+    "huawei-matepad-pro-max",
+    "huawei-watch-gt-7",
+    "huawei-watch-gt-7-pro",
+    "huawei-watch-fit-4",
+    "huawei-watch-fit-5"
+   ]
+  },
+  {
+   "id": "2026-12-23-vivo-y21-5g-rm1599-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-23",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2609",
+   "title": "vivo Y21 5G 官网特价结束，8+256GB 回到 RM1,599",
+   "summary": "vivo 大马官网 E-Store：Y21 5G 8+256GB 的 12.12 特价 RM1,199 已结束，恢复 RM1,599；6+128GB 仍标 RM799（划线价 RM899）。",
+   "device_ids": [
+    "vivo-y21-5g"
+   ]
+  },
+  {
    "id": "2026-12-22-vivo-x500-pro-rm5799-my",
    "region": "MY",
    "category": "phone",
@@ -28036,6 +28127,74 @@ window.RADAR_DATA = {
    "summary": "vivo 大马官网 E-Store：X500 Pro 12+256GB 由 12 月 11 日起的 RM5,099 调回 RM5,799（划线价 RM5,999）；X500 Pro Max 仍为 RM6,199 起。",
    "device_ids": [
     "vivo-x500-pro"
+   ]
+  },
+  {
+   "id": "2026-12-22-huawei-freeclip-2-color-play-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "上市",
+   "date": "2026-12-22",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412083/huawei-freeclip-2-color-play-6-jan-2027/",
+   "title": "华为 FreeClip 2 Color Play 撞色版 1 月 6 日在大马推出",
+   "summary": "红蓝声学球体配亮黄色充电盒，另有红、蓝、黄装饰夹；大马官网已开放 RM50 订金预售，预购赠品最高值 RM149，售价尚未公布。",
+   "device_ids": [
+    "huawei-freeclip-2-color-play"
+   ]
+  },
+  {
+   "id": "2026-12-22-soyacincau-awards-2026-best-tablets",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "评测",
+   "date": "2026-12-22",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/22/best-tablets-to-buy-malaysia-2026/",
+   "title": "SoyaCincau 2026 年度最佳平板：HONOR Pad 20 Pro 夺金奖",
+   "summary": "大马科技媒体 SoyaCincau 年度评选：HONOR Pad 20 Pro（RM2,499）金奖，OLED 版 iPad mini 银奖，Xiaomi Pad 8 Pro 铜奖。",
+   "device_ids": [
+    "honor-pad-20-pro-paperlike-edition",
+    "ipad-mini-2026",
+    "xiaomi-pad-8-pro"
+   ]
+  },
+  {
+   "id": "2026-12-22-redmi-note-18-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-22",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/22/redmi-note-18-pro-max-launches-with-10080mah-battery-and-dimensity-7550-ultra/",
+   "title": "Redmi Note 18 系列在中国发布，Pro Max 电池达 10,080mAh",
+   "summary": "Note 18 Pro Max 配天玑 7550-Ultra、6.83 英寸 1.5K 120Hz AMOLED 与 10,080mAh 电池；Note 18 Pro 为 9,350mAh，1,799 元起；Note 18 配 7 英寸屏幕与 8,888mAh 电池，1,499 元起。大马上市时间未公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-22-ios-27-3-1-security-update",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "系统",
+   "date": "2026-12-22",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412078/ios-27-3-1-out-now-fixes-flaw-attacks/",
+   "title": "iOS / iPadOS 27.3.1 推送：修补可能已被利用的漏洞，建议尽快更新",
+   "summary": "苹果发布安全更新，修补一个可能已被用于针对特定人士攻击的漏洞，并修复 WebKit 在开启 Private Relay 时仍可能泄露 IP 地址的问题。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-22-nothing-phone-5a-lite-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-22",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412105/nothing-phone-5a-lite-leak/",
+   "title": "传 Nothing Phone (5a) Lite 将至：配置反而比上一代低",
+   "summary": "DevCheck 资料显示它用 6.67 英寸 HD+ 120Hz 屏幕、天玑 6300 Apex、4+128GB 与 5,200mAh 电池，且没有 NFC；外媒推测最早明年 1 月底发布，Nothing 尚未证实。",
+   "device_ids": [
+    "nothing-phone-3a-lite"
    ]
   },
   {
@@ -28561,6 +28720,26 @@ window.RADAR_DATA = {
    "title": "Gurman：iPhone 18 与 iPhone 18e 将在 2027 年第一季度发布",
    "summary": "彭博社 Mark Gurman 称苹果将在 2027 年 3 月前推出 iPhone 18、iPhone 18e 及新款 MacBook，上半年还会推出三款 iPad。",
    "device_ids": []
+  },
+  {
+   "id": "2026-12-14-infinix-festive-deals-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-14",
+   "source": "Product Nation",
+   "url": "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+   "title": "Infinix 佳节优惠至 1 月 9 日：GT 50 Pro RM1,899 起，NOTE 60 Ultra RM2,999",
+   "summary": "12 月 12 日至 2027 年 1 月 9 日，Infinix 品牌店与 Shopee / TikTok Shop 官方店：NOTE 60 Pro RM1,499 起、NOTE Edge RM1,099、XPAD Edge RM1,499、XPAD 30E RM699 起、GT Watch 5 Pro RM299。",
+   "device_ids": [
+    "infinix-gt-50-pro",
+    "infinix-note-60-ultra",
+    "infinix-note-60-pro",
+    "infinix-note-edge",
+    "infinix-xpad-edge",
+    "infinix-xpad-30e",
+    "infinix-gtwatch-5-pro"
+   ]
   },
   {
    "id": "2026-12-13-iqoo-z11-z11x-price-cut-my",
