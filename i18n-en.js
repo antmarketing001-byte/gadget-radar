@@ -1160,7 +1160,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "HUAWEI Store limited-time prices until 23 Dec: 12+256GB RM2,999, 12+512GB RM3,299, then back to RM3,699 / RM3,999"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+256GB RM3,699, 12+512GB RM3,999"
   },
   "huawei-pura-90s-pro-max": {
    "features": [
@@ -1183,7 +1183,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+512GB RM4,899"
   },
   "nothing-phone-4b": {
    "features": [
@@ -3085,7 +3086,7 @@ window.RADAR_EN = {
     "dimming": "PWM 1440 Hz",
     "cooling": "Vapor chamber 3,550 mm²"
    },
-   "price_note": "HUAWEI Store promo price RM6,688, regular price RM8,688 until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 16+512GB RM8,688"
   },
   "oppo-a6x": {
    "features": [
@@ -5065,7 +5066,8 @@ window.RADAR_EN = {
     "Smart Create",
     "AI Slides",
     "AI Sheet Assistant"
-   ]
+   ],
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+256GB RM3,999"
   },
   "honor-magicpad4": {
    "features": [
@@ -5119,7 +5121,8 @@ window.RADAR_EN = {
    "specs": {
     "cooling": "Vapor chamber",
     "certs": "TÜV Rheinland ultra-thin bending resistance"
-   }
+   },
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+512GB RM5,999"
   },
   "poco-pad-c1": {
    "features": [
@@ -5486,7 +5489,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
    },
-   "price_note": "HUAWEI Store promo price RM1,299, regular price RM1,599 until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+128GB RM1,599"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5508,7 +5511,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
    },
-   "price_note": "HUAWEI Store limited-time price RM1,599 (8+256GB) until 23 Dec, then back to RM1,899"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+256GB RM1,899"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -6220,7 +6223,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm multi-hole equalization dynamic driver, 20–40000 Hz"
    },
-   "price_note": "HUAWEI Store price RM399 (struck-through RM499), until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM499"
   },
   "nothing-ear-3a": {
    "features": [
@@ -6249,7 +6252,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "12.4mm Dynamic driver, 114 dB@1kHz, 20 Hz~20 KHz"
    },
-   "price_note": "OPPO official store price now RM149 (struck-through RM249), no end date shown"
+   "price_note": "OPPO official store price now RM129 (struck-through RM249), no end date shown"
   },
   "honor-choice-headphones-max": {
    "features": [
@@ -6641,7 +6644,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM699, regular price RM749 until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM749"
   },
   "redmi-buds-8-lite": {
    "features": [
@@ -6795,7 +6798,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm quad-magnet dynamic driver unit, 20 Hz to 40 kHz"
    },
-   "price_note": "HUAWEI Store promo price RM299, regular price RM329 until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM329"
   },
   "huawei-freebuds-se-4-anc": {
    "features": [
@@ -6958,7 +6961,7 @@ window.RADAR_EN = {
     "2 mics",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "The RM149 offer on the OPPO official store has ended; back to RM249"
+   "price_note": "OPPO official store price now RM149 (struck-through RM249), no end date shown"
   },
   "oppo-enco-air5-pro": {
    "features": [
@@ -7565,7 +7568,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer, Gyroscope, Magnetometer, Optical heart rate, Barometer"
    },
-   "price_note": "HUAWEI Store price RM1,099 (struck-through RM1,199), until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,199"
   },
   "huawei-watch-gt-7-pro": {
    "features": [
@@ -7592,7 +7595,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer sensor, Gyroscope sensor, Magnetometer, Optical heart rate"
    },
-   "price_note": "HUAWEI Store price RM1,399 (struck-through RM1,499), until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,499"
   },
   "redmi-watch-6-active": {
    "features": [
@@ -7800,7 +7803,7 @@ window.RADAR_EN = {
     "Emotion",
     "Heart Rate"
    ],
-   "price_note": "Huawei Store now RM1,299 (previously RM1,599)"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,599"
   },
   "vivo-watch-gt-2": {
    "features": [
@@ -7934,7 +7937,7 @@ window.RADAR_EN = {
     "water": "Mid-frame: Aluminum alloy, Bezel: Titanium alloy, 5 ATM",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store price RM899 (struck-through RM1,099), until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,099"
   },
   "huawei-watch-ultimate-design-spring-edition": {
    "features": [
@@ -8003,7 +8006,7 @@ window.RADAR_EN = {
     "water": "5 ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store limited-time price RM1,099 (regular RM1,499) until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 43mm RM1,499"
   },
   "oppo-watch-x3": {
    "features": [
@@ -8286,7 +8289,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "HUAWEI Store promo price RM1,499, regular price RM1,999 until 23 Dec"
+   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,999"
   },
   "huawei-watch-fit-4": {
    "features": [
@@ -8509,7 +8512,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "Bluetooth 5.2, Dual band L1 + L5: Beidou, GPS, Galileo"
    },
-   "price_note": "OPPO official store price now RM699 (Silver Gleam) / RM599 (Phantom Black, struck-through RM699) / RM599 (Air Silver, struck-through RM699); the 12.12 exclusive deal ended on 15 Dec; no end date shown for the current prices"
+   "price_note": "OPPO official store price now RM499 (Phantom Black, Air Silver) / RM599 (Silver Gleam), all struck-through RM699, no end date shown"
   },
   "oppo-watch-x2-mini": {
    "features": [
@@ -9290,7 +9293,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-18-pro-max": {
-   "price_note": "On open sale from 27 November; mi.com price RM5,499 (12+256GB) / RM5,999 (12+512GB), regular RM5,999 / RM6,499, end of offer not announced; 12+512GB currently out of stock",
+   "price_note": "mi.com price RM5,499 (12+256GB) / RM5,999 (12+512GB) / RM6,999 (16+1TB, RM1,000 early-bird rebate), regular RM5,999 / RM6,499 / RM7,999, end of offer not announced; the 16+1TB is sold only at Xiaomi Store and mi.com; some 12+512GB colours are out of stock",
    "features": [
     "2.9-inch AMOLED rear display (976×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -9786,7 +9789,7 @@ window.RADAR_EN = {
    ]
   },
   "huawei-pura-x-max": {
-   "price_note": "Pre-sale opened on HUAWEI Malaysia on 10 Dec: RM100 deposit (until 6 Jan 2027, 14:59), balance 6–20 Jan, shipping expected by 9 Jan; Huawei confirmed the Malaysian launch for 6 Jan 2027; Malaysian price not announced yet",
+   "price_note": "Pre-sale opened on HUAWEI Malaysia on 10 Dec: RM100 deposit with a RM1,000 rebate (until 6 Jan 2027, 14:59), balance 6–20 Jan, shipping expected by 9 Jan; Huawei confirmed the Malaysian launch for 6 Jan 2027; Malaysian price not announced yet",
    "specs": {
     "thickness_note": "Folded thickness excludes the camera module",
     "dimming": "PWM 1440 Hz",
@@ -9943,18 +9946,6 @@ window.RADAR_EN = {
   "2026-09-25-nothing-phone-3-price-my": {
    "title": "Nothing Phone (3) price cut in Malaysia, now from RM2,599",
    "summary": "12GB+256GB drops from RM2,999 to RM2,599; 16GB+512GB from RM3,499 to RM2,999."
-  },
-  "2026-09-18-iphone-18-pro-my": {
-   "title": "iPhone 18 Pro series on sale in Malaysia, Pro from RM5,499",
-   "summary": "Only the 18 Pro and Pro Max launched this year; there is no standard iPhone 18 yet. Pro Max 256GB is RM5,999, the same as last year's launch price."
-  },
-  "2026-09-13-iphone-price-hike-my": {
-   "title": "Apple raises iPhone Air, 17 and 17e prices in Malaysia",
-   "summary": "Older models went up by as much as RM1,300 after the 18 Pro launch; iPhone 17 256GB is now RM4,299 and iPhone Air 256GB RM5,299."
-  },
-  "2026-09-apple-watch-12-my": {
-   "title": "Apple Watch Series 12 and Ultra 4 arrive in Malaysia from RM1,799",
-   "summary": "Series 12 aluminium 42mm GPS starts at RM1,799; Ultra 4 starts at RM3,699."
   },
   "2026-08-12-pixel-11-my": {
    "title": "Pixel 11 series arrives in Malaysia from RM3,999",
@@ -10747,6 +10738,38 @@ window.RADAR_EN = {
   "2026-12-14-infinix-festive-deals-my": {
    "title": "Infinix festive deals until 9 January: GT 50 Pro from RM1,899, NOTE 60 Ultra RM2,999",
    "summary": "From 12 December 2026 to 9 January 2027 at Infinix Brand Stores and its official Shopee / TikTok Shop stores: NOTE 60 Pro from RM1,499, NOTE Edge RM1,099, XPAD Edge RM1,499, XPAD 30E from RM699, GT Watch 5 Pro RM299."
+  },
+  "2026-12-24-huawei-year-end-deals-ended-my": {
+   "title": "HUAWEI Store year-end deals are over: Mate X7 back to RM8,688, Pura 90s Pro from RM3,699",
+   "summary": "Every deal that ran until 23 December is back to its regular price: Pura 90s Pro Max RM4,899, MatePad Air RM3,999, MatePad Pro Max RM5,999, WATCH GT 7 RM1,199, WATCH D2 RM1,999 and more. The WATCH FIT 4 and FIT 5 deals still run until 30 December."
+  },
+  "2026-12-24-oppo-watch-s-enco-price-my": {
+   "title": "OPPO store price cuts: Watch S from RM499, Enco Air4 RM149, Enco Buds3s RM129",
+   "summary": "The Watch S in Phantom Black and Air Silver drops from RM599 to RM499, and Silver Gleam from RM699 to RM599. The Enco Air4 falls from RM249 to RM149 and the Enco Buds3s from RM149 to RM129. The store shows no end date."
+  },
+  "2026-12-23-xiaomi-18-pro-max-16gb-1tb-my": {
+   "title": "Xiaomi 18 Pro Max 16GB+1TB goes on sale in Malaysia at RM6,999 early bird",
+   "summary": "The retail price is RM7,999, less a RM1,000 early-bird rebate, with a free Smart Air Purifier 4 Compact while stocks last. It is sold only at Xiaomi Store and mi.com."
+  },
+  "2026-12-23-huawei-happy-new-year-campaign-my": {
+   "title": "Huawei Malaysia New Year campaign until 31 January: gifts worth up to RM5,585",
+   "summary": "It runs from 22 December 2026 to 31 January 2027 on selected products, including the Pura X Max, WATCH D3, WATCH Air and FreeClip 2 Color Play. Huawei Service Month runs alongside until 10 January."
+  },
+  "2026-12-24-oppo-find-n7-wide-foldable-leak": {
+   "title": "OPPO Find N7 tipped to go wide, with a global launch after Chinese New Year",
+   "summary": "Leaker Digital Chat Station says the Find N7 has a 7.6-inch inner screen and a wide shape close to the Galaxy Z Fold8 and iPhone Duo, possibly launching in February or March. OPPO has confirmed a global launch; there is no Malaysian date yet."
+  },
+  "2026-12-24-iphone-duo-screen-protector-warning": {
+   "title": "Apple warns: a screen protector could damage the iPhone Duo inner display",
+   "summary": "A new support document says a protector adds thickness and makes the screen less flexible, which could damage it when the phone opens and closes. Users should also never peel off the built-in nano-texture layer themselves."
+  },
+  "2026-12-23-nothing-phone-4c-leak": {
+   "title": "Nothing Phone (4c) leak shows a budget phone without the transparent back",
+   "summary": "Leaked images show a plain polycarbonate back and a pill-shaped dual-camera module, without the brand's signature transparent design or lights. Nothing has not confirmed it."
+  },
+  "2026-12-23-samsung-exynos-2700-official": {
+   "title": "Samsung announces the Exynos 2700: 2nm process and up to 33% faster GPU",
+   "summary": "The 10-core CPU peaks at 4.24 GHz with a claimed 38% better power efficiency, and the Xclipse 970 GPU is said to be 40% more efficient. It is expected in Galaxy S27 models in some regions."
   }
  }
 };

@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-23T04:18:00+08:00",
+ "updated": "2026-12-24T04:15:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -3937,27 +3937,23 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Pura 90s Pro",
    "launch_my": "2026-07",
-   "price_myr": 2999,
+   "price_myr": 3699,
    "status": "在售",
-   "price_note": "华为官网限时价至 12 月 23 日：12+256GB RM2,999、12+512GB RM3,299，之后恢复 RM3,699 / RM3,999",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+256GB RM3,699、12+512GB RM3,999",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 2999,
-     "price_old": 3699,
-     "price_date": "2026-12-01",
-     "promo_until": "2026-12-23"
+     "price_myr": 3699,
+     "price_date": "2026-12-24"
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_myr": 3299,
-     "price_old": 3999,
-     "price_date": "2026-12-05",
-     "promo_until": "2026-12-23"
+     "price_myr": 3999,
+     "price_date": "2026-12-24"
     }
    ],
    "specs": {
@@ -4012,19 +4008,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Pura 90s Pro Max",
    "launch_my": "2026-07",
-   "price_myr": 4499,
+   "price_myr": 4899,
    "status": "在售",
    "image": "img/phone/huawei-pura-90s-pro-max.png",
-   "price_note": "",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+512GB RM4,899",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 4499,
-     "price_old": 4899,
-     "price_date": "2026-09-14",
+     "price_myr": 4899,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
-     "storage_gb": 512,
-     "promo_until": "2026-12-23"
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -9443,19 +9437,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Mate X7",
    "launch_my": "2026-01",
-   "price_myr": 6688,
+   "price_myr": 8688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "华为官网优惠价 RM6,688，原价 RM8,688，至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 16+512GB RM8,688",
    "variants": [
     {
      "label": "16+512GB",
-     "price_myr": 6688,
-     "price_old": 8688,
-     "price_date": "2026-12-01",
+     "price_myr": 8688,
+     "price_date": "2026-12-24",
      "ram_gb": 16,
-     "storage_gb": 512,
-     "promo_until": "2026-12-23"
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -15346,19 +15338,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad Air (2026)",
    "launch_my": "2026-08-18",
-   "price_myr": 2999,
+   "price_myr": 3999,
    "status": "在售",
    "image": "img/tablet/matepad-air-2026.png",
-   "price_note": "",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+256GB RM3,999",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 2999,
-     "price_old": 3999,
-     "price_date": "2026-11-02",
+     "price_myr": 3999,
+     "price_date": "2026-12-24",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "promo_until": "2026-12-23"
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -15494,19 +15484,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad Pro Max",
    "launch_my": "2026-06",
-   "price_myr": 4999,
+   "price_myr": 5999,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-pro-max.png",
-   "price_note": "",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+512GB RM5,999",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 4999,
-     "price_old": 5999,
-     "price_date": "2026-11-28",
+     "price_myr": 5999,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
-     "storage_gb": 512,
-     "promo_until": "2026-12-23"
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -16783,19 +16771,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025",
    "launch_my": null,
-   "price_myr": 1299,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网优惠价 RM1,299，原价 RM1,599，至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+128GB RM1,599",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1299,
-     "price_old": 1599,
-     "price_date": "2026-12-01",
+     "price_myr": 1599,
+     "price_date": "2026-12-24",
      "ram_gb": 8,
-     "storage_gb": 128,
-     "promo_until": "2026-12-23"
+     "storage_gb": 128
     }
    ],
    "specs": {
@@ -16845,19 +16831,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025 PaperMatte Edition",
    "launch_my": null,
-   "price_myr": 1599,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网限时价 RM1,599（8+256GB），至 12 月 23 日，之后恢复 RM1,899",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+256GB RM1,899",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1599,
-     "price_date": "2026-12-05",
+     "price_myr": 1899,
+     "price_date": "2026-12-24",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "price_old": 1899,
-     "promo_until": "2026-12-23"
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -19518,9 +19502,9 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds Neo",
    "launch_my": "2026-09",
-   "price_myr": 399,
+   "price_myr": 499,
    "status": "在售",
-   "price_note": "华为官网现价 RM399（划线价 RM499），至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM499",
    "specs": {
     "driver": "11 mm 多孔均衡动圈单元, 20–40000 Hz",
     "codecs": "Authentic sound, LDAC, HWA Audio Wireless, Hi-Res",
@@ -19541,9 +19525,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "image": "img/earbuds/huawei-freebuds-neo.png",
-   "price_old": 499,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "nothing-ear-3a",
@@ -19591,10 +19573,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 149,
+   "price_myr": 129,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网现价 RM149（划线价 RM249），未标明截止日期",
+   "price_note": "OPPO 官网现价 RM129（划线价 RM249），未标明截止日期",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -19620,7 +19602,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-19",
+   "price_date": "2026-12-24",
    "price_old": 249
   },
   {
@@ -20487,10 +20469,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeClip 2",
    "launch_my": "2026-01",
-   "price_myr": 699,
+   "price_myr": 749,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "华为官网优惠价 RM699，原价 RM749，至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM749",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20516,9 +20498,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 749,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -20888,10 +20868,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds 7i",
    "launch_my": null,
-   "price_myr": 299,
+   "price_myr": 329,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "华为官网优惠价 RM299，原价 RM329，至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM329",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -20919,9 +20899,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 329,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -21532,10 +21510,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Air4",
    "launch_my": null,
-   "price_myr": 249,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-air4.png",
-   "price_note": "OPPO 官网 RM149 优惠价已结束，恢复 RM249",
+   "price_note": "OPPO 官网现价 RM149（划线价 RM249），未标明截止日期",
    "specs": {
     "weight_total_g": 46.2,
     "driver": "12.4mm",
@@ -21554,7 +21532,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-19"
+   "price_date": "2026-12-24",
+   "price_old": 249
   },
   {
    "id": "oppo-enco-air5-pro",
@@ -23306,10 +23285,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 7",
    "launch_my": "2026-09",
-   "price_myr": 1099,
+   "price_myr": 1199,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7.png",
-   "price_note": "华为官网现价 RM1,099（划线价 RM1,199），至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,199",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317, PPI 352",
@@ -23340,9 +23319,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1199,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "huawei-watch-gt-7-pro",
@@ -23350,10 +23327,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 7 Pro",
    "launch_my": "2026-09",
-   "price_myr": 1399,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7-pro.png",
-   "price_note": "华为官网现价 RM1,399（划线价 RM1,499），至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,499",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317",
@@ -23384,9 +23361,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1499,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "redmi-watch-6-active",
@@ -23797,10 +23772,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH KIDS X1 Pro",
    "launch_my": "2026-06",
-   "price_myr": 1299,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/watch/huawei-watch-kids-x1-pro.png",
-   "price_note": "华为官网现价 RM1,299（此前 RM1,599）",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,599",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED",
@@ -23829,8 +23804,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1599,
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "vivo-watch-gt-2",
@@ -24026,10 +24000,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 5 Pro",
    "launch_my": "2026-05",
-   "price_myr": 899,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5-pro.png",
-   "price_note": "华为官网现价 RM899（划线价 RM1,099），至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,099",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 480 × 408, PPI 328",
@@ -24060,9 +24034,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1099,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "huawei-watch-ultimate-design-spring-edition",
@@ -24151,20 +24123,18 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT Runner 2",
    "launch_my": "2026-04",
-   "price_myr": 1099,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "华为官网限时价 RM1,099（原价 RM1,499），至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 43mm RM1,499",
    "variants": [
     {
      "label": "43mm",
-     "price_myr": 1099,
-     "price_old": 1499,
-     "price_date": "2026-12-01",
+     "price_myr": 1499,
+     "price_date": "2026-12-24",
      "specs": {
       "case_mm": 43
-     },
-     "promo_until": "2026-12-23"
+     }
     }
    ],
    "specs": {
@@ -24765,10 +24735,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH D2",
    "launch_my": null,
-   "price_myr": 1499,
+   "price_myr": 1999,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "华为官网优惠价 RM1,499，原价 RM1,999，至 12 月 23 日",
+   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,999",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24793,9 +24763,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 1999,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-23"
+   "price_date": "2026-12-24"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -25214,29 +25182,30 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch S",
    "launch_my": null,
-   "price_myr": 599,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/oppo-watch-s.png",
-   "price_note": "OPPO 官网现价 RM699（银光色） / RM599（幻影黑，划线价 RM699） / RM599（空气银，划线价 RM699）；12.12 专属优惠已于 12 月 15 日结束，未标明现价截止日期",
+   "price_note": "OPPO 官网现价 RM499（幻影黑、空气银）/ RM599（银光色），划线价均为 RM699，未标明截止日期",
    "variants": [
     {
      "label": "银光色",
      "label_en": "Silver Gleam",
-     "price_myr": 699,
-     "price_date": "2026-12-16"
+     "price_myr": 599,
+     "price_date": "2026-12-24",
+     "price_old": 699
     },
     {
      "label": "幻影黑",
      "label_en": "Phantom Black",
-     "price_myr": 599,
-     "price_date": "2026-12-16",
+     "price_myr": 499,
+     "price_date": "2026-12-24",
      "price_old": 699
     },
     {
      "label": "空气银",
      "label_en": "Air Silver",
-     "price_myr": 599,
-     "price_date": "2026-12-16",
+     "price_myr": 499,
+     "price_date": "2026-12-24",
      "price_old": 699
     }
    ],
@@ -27005,7 +26974,7 @@ window.RADAR_DATA = {
    "price_myr": 5499,
    "status": "在售",
    "image": "img/phone/xiaomi-18-pro-max.png",
-   "price_note": "11 月 27 日起正式开卖；mi.com 现价 RM5,499（12+256GB）/ RM5,999（12+512GB），原价 RM5,999 / RM6,499，优惠结束日期未公布；12+512GB 目前缺货",
+   "price_note": "mi.com 现价 RM5,499（12+256GB）/ RM5,999（12+512GB）/ RM6,999（16+1TB，早鸟回扣 RM1,000），原价 RM5,999 / RM6,499 / RM7,999，优惠结束日期未公布；16+1TB 仅在 Xiaomi Store 与 mi.com 发售，12+512GB 部分颜色缺货",
    "variants": [
     {
      "label": "12+256GB",
@@ -27022,6 +26991,15 @@ window.RADAR_DATA = {
      "price_myr": 5999,
      "price_old": 6499,
      "price_date": "2026-11-27"
+    },
+    {
+     "label": "16+1TB",
+     "ram_gb": 16,
+     "storage_gb": 1024,
+     "price_myr": 6999,
+     "price_old": 7999,
+     "price_date": "2026-12-24",
+     "launch_my": "2026-12-23"
     }
    ],
    "specs": {
@@ -27031,8 +27009,8 @@ window.RADAR_DATA = {
     "refresh_hz": 120,
     "brightness_nits": 4000,
     "chipset": "Snapdragon 8 Elite Extreme Gen 6",
-    "ram_gb": 12,
-    "storage_gb": 512,
+    "ram_gb": 16,
+    "storage_gb": 1024,
     "main_cam_mp": 200,
     "ultrawide_mp": 50,
     "tele_mp": 200,
@@ -27077,7 +27055,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.mi.com/my/product/xiaomi-18-pro-max/buy/",
     "https://www.mi.com/my/product/xiaomi-18-pro-max/specs/",
-    "https://soyacincau.com/2026/11/18/xiaomi-18-pro-and-18-pro-max-malaysia-launch-price-specs/"
+    "https://soyacincau.com/2026/11/18/xiaomi-18-pro-and-18-pro-max-malaysia-launch-price-specs/",
+    "https://soyacincau.com/2026/12/23/xiaomi-18-pro-max-16gb-1tb-storage-malaysia-price-specs/"
    ]
   },
   {
@@ -27947,7 +27926,7 @@ window.RADAR_DATA = {
    "price_myr": null,
    "status": "预购",
    "image": "img/phone/huawei-pura-x-max.png",
-   "price_note": "华为大马官网 12 月 10 日开放预售：订金 RM100（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款，预计 1 月 9 日前发货；华为确认 2027 年 1 月 6 日在马来西亚正式发布，马来西亚售价尚未公布",
+   "price_note": "华为大马官网 12 月 10 日开放预售：订金 RM100、可享 RM1,000 回扣（至 2027 年 1 月 6 日 14:59），1 月 6–20 日付尾款，预计 1 月 9 日前发货；华为确认 2027 年 1 月 6 日在马来西亚正式发布，马来西亚售价尚未公布",
    "variants": [
     {
      "label": "12+256GB",
@@ -28012,7 +27991,8 @@ window.RADAR_DATA = {
     "https://consumer.huawei.com/my/phones/pura-x-max/specs/",
     "https://consumer.huawei.com/my/offer/phones/pura-x-max-buy/",
     "https://www.lowyat.net/2026/411396/huawei-pura-x-max-gets-global-launch/",
-    "https://www.lowyat.net/2026/411854/huawei-pura-x-max-watch-air-msia-date/"
+    "https://www.lowyat.net/2026/411854/huawei-pura-x-max-watch-air-msia-date/",
+    "https://soyacincau.com/2026/12/14/huawei-pura-x-max-malaysia-pre-sale-booking-fee-specs/"
    ]
   },
   {
@@ -28080,6 +28060,81 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-24-huawei-year-end-deals-ended-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-24",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/phones/pura90s-pro-max-buy/",
+   "title": "华为官网年终优惠结束：Mate X7 回到 RM8,688，Pura 90s Pro 回到 RM3,699 起",
+   "summary": "12 月 23 日截止的优惠已全部恢复原价：Pura 90s Pro Max RM4,899、MatePad Air RM3,999、MatePad Pro Max RM5,999、WATCH GT 7 RM1,199、WATCH D2 RM1,999 等；WATCH FIT 4 / FIT 5 的优惠仍到 12 月 30 日。",
+   "device_ids": [
+    "huawei-pura-90s-pro",
+    "huawei-pura-90s-pro-max",
+    "huawei-mate-x7",
+    "matepad-air-2026",
+    "huawei-matepad-pro-max",
+    "huawei-matepad-11-5-2025",
+    "huawei-matepad-11-5-2025-papermatte-edition",
+    "huawei-freebuds-neo",
+    "huawei-freeclip-2",
+    "huawei-freebuds-7i",
+    "huawei-watch-gt-7",
+    "huawei-watch-gt-7-pro",
+    "huawei-watch-kids-x1-pro",
+    "huawei-watch-fit-5-pro",
+    "huawei-watch-gt-runner-2",
+    "huawei-watch-d2",
+    "huawei-watch-fit-4",
+    "huawei-watch-fit-5"
+   ]
+  },
+  {
+   "id": "2026-12-24-oppo-watch-s-enco-price-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "优惠",
+   "date": "2026-12-24",
+   "source": "OPPO Malaysia",
+   "url": "https://www.oppo.com/my/product/oppo-watch-s.P.P1100536",
+   "title": "OPPO 官网降价：Watch S RM499 起，Enco Air4 RM149，Enco Buds3s RM129",
+   "summary": "Watch S 幻影黑、空气银由 RM599 降至 RM499，银光色由 RM699 降至 RM599；Enco Air4 由 RM249 降至 RM149，Enco Buds3s 由 RM149 降至 RM129。官网未标明截止日期。",
+   "device_ids": [
+    "oppo-watch-s",
+    "oppo-enco-air4",
+    "oppo-enco-buds3s"
+   ]
+  },
+  {
+   "id": "2026-12-24-oppo-find-n7-wide-foldable-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
+   "title": "传 OPPO Find N7 改走阔折叠路线，农历新年后全球发布",
+   "summary": "爆料人数码闲聊站称 Find N7 内屏约 7.6 英寸，机身比例接近 Galaxy Z Fold8 与 iPhone Duo；发布时间或在 2 月至 3 月。OPPO 已确认会在全球推出，大马上市时间未公布。",
+   "device_ids": [
+    "oppo-find-n6"
+   ]
+  },
+  {
+   "id": "2026-12-24-iphone-duo-screen-protector-warning",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-24",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
+   "title": "苹果提醒：iPhone Duo 内屏别贴保护膜，可能损坏折叠屏",
+   "summary": "苹果新的支持文件说明，贴膜会增加厚度、降低屏幕柔韧性，开合时可能造成损坏；内屏自带的纳米纹理保护层也不要自行撕下。",
+   "device_ids": [
+    "iphone-duo"
+   ]
+  },
+  {
    "id": "2026-12-23-huawei-year-end-deals-end-dates-my",
    "region": "MY",
    "category": "phone",
@@ -28114,6 +28169,63 @@ window.RADAR_DATA = {
    "device_ids": [
     "vivo-y21-5g"
    ]
+  },
+  {
+   "id": "2026-12-23-xiaomi-18-pro-max-16gb-1tb-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-23",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/23/xiaomi-18-pro-max-16gb-1tb-storage-malaysia-price-specs/",
+   "title": "Xiaomi 18 Pro Max 16GB+1TB 版在大马开卖，早鸟价 RM6,999",
+   "summary": "建议零售价 RM7,999，早鸟回扣 RM1,000，另送 Smart Air Purifier 4 Compact（送完即止）；仅在 Xiaomi Store 与 mi.com 发售。",
+   "device_ids": [
+    "xiaomi-18-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-23-huawei-happy-new-year-campaign-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-23",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/23/huawei-freeclip-2-color-play-malaysia-pop-art-open-ear-earbuds/",
+   "title": "华为大马新年活动至 1 月 31 日：买指定产品送最高 RM5,585 赠品",
+   "summary": "活动由 12 月 22 日至 2027 年 1 月 31 日，涵盖 Pura X Max、WATCH D3、WATCH Air 与 FreeClip 2 Color Play 等；服务月同步进行至 1 月 10 日。",
+   "device_ids": [
+    "huawei-pura-x-max",
+    "huawei-watch-d3",
+    "huawei-watch-air",
+    "huawei-freeclip-2-color-play"
+   ]
+  },
+  {
+   "id": "2026-12-23-nothing-phone-4c-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-23",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
+   "title": "传 Nothing Phone (4c) 取消透明背板，定位更平价",
+   "summary": "曝光图显示它采用普通聚碳酸酯实色后盖、药丸形双摄模组，没有品牌标志性的透明设计和灯效；Nothing 尚未证实。",
+   "device_ids": [
+    "nothing-phone-4b"
+   ]
+  },
+  {
+   "id": "2026-12-23-samsung-exynos-2700-official",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-23",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412141/samsung-exynos-2700-chipset-officially-announced/",
+   "title": "三星发布 Exynos 2700：2nm 制程，GPU 性能提升最多 33%",
+   "summary": "10 核 CPU 最高 4.24GHz，三星称能效提升 38%，Xclipse 970 GPU 能效提升 40%；外界预计部分地区的 Galaxy S27 系列会采用。",
+   "device_ids": []
   },
   {
    "id": "2026-12-22-vivo-x500-pro-rm5799-my",
@@ -31281,50 +31393,6 @@ window.RADAR_DATA = {
    "summary": "12GB+256GB 由 RM2,999 降至 RM2,599，16GB+512GB 由 RM3,499 降至 RM2,999。",
    "device_ids": [
     "nothing-phone-3"
-   ]
-  },
-  {
-   "id": "2026-09-18-iphone-18-pro-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "上市",
-   "date": "2026-09-18",
-   "source": "Pokde.Net",
-   "url": "https://pokde.net/review/apple-iphone-18-pro-max-review",
-   "title": "iPhone 18 Pro 系列在马开卖，Pro RM5,499 起",
-   "summary": "今年只推出 18 Pro 与 Pro Max，标准版 iPhone 18 尚未推出。Pro Max 256GB RM5,999，与上代首发价相同。",
-   "device_ids": [
-    "iphone-18-pro",
-    "iphone-18-pro-max"
-   ]
-  },
-  {
-   "id": "2026-09-13-iphone-price-hike-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "价格",
-   "date": "2026-09-13",
-   "source": "Malay Mail",
-   "url": "https://www.malaymail.com/news/tech-gadgets/2026/09/13/apple-quietly-hikes-iphone-air-17-17e-prices-in-malaysia-after-18-pro-launch/235058",
-   "title": "Apple 在马调涨 iPhone Air、17 与 17e 售价",
-   "summary": "18 Pro 发布后旧款涨价，部分型号最多贵 RM1,300；iPhone 17 256GB 现为 RM4,299，iPhone Air 256GB 为 RM5,299。",
-   "device_ids": [
-    "iphone-17"
-   ]
-  },
-  {
-   "id": "2026-09-apple-watch-12-my",
-   "region": "MY",
-   "category": "watch",
-   "kind": "上市",
-   "date": "2026-09",
-   "source": "Newswav",
-   "url": "https://newswav.com/article/apple-watch-series-12-and-ultra-4-arrive-in-malaysia-from-rm1-799-A2609_as9ELH",
-   "title": "Apple Watch Series 12 与 Ultra 4 登陆大马，RM1,799 起",
-   "summary": "Series 12 铝金属 42mm GPS 版 RM1,799 起，Ultra 4 为 RM3,699 起。",
-   "device_ids": [
-    "apple-watch-series-12",
-    "apple-watch-ultra-4"
    ]
   }
  ]
