@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-25T04:20:00+08:00",
+ "updated": "2026-12-25T04:22:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -23993,16 +23993,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Watch S5",
    "launch_my": "2026-06",
-   "price_myr": 639,
+   "price_myr": 659,
    "status": "在售",
    "image": "img/watch/xiaomi-watch-s5.png",
-   "price_note": "mi.com 现价：黑色 / 银色 RM639（划线 RM799）；陶瓷款 RM699（划线 RM899）",
+   "price_note": "mi.com 现价 RM659（黑 / 银，标价 RM799）/ RM719（绿 / 陶瓷蓝，标价 RM899），优惠结束日期未公布",
    "variants": [
     {
      "label": "46mm",
-     "price_myr": 639,
+     "price_myr": 659,
      "price_old": 799,
-     "price_date": "2026-12-01",
+     "price_date": "2026-12-25",
      "specs": {
       "case_mm": 46
      }
@@ -28340,6 +28340,20 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-25-xiaomi-watch-s5-rm659-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-25",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/xiaomi-watch-s5-46mm/buy/",
+   "title": "Xiaomi Watch S5 46mm 官网价由 RM639 调高到 RM659",
+   "summary": "mi.com 上黑色与银色版现为 RM659（标价 RM799），绿色与陶瓷蓝版为 RM719（标价 RM899）。",
+   "device_ids": [
+    "xiaomi-watch-s5"
+   ]
+  },
   {
    "id": "2026-12-25-huawei-deals-return-until-31-dec-my",
    "region": "MY",

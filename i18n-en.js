@@ -7905,7 +7905,7 @@ window.RADAR_EN = {
    "specs": {
     "health_sensors": "Heart rate sensor, Accelerometer, Gyroscope, Ambient light sensor"
    },
-   "price_note": "mi.com price: Black / Silver RM639 (struck-through RM799); ceramic versions RM699 (struck-through RM899)"
+   "price_note": "mi.com price RM659 (Black / Silver, list RM799) / RM719 (Jungle Green / Ceramic Blue, list RM899), end of offer not announced"
   },
   "huawei-watch-fit-5": {
    "features": [
@@ -10872,6 +10872,10 @@ window.RADAR_EN = {
   "2026-12-24-iphone-18-18e-air-2-dummies": {
    "title": "iPhone 18, 18e and Air 2 dummy units pictured together: the two cheaper models look more alike",
    "summary": "The image from leaker Sonny Dickson shows the two iPhone 18 cameras protruding directly from the back without the raised platform, while the iPhone Air 2 gains a second lens."
+  },
+  "2026-12-25-xiaomi-watch-s5-rm659-my": {
+   "title": "Xiaomi Watch S5 46mm goes up from RM639 to RM659 on mi.com",
+   "summary": "The Black and Silver versions are now RM659 (list price RM799), and Jungle Green and Ceramic Blue are RM719 (list price RM899)."
   }
  }
 };
