@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-24T04:15:00+08:00",
+ "updated": "2026-12-25T04:20:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -3937,23 +3937,27 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Pura 90s Pro",
    "launch_my": "2026-07",
-   "price_myr": 3699,
+   "price_myr": 2999,
    "status": "在售",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+256GB RM3,699、12+512GB RM3,999",
+   "price_note": "华为官网限时价 12+256GB RM2,999、12+512GB RM3,299（原价 RM3,699 / RM3,999），至 12 月 31 日",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 3699,
-     "price_date": "2026-12-24"
+     "price_myr": 2999,
+     "price_date": "2026-12-25",
+     "price_old": 3699,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_myr": 3999,
-     "price_date": "2026-12-24"
+     "price_myr": 3299,
+     "price_date": "2026-12-25",
+     "price_old": 3999,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -4008,17 +4012,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Pura 90s Pro Max",
    "launch_my": "2026-07",
-   "price_myr": 4899,
+   "price_myr": 4499,
    "status": "在售",
    "image": "img/phone/huawei-pura-90s-pro-max.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+512GB RM4,899",
+   "price_note": "华为官网限时价 12+512GB RM4,499（原价 RM4,899），至 12 月 31 日",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 4899,
-     "price_date": "2026-12-24",
+     "price_myr": 4499,
+     "price_date": "2026-12-25",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 4899,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -5162,16 +5168,16 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "P4 Power 5G",
    "launch_my": "2026-06",
-   "price_myr": 1802,
+   "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/realme-p4-power-5g.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM1,999，减店家券 RM200 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1802,
-     "price_old": 1959,
-     "price_date": "2026-09-14",
+     "price_myr": 1799,
+     "price_old": 1999,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -5223,7 +5229,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.realme.com/my/realme-p4-power-5g",
-    "https://nanoreview.net/en/phone/realme-p4-power"
+    "https://nanoreview.net/en/phone/realme-p4-power",
+    "https://www.lazada.com.my/products/pdp-i14916154422.html"
    ]
   },
   {
@@ -5627,7 +5634,7 @@ window.RADAR_DATA = {
     {
      "label": "12+256GB",
      "price_myr": 1899,
-     "price_old": 2319,
+     "price_old": 2229,
      "price_date": "2026-12-23",
      "ram_gb": 12,
      "storage_gb": 256,
@@ -5635,9 +5642,9 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 2446,
-     "price_old": 2659,
-     "price_date": "2026-10-12",
+     "price_myr": 2559,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
      "storage_gb": 512,
      "specs": {
@@ -5697,7 +5704,8 @@ window.RADAR_DATA = {
     "https://soyacincau.com/2026/05/05/infinix-gt-50-pro-malaysia-price-specs-promo-launch",
     "https://productnation.co/my/31363/infinix-gt-50-pro-launch-malaysia/",
     "https://nanoreview.net/en/phone/infinix-gt-50-pro",
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i14907466200.html"
    ]
   },
   {
@@ -6228,10 +6236,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "16 Pro+",
    "launch_my": "2026-04-06",
-   "price_myr": 2499,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/phone/realme-16-pro-plus.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店 8+256GB 标价 RM2,499，减店家券 RM200 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "12+512GB",
@@ -6243,11 +6251,12 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": null,
+     "price_myr": 2299,
      "launch_my": "2026-10",
-     "price_date": "2026-10-09",
+     "price_date": "2026-12-24",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": null
     }
    ],
    "specs": {
@@ -6292,7 +6301,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/388531/realme-16-pro-series-official-malaysia-from-rm1599/",
     "https://my.priceshop.com/en/news/realme-16-pro-snapdragon-7-gen-4-midranger-with-200mp-lumacolor-camera-for-rm2299",
     "https://www.realme.com/my/realme-16-pro-plus-5g",
-    "https://nanoreview.net/en/phone/realme-16-pro-plus"
+    "https://nanoreview.net/en/phone/realme-16-pro-plus",
+    "https://www.lazada.com.my/products/pdp-i14878749909.html"
    ]
   },
   {
@@ -6917,7 +6927,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/phone/realme-c100-5g.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店 4+256GB 标价 RM1,099，减店家券 RM100 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "4+128GB",
@@ -6928,10 +6938,11 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+256GB",
-     "price_myr": 1099,
-     "price_date": "2026-10-28",
+     "price_myr": 999,
+     "price_date": "2026-12-24",
      "ram_gb": 4,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1099
     }
    ],
    "specs": {
@@ -6981,7 +6992,8 @@ window.RADAR_DATA = {
     "Google Gemini"
    ],
    "sources": [
-    "https://www.realme.com/my/realme-c100-5g"
+    "https://www.realme.com/my/realme-c100-5g",
+    "https://www.lazada.com.my/products/pdp-i14929712390.html"
    ]
   },
   {
@@ -6990,17 +7002,18 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "C100i",
    "launch_my": "2026-04",
-   "price_myr": 649,
+   "price_myr": 569,
    "status": "在售",
    "image": "img/phone/realme-c100i.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店 4+128GB 标价 RM999，减店家券 RM430 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "4+128GB",
-     "price_myr": 649,
-     "price_date": "2026-10-28",
+     "price_myr": 569,
+     "price_date": "2026-12-24",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 649
     },
     {
      "label": "4+256GB",
@@ -7049,7 +7062,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.realme.com/my/realme-c100i",
-    "https://nanoreview.net/en/phone/realme-c100i"
+    "https://nanoreview.net/en/phone/realme-c100i",
+    "https://www.lazada.com.my/products/pdp-i14905923786.html"
    ]
   },
   {
@@ -7656,7 +7670,7 @@ window.RADAR_DATA = {
     {
      "label": "12+512GB",
      "price_myr": 2999,
-     "price_old": 3549,
+     "price_old": 3299,
      "price_date": "2026-12-23",
      "ram_gb": 12,
      "storage_gb": 512,
@@ -7713,7 +7727,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://nanoreview.net/en/phone/infinix-note-60-ultra",
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i14848613283.html"
    ]
   },
   {
@@ -7730,7 +7745,7 @@ window.RADAR_DATA = {
     {
      "label": "8+256GB",
      "price_myr": 1499,
-     "price_old": 1699,
+     "price_old": 1599,
      "price_date": "2026-12-23",
      "ram_gb": 8,
      "storage_gb": 256,
@@ -7738,9 +7753,9 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+256GB",
-     "price_myr": 1802,
-     "price_old": 1959,
-     "price_date": "2026-10-12",
+     "price_myr": 1799,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -7788,7 +7803,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://nanoreview.net/en/phone/infinix-note-60-pro",
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i14839695155.html"
    ]
   },
   {
@@ -8196,7 +8212,7 @@ window.RADAR_DATA = {
    "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/realme-16-pro-5g.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店 12+512GB 标价 RM2,399，减店家券 RM350 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "12+256GB",
@@ -8207,10 +8223,11 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 1999,
-     "price_date": "2026-07-17",
+     "price_myr": 2049,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": null
     }
    ],
    "specs": {
@@ -8258,7 +8275,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://www.realme.com/my/realme-16-pro-5g",
-    "https://nanoreview.net/en/phone/realme-16-pro"
+    "https://nanoreview.net/en/phone/realme-16-pro",
+    "https://www.lazada.com.my/products/pdp-i14878566695.html"
    ]
   },
   {
@@ -8267,17 +8285,18 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Note 80",
    "launch_my": "2026-03",
-   "price_myr": 599,
+   "price_myr": 549,
    "status": "在售",
    "image": "img/phone/realme-note-80.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM999，减店家券 RM450 后的价格（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 599,
-     "price_date": "2026-10-28",
+     "price_myr": 549,
+     "price_date": "2026-12-24",
      "ram_gb": 4,
-     "storage_gb": 64
+     "storage_gb": 64,
+     "price_old": 599
     }
    ],
    "specs": {
@@ -8313,7 +8332,9 @@ window.RADAR_DATA = {
     "AI 清晰人脸",
     "AI 抠图"
    ],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i14838207375.html"
+   ]
   },
   {
    "id": "redmagic-11-pro-golden-saga-limited-edition",
@@ -9032,7 +9053,7 @@ window.RADAR_DATA = {
     {
      "label": "8+256GB",
      "price_myr": 1099,
-     "price_old": 1619,
+     "price_old": 1299,
      "price_date": "2026-12-23",
      "ram_gb": 8,
      "storage_gb": 256,
@@ -9087,7 +9108,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://nanoreview.net/en/phone/infinix-note-edge",
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i4842597385.html"
    ]
   },
   {
@@ -9437,17 +9459,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Mate X7",
    "launch_my": "2026-01",
-   "price_myr": 8688,
+   "price_myr": 6688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 16+512GB RM8,688",
+   "price_note": "华为官网限时价 16+512GB RM6,688（原价 RM8,688），至 12 月 31 日",
    "variants": [
     {
      "label": "16+512GB",
-     "price_myr": 8688,
-     "price_date": "2026-12-24",
+     "price_myr": 6688,
+     "price_date": "2026-12-25",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 8688,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -11113,16 +11137,16 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "HOT 70",
    "launch_my": null,
-   "price_myr": 818,
+   "price_myr": 919,
    "status": "在售",
    "image": "img/phone/infinix-hot-70.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 818,
-     "price_old": 959,
-     "price_date": "2026-10-27",
+     "price_myr": 919,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 6,
      "storage_gb": 128
     }
@@ -11170,7 +11194,8 @@ window.RADAR_DATA = {
     "AI 课程表"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/infinix-hot-70"
+    "https://nanoreview.net/en/phone/infinix-hot-70",
+    "https://www.lazada.com.my/products/pdp-i14925062474.html"
    ]
   },
   {
@@ -11179,16 +11204,16 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "NOTE 50 Pro+ 5G",
    "launch_my": null,
-   "price_myr": 1654,
+   "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/infinix-note-50-proplus-5g.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1654,
-     "price_old": 1799,
-     "price_date": "2026-10-12",
+     "price_myr": 1799,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -11241,7 +11266,8 @@ window.RADAR_DATA = {
     "实时通话翻译"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/infinix-note-50-pro-plus-5g"
+    "https://nanoreview.net/en/phone/infinix-note-50-pro-plus-5g",
+    "https://www.lazada.com.my/products/pdp-i4564537700.html"
    ]
   },
   {
@@ -11250,18 +11276,26 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "Smart 20",
    "launch_my": null,
-   "price_myr": 575,
+   "price_myr": 579,
    "status": "在售",
    "image": "img/phone/infinix-smart-20.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 575,
-     "price_old": 659,
-     "price_date": "2026-10-12",
+     "price_myr": 579,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 4,
      "storage_gb": 64
+    },
+    {
+     "label": "4+128GB",
+     "price_myr": 639,
+     "price_old": null,
+     "price_date": "2026-12-24",
+     "ram_gb": 4,
+     "storage_gb": 128
     }
    ],
    "specs": {
@@ -11303,7 +11337,9 @@ window.RADAR_DATA = {
     "Infinix AI",
     "AI 速记 (SnapMemo)"
    ],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i14890106177.html"
+   ]
   },
   {
    "id": "nothing-cmf-phone-1",
@@ -15338,17 +15374,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad Air (2026)",
    "launch_my": "2026-08-18",
-   "price_myr": 3999,
+   "price_myr": 2999,
    "status": "在售",
    "image": "img/tablet/matepad-air-2026.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+256GB RM3,999",
+   "price_note": "华为官网限时价 8+256GB RM2,999（原价 RM3,999），至 12 月 31 日",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 3999,
-     "price_date": "2026-12-24",
+     "price_myr": 2999,
+     "price_date": "2026-12-25",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 3999,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -15484,17 +15522,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad Pro Max",
    "launch_my": "2026-06",
-   "price_myr": 5999,
+   "price_myr": 4999,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-pro-max.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 12+512GB RM5,999",
+   "price_note": "华为官网限时价 12+512GB RM4,999（原价 RM5,999），至 12 月 31 日",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 5999,
-     "price_date": "2026-12-24",
+     "price_myr": 4999,
+     "price_date": "2026-12-25",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 5999,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16771,17 +16811,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025",
    "launch_my": null,
-   "price_myr": 1599,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+128GB RM1,599",
+   "price_note": "华为官网限时价 8+128GB RM1,299（原价 RM1,599），至 12 月 31 日",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1599,
-     "price_date": "2026-12-24",
+     "price_myr": 1299,
+     "price_date": "2026-12-25",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 1599,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -16831,17 +16873,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 2025 PaperMatte Edition",
    "launch_my": null,
-   "price_myr": 1899,
+   "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 8+256GB RM1,899",
+   "price_note": "华为官网限时价 8+256GB RM1,599（原价 RM1,899），至 12 月 31 日",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1899,
-     "price_date": "2026-12-24",
+     "price_myr": 1599,
+     "price_date": "2026-12-25",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 1899,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -17024,9 +17068,9 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 1149,
-     "price_old": 1279,
-     "price_date": "2026-10-12",
+     "price_myr": 1159,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -17066,7 +17110,8 @@ window.RADAR_DATA = {
     "AI 屏幕识别"
    ],
    "sources": [
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i14904838671.html"
    ]
   },
   {
@@ -17083,7 +17128,7 @@ window.RADAR_DATA = {
     {
      "label": "8+256GB",
      "price_myr": 1499,
-     "price_old": 1899,
+     "price_old": 1689,
      "price_date": "2026-12-23",
      "ram_gb": 8,
      "storage_gb": 256,
@@ -17135,7 +17180,8 @@ window.RADAR_DATA = {
     "AI 艺术创作"
    ],
    "sources": [
-    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/"
+    "https://productnation.co/my/32476/infinix-christmas-gift-deals-malaysia-373M/",
+    "https://www.lazada.com.my/products/pdp-i4803645756.html"
    ]
   },
   {
@@ -17144,15 +17190,15 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "XPAD GT",
    "launch_my": null,
-   "price_myr": 1839,
+   "price_myr": 1899,
    "status": "在售",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1839,
-     "price_old": 1999,
-     "price_date": "2026-10-12",
+     "price_myr": 1899,
+     "price_old": null,
+     "price_date": "2026-12-24",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -17178,7 +17224,9 @@ window.RADAR_DATA = {
     "Infinix AI"
    ],
    "ai_features": [],
-   "sources": [],
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4610681197.html"
+   ],
    "image": "img/tablet/infinix-xpad-gt.png"
   },
   {
@@ -19502,9 +19550,9 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds Neo",
    "launch_my": "2026-09",
-   "price_myr": 499,
+   "price_myr": 399,
    "status": "在售",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM499",
+   "price_note": "华为官网限时价 RM399（原价 RM499），至 12 月 31 日",
    "specs": {
     "driver": "11 mm 多孔均衡动圈单元, 20–40000 Hz",
     "codecs": "Authentic sound, LDAC, HWA Audio Wireless, Hi-Res",
@@ -19525,7 +19573,9 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "image": "img/earbuds/huawei-freebuds-neo.png",
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 499,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-ear-3a",
@@ -20469,10 +20519,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeClip 2",
    "launch_my": "2026-01",
-   "price_myr": 749,
+   "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM749",
+   "price_note": "华为官网限时价 RM699（原价 RM749），至 12 月 31 日",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20498,7 +20548,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 749,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -20868,10 +20920,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeBuds 7i",
    "launch_my": null,
-   "price_myr": 329,
+   "price_myr": 299,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM329",
+   "price_note": "华为官网限时价 RM299（原价 RM329），至 12 月 31 日",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -20899,7 +20951,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 329,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -20963,10 +21017,10 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "AI BUDS",
    "launch_my": null,
-   "price_myr": 358,
+   "price_myr": 399,
    "status": "在售",
    "image": "img/earbuds/infinix-ai-buds.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "20Hz~20KHz, 10mm",
     "codecs": "Superior Sound Quality",
@@ -20984,7 +21038,11 @@ window.RADAR_DATA = {
     "Folax 语音助手"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4583493031.html"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "infinix-gt-buds-5",
@@ -20992,7 +21050,7 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "GT Buds 5",
    "launch_my": null,
-   "price_myr": 168,
+   "price_myr": 169,
    "status": "在售",
    "image": "img/earbuds/infinix-gt-buds-5.png",
    "price_note": "",
@@ -21019,7 +21077,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 3 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lowyat.net/2026/391745/infinix-gtwatch-5-pro-gtbuds-5-malaysia/"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "infinix-xbuds-h5",
@@ -21027,10 +21089,10 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "XBUDS H5",
    "launch_my": null,
-   "price_myr": 60,
+   "price_myr": 59,
    "status": "在售",
    "image": "img/earbuds/infinix-xbuds-h5.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "10mm",
     "codecs": "360° spatial audio",
@@ -21052,7 +21114,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 2 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i14950529677.html"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "infinix-zclip",
@@ -21060,10 +21126,10 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "ZCLIP",
    "launch_my": null,
-   "price_myr": 198,
+   "price_myr": 189,
    "status": "在售",
    "image": "img/earbuds/infinix-zclip.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "10 mm, 20Hz~20KHz",
     "battery_buds_h": 6.5,
@@ -21077,7 +21143,11 @@ window.RADAR_DATA = {
     "零漏音"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4711694968.html"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "iqoo-buds-1i",
@@ -21801,9 +21871,9 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Buds Air8",
    "launch_my": null,
-   "price_myr": 288,
+   "price_myr": 299,
    "status": "在售",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "11mm + 6mm",
     "codecs": "SBC, AAC, LHDC, Hi-Res",
@@ -21830,8 +21900,12 @@ window.RADAR_DATA = {
     "充电 10 分钟听 11 小时"
    ],
    "ai_features": [],
-   "sources": [],
-   "image": "img/earbuds/realme-buds-air8.png"
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i14884798086.html"
+   ],
+   "image": "img/earbuds/realme-buds-air8.png",
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "realme-buds-clip",
@@ -21839,10 +21913,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Buds Clip",
    "launch_my": null,
-   "price_myr": 399,
+   "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/realme-buds-clip.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM399，减店家券 RM150 后的价格（12 月 25 日查，不含平台优惠）",
    "specs": {
     "driver": "11mm Dual-Magnet 大振幅",
     "codecs": "AAC, SBC",
@@ -21867,7 +21941,11 @@ window.RADAR_DATA = {
     "智能敲击控制"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4780816036.html"
+   ],
+   "price_old": 399,
+   "price_date": "2026-12-25"
   },
   {
    "id": "realme-buds-t01",
@@ -21899,10 +21977,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Buds T200",
    "launch_my": null,
-   "price_myr": 199,
+   "price_myr": 99,
    "status": "在售",
    "image": "img/earbuds/realme-buds-t200.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM199，减店家券 RM100 后的价格（12 月 25 日查，不含平台优惠）",
    "specs": {
     "driver": "12.4mm",
     "codecs": "Hi-Res, LDAC, 990kbps, 20-40KHz, AAC, SBC",
@@ -21924,7 +22002,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 5 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4718629541.html"
+   ],
+   "price_old": 199,
+   "price_date": "2026-12-25"
   },
   {
    "id": "realme-buds-t200-lite",
@@ -21932,10 +22014,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Buds T200 Lite",
    "launch_my": null,
-   "price_myr": 119,
+   "price_myr": 69,
    "status": "在售",
    "image": "img/earbuds/realme-buds-t200-lite.png",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM119，减店家券 RM50 后的价格（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "12.4mm",
     "codecs": "AAC, SBC",
@@ -21952,7 +22034,11 @@ window.RADAR_DATA = {
     "充电 10 分钟听 5 小时"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4581564584.html"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": 119
   },
   {
    "id": "realme-buds-t310",
@@ -22608,9 +22694,9 @@ window.RADAR_DATA = {
    "brand": "TechLife",
    "model": "TechLife Studio H1",
    "launch_my": null,
-   "price_myr": 399,
+   "price_myr": 199,
    "status": "在售",
-   "price_note": "",
+   "price_note": "realme Lazada 官方店标价 RM399，减店家券 RM200 后的价格（12 月 24 日查，不含平台优惠）",
    "specs": {
     "driver": "40mm",
     "codecs": "AAC, SBC, LDAC, Hi-Res",
@@ -22631,8 +22717,12 @@ window.RADAR_DATA = {
     "充电 10 分钟听 10 小时"
    ],
    "ai_features": [],
-   "sources": [],
-   "image": "img/earbuds/techlife-studio-h1.png"
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4653777446.html"
+   ],
+   "image": "img/earbuds/techlife-studio-h1.png",
+   "price_date": "2026-12-24",
+   "price_old": 399
   },
   {
    "id": "techlife-wireless-earbuds",
@@ -23285,10 +23375,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 7",
    "launch_my": "2026-09",
-   "price_myr": 1199,
+   "price_myr": 999,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,199",
+   "price_note": "华为官网限时价 RM999（原价 RM1,199），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317, PPI 352",
@@ -23319,7 +23409,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 1199,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-gt-7-pro",
@@ -23327,10 +23419,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 7 Pro",
    "launch_my": "2026-09",
-   "price_myr": 1499,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7-pro.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,499",
+   "price_note": "华为官网限时价 RM1,299（原价 RM1,499），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317",
@@ -23361,7 +23453,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 1499,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "redmi-watch-6-active",
@@ -23772,10 +23866,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH KIDS X1 Pro",
    "launch_my": "2026-06",
-   "price_myr": 1599,
+   "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-kids-x1-pro.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,599",
+   "price_note": "华为官网限时价 RM1,299（原价 RM1,599），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED",
@@ -23804,7 +23898,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 1599,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "vivo-watch-gt-2",
@@ -23962,7 +24058,7 @@ window.RADAR_DATA = {
    "price_myr": 649,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 30 日",
+   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 31 日（部分颜色至 12 月 30 日）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -23992,7 +24088,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 799,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-30"
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -24000,10 +24096,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 5 Pro",
    "launch_my": "2026-05",
-   "price_myr": 1099,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5-pro.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,099",
+   "price_note": "华为官网限时价 RM899（原价 RM1,099），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 480 × 408, PPI 328",
@@ -24034,7 +24130,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 1099,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-ultimate-design-spring-edition",
@@ -24123,18 +24221,20 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT Runner 2",
    "launch_my": "2026-04",
-   "price_myr": 1499,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 43mm RM1,499",
+   "price_note": "华为官网限时价 43mm RM1,099（原价 RM1,499），至 12 月 31 日",
    "variants": [
     {
      "label": "43mm",
-     "price_myr": 1499,
-     "price_date": "2026-12-24",
+     "price_myr": 1099,
+     "price_date": "2026-12-25",
      "specs": {
       "case_mm": 43
-     }
+     },
+     "price_old": 1499,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -24735,10 +24835,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH D2",
    "launch_my": null,
-   "price_myr": 1999,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "华为官网年终优惠已于 12 月 23 日结束，恢复 RM1,999",
+   "price_note": "华为官网限时价 RM1,499（原价 RM1,999），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24763,7 +24863,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24"
+   "price_date": "2026-12-25",
+   "price_old": 1999,
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -25068,10 +25170,10 @@ window.RADAR_DATA = {
    "brand": "Infinix",
    "model": "XBAND",
    "launch_my": null,
-   "price_myr": 149,
+   "price_myr": 169,
    "status": "在售",
    "image": "img/watch/infinix-xband.png",
-   "price_note": "",
+   "price_note": "Infinix Lazada 官方店售价（12 月 24 日查，不含平台优惠）",
    "specs": {
     "display_size_in": 1.57,
     "battery_mah": 230,
@@ -25091,7 +25193,11 @@ window.RADAR_DATA = {
     "一键血氧与压力监测"
    ],
    "ai_features": [],
-   "sources": []
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i4672051708.html"
+   ],
+   "price_date": "2026-12-24",
+   "price_old": null
   },
   {
    "id": "nothing-cmf-watch-pro-2",
@@ -27229,10 +27335,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Watch S5",
    "launch_my": "2026-11",
-   "price_myr": 499,
+   "price_myr": 399,
    "status": "在售",
    "image": "img/watch/realme-watch-s5.png",
-   "price_note": "官网「Buy Now」已链接到 realme 官方 Lazada 店，标价 RM499，目前缺货；未见官方发布消息",
+   "price_note": "realme Lazada 官方店标价 RM499，减店家券 RM100 后的价格（12 月 25 日查，不含平台优惠）",
    "specs": {
     "display_size_in": 1.43,
     "display_type": "AMOLED",
@@ -27268,7 +27374,9 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.realme.com/my/realme-watch-s5",
     "https://www.lazada.com.my/products/i14930405301.html"
-   ]
+   ],
+   "price_old": 499,
+   "price_date": "2026-12-25"
   },
   {
    "id": "infinix-zclip-2-pro",
@@ -28056,9 +28164,242 @@ window.RADAR_DATA = {
     "https://mys.nubia.com/products/nubia-neo-5-gt-cooling-edition",
     "https://www.lowyat.net/2026/411454/nubia-neo-5-gt-5g-aquacore-cooling/"
    ]
+  },
+  {
+   "id": "nubia-pad-se",
+   "category": "tablet",
+   "brand": "nubia",
+   "model": "nubia Pad SE",
+   "launch_my": "2026-12-24",
+   "price_myr": 699,
+   "status": "预购",
+   "image": "img/tablet/nubia-pad-se.png",
+   "price_note": "nubia 官网商店预购价 RM699（12 月 24 日晚 8 点至 1 月 13 日），附送蓝牙键盘保护套；1 月 7 日起发货，1 月 8 日首销",
+   "variants": [
+    {
+     "label": "4+128GB",
+     "price_myr": 699,
+     "price_old": null,
+     "price_date": "2026-12-25",
+     "ram_gb": 4,
+     "storage_gb": 128
+    }
+   ],
+   "specs": {
+    "display_size_in": 10.1,
+    "display_type": "IPS LCD",
+    "resolution": "1280×800",
+    "refresh_hz": null,
+    "brightness_nits": null,
+    "chipset": "Unisoc T310",
+    "ram_gb": 4,
+    "storage_gb": 128,
+    "rear_mp": 8,
+    "front_mp": 5,
+    "battery_mah": 6500,
+    "wired_w": null,
+    "weight_g": 547.5,
+    "thickness_mm": 8.9,
+    "cellular": true,
+    "os": "Android 16",
+    "dimming": null,
+    "cooling": null,
+    "speakers": "立体声双扬声器",
+    "certs": null
+   },
+   "features": [
+    "附送蓝牙键盘保护套",
+    "金属机身",
+    "分屏多任务",
+    "microSD 扩展（最高 2TB）",
+    "护眼模式",
+    "4G LTE",
+    "人脸解锁"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://mys.nubia.com/products/nubia-pad-se",
+    "https://pokde.net/gadget/tablet/nubia-pad-se-opens-for-pre-order",
+    "https://xiaomitoday.com/nubia-launches-pad-se-tablet-in-malaysia-with-10-1-inch-display-unisoc-t310-and-4g-lte/"
+   ]
+  },
+  {
+   "id": "infinix-note-60-5g",
+   "category": "phone",
+   "brand": "Infinix",
+   "model": "Note 60 5G",
+   "launch_my": null,
+   "price_myr": null,
+   "status": "即将上市",
+   "image": "img/phone/infinix-note-60-5g.png",
+   "price_note": "Infinix Lazada 官方店已上架、标示 Coming Soon，马来西亚售价尚未公布；未见官方发布消息",
+   "variants": [
+    {
+     "label": "8+256GB",
+     "ram_gb": 8,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-12-25"
+    }
+   ],
+   "specs": {
+    "display_size_in": 6.78,
+    "display_type": "AMOLED",
+    "resolution": "2644×1208",
+    "refresh_hz": 144,
+    "brightness_nits": 4500,
+    "chipset": "Dimensity 7400 Ultimate",
+    "antutu": 977113,
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "main_cam_mp": 50,
+    "ultrawide_mp": 8,
+    "front_mp": 13,
+    "battery_mah": 6500,
+    "wired_w": 45,
+    "wireless_w": 30,
+    "weight_g": 199,
+    "thickness_mm": 7.5,
+    "ip": "IP64",
+    "os": "Android 16 · XOS 16",
+    "dimming": "DC 调光",
+    "cooling": "VC 均热板",
+    "speakers": "立体声双扬声器",
+    "certs": null
+   },
+   "features": [
+    "无线充电",
+    "旁路充电",
+    "NFC",
+    "红外遥控",
+    "屏下指纹",
+    "附送 3 个月 Google AI Plus"
+   ],
+   "ai_features": [],
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i15039497654.html",
+    "https://nanoreview.net/en/phone/infinix-note-60"
+   ]
+  },
+  {
+   "id": "infinix-xpad-30",
+   "category": "tablet",
+   "brand": "Infinix",
+   "model": "XPAD 30",
+   "launch_my": null,
+   "price_myr": null,
+   "status": "即将上市",
+   "image": "img/tablet/infinix-xpad-30.png",
+   "price_note": "Infinix Lazada 官方店已上架、标示 Coming Soon，附送保护套；马来西亚售价尚未公布，未见官方发布消息",
+   "variants": [
+    {
+     "label": "4+128GB · LTE",
+     "ram_gb": 4,
+     "storage_gb": 128,
+     "price_myr": null,
+     "price_date": "2026-12-25"
+    }
+   ],
+   "specs": {
+    "display_size_in": 11,
+    "display_type": null,
+    "resolution": "1920×1200",
+    "refresh_hz": 90,
+    "brightness_nits": 450,
+    "chipset": "Helio G88",
+    "ram_gb": 4,
+    "storage_gb": 128,
+    "rear_mp": 8,
+    "front_mp": 8,
+    "battery_mah": 7200,
+    "wired_w": 18,
+    "cellular": true,
+    "os": "Android 16 · XOS 16",
+    "dimming": null,
+    "cooling": null,
+    "speakers": "立体声双扬声器",
+    "certs": "TÜV 莱茵双重护眼认证"
+   },
+   "features": [
+    "个性化学习中心（36 万+ 免费教育资源）",
+    "家长远程管控",
+    "microSD 扩展（最高 1TB）",
+    "4G LTE",
+    "附送保护套"
+   ],
+   "ai_features": [
+    "Infinix AI",
+    "拍照搜题 (Snap for Answers)",
+    "一键问屏 (One-Tap Ask Screen)",
+    "AI 写作"
+   ],
+   "sources": [
+    "https://www.lazada.com.my/products/pdp-i15042178018.html",
+    "https://www.notebookcheck.net/Infinix-launches-affordable-tablet-with-11-inch-90Hz-display-and-1TB-microSD-support.1446841.0.html"
+   ]
   }
  ],
  "news": [
+  {
+   "id": "2026-12-25-huawei-deals-return-until-31-dec-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-25",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/phones/mate-x7-buy/",
+   "title": "华为官网优惠重启至 12 月 31 日：Mate X7 RM6,688，Pura 90s Pro RM2,999 起",
+   "summary": "昨天恢复原价的多款产品今天再度降价：Pura 90s Pro Max RM4,499、MatePad Air RM2,999、MatePad Pro Max RM4,999、WATCH GT 7 RM999、WATCH D2 RM1,499、FreeClip 2 RM699 等，全部至 12 月 31 日。",
+   "device_ids": [
+    "huawei-pura-90s-pro",
+    "huawei-pura-90s-pro-max",
+    "huawei-mate-x7",
+    "matepad-air-2026",
+    "huawei-matepad-pro-max",
+    "huawei-matepad-11-5-2025",
+    "huawei-matepad-11-5-2025-papermatte-edition",
+    "huawei-freebuds-neo",
+    "huawei-freeclip-2",
+    "huawei-freebuds-7i",
+    "huawei-watch-gt-7",
+    "huawei-watch-gt-7-pro",
+    "huawei-watch-kids-x1-pro",
+    "huawei-watch-fit-5-pro",
+    "huawei-watch-gt-runner-2",
+    "huawei-watch-d2"
+   ]
+  },
+  {
+   "id": "2026-12-25-realme-lazada-buds-clip-t200-watch-s5-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "优惠",
+   "date": "2026-12-25",
+   "source": "realme Malaysia (Lazada)",
+   "url": "https://www.lazada.com.my/products/pdp-i4780816036.html",
+   "title": "realme 官方 Lazada 店：Buds Clip RM249、Buds T200 RM99、Watch S5 RM399",
+   "summary": "以上为扣除店家券后的价格：Buds Clip 标价 RM399、Buds T200 标价 RM199、Watch S5 标价 RM499。店家未标明截止日期，平台优惠未计算在内。",
+   "device_ids": [
+    "realme-buds-clip",
+    "realme-buds-t200",
+    "realme-watch-s5"
+   ]
+  },
+  {
+   "id": "2026-12-25-infinix-note-60-5g-xpad-30-coming-soon-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-25",
+   "source": "Infinix Malaysia (Lazada)",
+   "url": "https://www.lazada.com.my/products/pdp-i15039497654.html",
+   "title": "Infinix NOTE 60 5G 与 XPAD 30 平板悄悄上架大马官方店，即将开卖",
+   "summary": "官方 Lazada 店标示 Coming Soon：NOTE 60 5G 为 8+256GB、天玑 7400 Ultimate、144Hz 1.5K 屏与 6,500mAh 电池，支持无线充电；XPAD 30 为 4+128GB、11 英寸 90Hz 屏与 7,200mAh 电池，附送保护套。售价未公布，未见官方发布消息。",
+   "device_ids": [
+    "infinix-note-60-5g",
+    "infinix-xpad-30"
+   ]
+  },
   {
    "id": "2026-12-24-huawei-year-end-deals-ended-my",
    "region": "MY",
@@ -28132,6 +28473,76 @@ window.RADAR_DATA = {
    "summary": "苹果新的支持文件说明，贴膜会增加厚度、降低屏幕柔韧性，开合时可能造成损坏；内屏自带的纳米纹理保护层也不要自行撕下。",
    "device_ids": [
     "iphone-duo"
+   ]
+  },
+  {
+   "id": "2026-12-24-nubia-pad-se-preorder-rm699-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2026-12-24",
+   "source": "Pokde.Net",
+   "url": "https://pokde.net/gadget/tablet/nubia-pad-se-opens-for-pre-order",
+   "title": "nubia Pad SE 平板在大马开放预购，RM699 附送键盘保护套",
+   "summary": "10.1 英寸屏、Unisoc T310、4+128GB、6,500mAh 电池，支持 4G LTE；预购至 1 月 13 日，1 月 8 日首销。",
+   "device_ids": [
+    "nubia-pad-se"
+   ]
+  },
+  {
+   "id": "2026-12-24-nothing-phone-4c-dec-28-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
+   "title": "Nothing 官宣 Phone (4c) 12 月 28 日在印度发布",
+   "summary": "官方称它是「进入 Nothing 的新起点」，设计更简约，采用高尔夫球纹理后盖；价格与完整配置未公布，也未提大马上市。",
+   "device_ids": [
+    "nothing-phone-4b"
+   ]
+  },
+  {
+   "id": "2026-12-24-samsung-galaxy-fit4-retail-leak",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/24/samsung-galaxy-fit-4-price-and-full-specs-leak-through-early-retail-listing/",
+   "title": "三星 Galaxy Fit 4 遭零售商提前上架：1.7 英寸屏、237mAh 电池",
+   "summary": "阿塞拜疆零售商标价 159.99 马纳特（约 94 美元），列出 1.7 英寸 AMOLED 屏、17.4 克与 5ATM 防水；三星尚未公布。",
+   "device_ids": [
+    "samsung-fit3"
+   ]
+  },
+  {
+   "id": "2026-12-24-oppo-a7-ultra-china-launch",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-24",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
+   "title": "OPPO A7 Ultra 在中国发布：12,000mAh 电池，主打耐摔",
+   "summary": "配天玑 7400 Max、6.78 英寸 1.5K 屏、80W 快充与 IP69K，零售价 3,099 元起；大马上市时间未公布。",
+   "device_ids": [
+    "oppo-a7-pro-max-5g"
+   ]
+  },
+  {
+   "id": "2026-12-24-iphone-18-18e-air-2-dummies",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
+   "title": "iPhone 18、18e 与 Air 2 机模同框曝光：两款平价机型外观更接近",
+   "summary": "爆料人 Sonny Dickson 的图片显示，iPhone 18 的两颗镜头直接从机背凸起，不再有整块平台；iPhone Air 2 多了第二颗镜头。",
+   "device_ids": [
+    "iphone-17"
    ]
   },
   {
@@ -28226,6 +28637,22 @@ window.RADAR_DATA = {
    "title": "三星发布 Exynos 2700：2nm 制程，GPU 性能提升最多 33%",
    "summary": "10 核 CPU 最高 4.24GHz，三星称能效提升 38%，Xclipse 970 GPU 能效提升 40%；外界预计部分地区的 Galaxy S27 系列会采用。",
    "device_ids": []
+  },
+  {
+   "id": "2026-12-23-soyacincau-awards-2026-best-headphones",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "评测",
+   "date": "2026-12-23",
+   "source": "SoyaCincau",
+   "url": "https://soyacincau.com/2026/12/23/best-headphones-to-buy-2026/",
+   "title": "SoyaCincau 2026 年度最佳耳机：Galaxy Buds4 Pro 夺金",
+   "summary": "银奖为 Nothing Headphone (1) Pro，铜奖为 AirPods Pro 3；评选看重佩戴、功能、续航与音质，只考虑仍在售的型号。",
+   "device_ids": [
+    "galaxy-buds4-pro",
+    "nothing-headphone-1-pro",
+    "airpods-pro-3"
+   ]
   },
   {
    "id": "2026-12-22-vivo-x500-pro-rm5799-my",
@@ -31379,20 +31806,6 @@ window.RADAR_DATA = {
    "device_ids": [
     "iqoo-16",
     "iqoo-15"
-   ]
-  },
-  {
-   "id": "2026-09-25-nothing-phone-3-price-my",
-   "region": "MY",
-   "category": "phone",
-   "kind": "价格",
-   "date": "2026-09-25",
-   "source": "SoyaCincau",
-   "url": "https://soyacincau.com/2026/09/25/nothing-phone-3-malaysia-price-cut/",
-   "title": "Nothing Phone (3) 在马降价，RM2,599 起",
-   "summary": "12GB+256GB 由 RM2,999 降至 RM2,599，16GB+512GB 由 RM3,499 降至 RM2,999。",
-   "device_ids": [
-    "nothing-phone-3"
    ]
   }
  ]

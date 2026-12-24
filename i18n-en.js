@@ -1160,7 +1160,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+256GB RM3,699, 12+512GB RM3,999"
+   "price_note": "Huawei store limited-time price 12+256GB RM2,999, 12+512GB RM3,299 (regular RM3,699 / RM3,999) until 31 Dec"
   },
   "huawei-pura-90s-pro-max": {
    "features": [
@@ -1184,7 +1184,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+512GB RM4,899"
+   "price_note": "Huawei store limited-time price 12+512GB RM4,499 (regular RM4,899) until 31 Dec"
   },
   "nothing-phone-4b": {
    "features": [
@@ -1634,7 +1634,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "certs": "TÜV Rheinland 5-star battery"
-   }
+   },
+   "price_note": "Official realme store on Lazada: listed at RM1,999, less the store's own RM200 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "realme-p4x": {
    "features": [
@@ -2001,7 +2002,8 @@ window.RADAR_EN = {
    "ai_features": [
     "Gemini",
     "Circle to Search"
-   ]
+   ],
+   "price_note": "Official realme store on Lazada ( 8+256GB ): listed at RM2,499, less the store's own RM200 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "nothing-phone-4a-pro": {
    "features": [
@@ -2234,7 +2236,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber 5,300 mm²"
-   }
+   },
+   "price_note": "Official realme store on Lazada ( 4+256GB ): listed at RM1,099, less the store's own RM100 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "realme-c100i": {
    "features": [
@@ -2253,7 +2256,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker"
-   }
+   },
+   "price_note": "Official realme store on Lazada ( 4+128GB ): listed at RM999, less the store's own RM430 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "redmi-a7-pro": {
    "features": [
@@ -2698,7 +2702,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Official realme store on Lazada ( 12+512GB ): listed at RM2,399, less the store's own RM350 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "realme-note-80": {
    "features": [
@@ -2711,7 +2716,8 @@ window.RADAR_EN = {
     "AI Eraser",
     "AI Clear Face",
     "AI Image Matting"
-   ]
+   ],
+   "price_note": "Official realme store on Lazada: listed at RM999, less the store's own RM450 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "redmagic-11-pro-golden-saga-limited-edition": {
    "features": [
@@ -3086,7 +3092,7 @@ window.RADAR_EN = {
     "dimming": "PWM 1440 Hz",
     "cooling": "Vapor chamber 3,550 mm²"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 16+512GB RM8,688"
+   "price_note": "Huawei store limited-time price 16+512GB RM6,688 (regular RM8,688) until 31 Dec"
   },
   "oppo-a6x": {
    "features": [
@@ -3683,7 +3689,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "infinix-note-50-proplus-5g": {
    "features": [
@@ -3714,7 +3721,8 @@ window.RADAR_EN = {
    "specs": {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
-   }
+   },
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "infinix-smart-20": {
    "features": [
@@ -3735,7 +3743,8 @@ window.RADAR_EN = {
     "AI CAM",
     "Infinix AI",
     "AI SnapMemo"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "nothing-cmf-phone-1": {
    "features": [
@@ -5067,7 +5076,7 @@ window.RADAR_EN = {
     "AI Slides",
     "AI Sheet Assistant"
    ],
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+256GB RM3,999"
+   "price_note": "Huawei store limited-time price 8+256GB RM2,999 (regular RM3,999) until 31 Dec"
   },
   "honor-magicpad4": {
    "features": [
@@ -5122,7 +5131,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "certs": "TÜV Rheinland ultra-thin bending resistance"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 12+512GB RM5,999"
+   "price_note": "Huawei store limited-time price 12+512GB RM4,999 (regular RM5,999) until 31 Dec"
   },
   "poco-pad-c1": {
    "features": [
@@ -5489,7 +5498,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland circular polarization"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+128GB RM1,599"
+   "price_note": "Huawei store limited-time price 8+128GB RM1,299 (regular RM1,599) until 31 Dec"
   },
   "huawei-matepad-11-5-2025-papermatte-edition": {
    "features": [
@@ -5511,7 +5520,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "SGS low visual fatigue · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light · TÜV Rheinland Reflection Free"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 8+256GB RM1,899"
+   "price_note": "Huawei store limited-time price 8+256GB RM1,599 (regular RM1,899) until 31 Dec"
   },
   "huawei-matepad-12-x-papermatte-edition": {
    "features": [
@@ -5591,7 +5600,8 @@ window.RADAR_EN = {
    "features": [
     "Eight-Speakers · DTS",
     "Infinix AI"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "nubia-pad-pro": {
    "features": [
@@ -6223,7 +6233,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm multi-hole equalization dynamic driver, 20–40000 Hz"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM499"
+   "price_note": "Huawei store limited-time price RM399 (regular RM499) until 31 Dec"
   },
   "nothing-ear-3a": {
    "features": [
@@ -6644,7 +6654,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM749"
+   "price_note": "Huawei store limited-time price RM699 (regular RM749) until 31 Dec"
   },
   "redmi-buds-8-lite": {
    "features": [
@@ -6798,7 +6808,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "11 mm quad-magnet dynamic driver unit, 20 Hz to 40 kHz"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM329"
+   "price_note": "Huawei store limited-time price RM299 (regular RM329) until 31 Dec"
   },
   "huawei-freebuds-se-4-anc": {
    "features": [
@@ -6822,7 +6832,8 @@ window.RADAR_EN = {
     "Smart Touchscreen Charging Case",
     "162 Languages Translation",
     "Folax"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "infinix-gt-buds-5": {
    "features": [
@@ -6844,14 +6855,16 @@ window.RADAR_EN = {
     "AI-driven DNS 3.0",
     "AI Mate integration",
     "10-min charge: 2 Hour"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "infinix-zclip": {
    "features": [
     "Trendy Clip-on Design",
     "Dynamic Bass Boost",
     "Zero Sound Leakage"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "iqoo-buds-1i": {
    "features": [
@@ -7056,7 +7069,8 @@ window.RADAR_EN = {
     "3D Spatial and Dynamic Audio",
     "NextBass Algorithm",
     "10-min charge: 11 Hours"
-   ]
+   ],
+   "price_note": "Price in the official realme store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "realme-buds-clip": {
    "features": [
@@ -7073,7 +7087,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "11mm Dual-Magnet Large-Amplitude"
-   }
+   },
+   "price_note": "Official realme store on Lazada: listed at RM399, less the store's own RM150 voucher (checked 25 Dec, platform vouchers not counted)"
   },
   "realme-buds-t01": {
    "features": [
@@ -7088,7 +7103,8 @@ window.RADAR_EN = {
     "Dynamic Audio",
     "3D Spatial Audio Effect",
     "10-min charge: 5 Hour"
-   ]
+   ],
+   "price_note": "Official realme store on Lazada: listed at RM199, less the store's own RM100 voucher (checked 25 Dec, platform vouchers not counted)"
   },
   "realme-buds-t200-lite": {
    "features": [
@@ -7097,7 +7113,8 @@ window.RADAR_EN = {
     "Dual-device Connection",
     "Super Low Latency",
     "10-min charge: 5 Hour"
-   ]
+   ],
+   "price_note": "Official realme store on Lazada: listed at RM119, less the store's own RM50 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "realme-buds-t310": {
    "features": [
@@ -7301,7 +7318,8 @@ window.RADAR_EN = {
     "Sponge memory cushion",
     "Google Fast Pair · dual-device connection",
     "10-min charge: 10 Hour"
-   ]
+   ],
+   "price_note": "Official realme store on Lazada: listed at RM399, less the store's own RM200 voucher (checked 24 Dec, platform vouchers not counted)"
   },
   "techlife-wireless-earbuds": {
    "features": [
@@ -7568,7 +7586,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer, Gyroscope, Magnetometer, Optical heart rate, Barometer"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,199"
+   "price_note": "Huawei store limited-time price RM999 (regular RM1,199) until 31 Dec"
   },
   "huawei-watch-gt-7-pro": {
    "features": [
@@ -7595,7 +7613,7 @@ window.RADAR_EN = {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a",
     "health_sensors": "Accelerometer sensor, Gyroscope sensor, Magnetometer, Optical heart rate"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,499"
+   "price_note": "Huawei store limited-time price RM1,299 (regular RM1,499) until 31 Dec"
   },
   "redmi-watch-6-active": {
    "features": [
@@ -7803,7 +7821,7 @@ window.RADAR_EN = {
     "Emotion",
     "Heart Rate"
    ],
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,599"
+   "price_note": "Huawei store limited-time price RM1,299 (regular RM1,599) until 31 Dec"
   },
   "vivo-watch-gt-2": {
    "features": [
@@ -7910,7 +7928,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 30 Dec"
+   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 31 Dec (some colours until 30 Dec)"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -7937,7 +7955,7 @@ window.RADAR_EN = {
     "water": "Mid-frame: Aluminum alloy, Bezel: Titanium alloy, 5 ATM",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,099"
+   "price_note": "Huawei store limited-time price RM899 (regular RM1,099) until 31 Dec"
   },
   "huawei-watch-ultimate-design-spring-edition": {
    "features": [
@@ -8006,7 +8024,7 @@ window.RADAR_EN = {
     "water": "5 ATM, IP69, Dive (Depth up to 40 metres",
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to 43mm RM1,499"
+   "price_note": "Huawei store limited-time price 43mm RM1,099 (regular RM1,499) until 31 Dec"
   },
   "oppo-watch-x3": {
    "features": [
@@ -8289,7 +8307,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Stress Mode"
    ],
-   "price_note": "HUAWEI Store year-end deal ended on 23 Dec; back to RM1,999"
+   "price_note": "Huawei store limited-time price RM1,499 (regular RM1,999) until 31 Dec"
   },
   "huawei-watch-fit-4": {
    "features": [
@@ -8445,7 +8463,8 @@ window.RADAR_EN = {
     "Female Menstruation",
     "Breathing exercises",
     "One - click O₂ & stress monitoring"
-   ]
+   ],
+   "price_note": "Price in the official Infinix store on Lazada (checked 24 Dec, platform vouchers not counted)"
   },
   "nothing-cmf-watch-pro-2": {
    "features": [
@@ -9377,7 +9396,7 @@ window.RADAR_EN = {
    ]
   },
   "realme-watch-s5": {
-   "price_note": "\"Buy Now\" on the official site now links to the realme Official Store on Lazada, listed at RM499 and currently out of stock; no official announcement seen",
+   "price_note": "Official realme store on Lazada: listed at RM499, less the store's own RM100 voucher (checked 25 Dec, platform vouchers not counted)",
    "features": [
     "Triple-action button design",
     "110 sports modes",
@@ -9872,6 +9891,57 @@ window.RADAR_EN = {
     "driver": "10.8 mm powerful dual-diaphram driver, 20 Hz to 20 kHz"
    },
    "price_note": "HUAWEI Malaysia store opened the pre-sale on 15 Dec: RM50 deposit (until 6 Jan 2027, 14:59), balance due 6–20 Jan; official launch on 6 Jan with pre-order gifts worth up to RM149; Malaysian price not announced yet"
+  },
+  "nubia-pad-se": {
+   "price_note": "nubia store pre-order price RM699 (from 8pm on 24 Dec to 13 Jan) with a free Bluetooth keyboard cover; ships from 7 Jan, first sale on 8 Jan",
+   "specs": {
+    "speakers": "Stereo speakers"
+   },
+   "features": [
+    "Bluetooth keyboard cover included",
+    "Metal body",
+    "Split-screen multitasking",
+    "microSD expansion (up to 2TB)",
+    "Eye-care mode",
+    "4G LTE",
+    "Face unlock"
+   ]
+  },
+  "infinix-note-60-5g": {
+   "price_note": "Listed as Coming Soon in the official Infinix store on Lazada; Malaysian price not announced yet; no official announcement seen",
+   "specs": {
+    "dimming": "DC dimming",
+    "cooling": "Vapor chamber",
+    "speakers": "Stereo speakers"
+   },
+   "features": [
+    "Wireless charging",
+    "Bypass charging",
+    "NFC",
+    "Infrared remote",
+    "In-display fingerprint scanner",
+    "3 months of Google AI Plus included"
+   ]
+  },
+  "infinix-xpad-30": {
+   "price_note": "Listed as Coming Soon in the official Infinix store on Lazada with a free casing; Malaysian price not announced yet, no official announcement seen",
+   "specs": {
+    "speakers": "Stereo speakers",
+    "certs": "TÜV Rheinland Dual Eye Protection"
+   },
+   "features": [
+    "Personalized Learning Center (360,000+ free educational resources)",
+    "Remote parental controls",
+    "microSD expansion (up to 1TB)",
+    "4G LTE",
+    "Casing included"
+   ],
+   "ai_features": [
+    "Infinix AI",
+    "Snap for Answers",
+    "One-Tap Ask Screen",
+    "AI Writing"
+   ]
   }
  },
  "news": {
@@ -9942,10 +10012,6 @@ window.RADAR_EN = {
   "2026-10-05-iqoo-16-my": {
    "title": "iQOO 16 expected in Malaysia in November",
    "summary": "8,400mAh battery, 165Hz display, 100W wired + 40W wireless; no local price yet, the iQOO 15 started at RM3,699."
-  },
-  "2026-09-25-nothing-phone-3-price-my": {
-   "title": "Nothing Phone (3) price cut in Malaysia, now from RM2,599",
-   "summary": "12GB+256GB drops from RM2,999 to RM2,599; 16GB+512GB from RM3,499 to RM2,999."
   },
   "2026-08-12-pixel-11-my": {
    "title": "Pixel 11 series arrives in Malaysia from RM3,999",
@@ -10770,6 +10836,42 @@ window.RADAR_EN = {
   "2026-12-23-samsung-exynos-2700-official": {
    "title": "Samsung announces the Exynos 2700: 2nm process and up to 33% faster GPU",
    "summary": "The 10-core CPU peaks at 4.24 GHz with a claimed 38% better power efficiency, and the Xclipse 970 GPU is said to be 40% more efficient. It is expected in Galaxy S27 models in some regions."
+  },
+  "2026-12-25-huawei-deals-return-until-31-dec-my": {
+   "title": "HUAWEI Store deals are back until 31 December: Mate X7 at RM6,688, Pura 90s Pro from RM2,999",
+   "summary": "Products that went back to regular price yesterday are discounted again: Pura 90s Pro Max RM4,499, MatePad Air RM2,999, MatePad Pro Max RM4,999, WATCH GT 7 RM999, WATCH D2 RM1,499, FreeClip 2 RM699 and more, all until 31 December."
+  },
+  "2026-12-25-realme-lazada-buds-clip-t200-watch-s5-my": {
+   "title": "Official realme Lazada store: Buds Clip RM249, Buds T200 RM99, Watch S5 RM399",
+   "summary": "These are prices after the store's own vouchers; list prices are RM399 for the Buds Clip, RM199 for the Buds T200 and RM499 for the Watch S5. The store shows no end date, and platform vouchers are not counted."
+  },
+  "2026-12-25-infinix-note-60-5g-xpad-30-coming-soon-my": {
+   "title": "Infinix NOTE 60 5G and XPAD 30 tablet quietly listed as coming soon in Malaysia",
+   "summary": "The official Lazada store marks both as Coming Soon. The NOTE 60 5G comes as 8+256GB with a Dimensity 7400 Ultimate, a 144Hz 1.5K display and a 6,500mAh battery with wireless charging. The XPAD 30 comes as 4+128GB with an 11-inch 90Hz display, a 7,200mAh battery and a free casing. Prices are not announced and no official announcement was seen."
+  },
+  "2026-12-24-nubia-pad-se-preorder-rm699-my": {
+   "title": "nubia Pad SE opens for pre-order in Malaysia at RM699 with a free keyboard cover",
+   "summary": "It has a 10.1-inch display, Unisoc T310, 4+128GB memory, a 6,500mAh battery and 4G LTE. Pre-orders run until 13 January, with first sales on 8 January."
+  },
+  "2026-12-23-soyacincau-awards-2026-best-headphones": {
+   "title": "SoyaCincau Awards 2026: Galaxy Buds4 Pro is the best headphone of the year",
+   "summary": "Silver goes to the Nothing Headphone (1) Pro and bronze to the AirPods Pro 3. Comfort, features, battery life and sound quality were judged, and only models still on sale were considered."
+  },
+  "2026-12-24-nothing-phone-4c-dec-28-launch": {
+   "title": "Nothing confirms the Phone (4c) for 28 December in India",
+   "summary": "Nothing calls it \"a new entry point\" with a more minimal design and a golf ball-like texture. Price and full specs are not out yet, and Malaysia was not mentioned."
+  },
+  "2026-12-24-samsung-galaxy-fit4-retail-leak": {
+   "title": "Samsung Galaxy Fit 4 listed early by a retailer: 1.7-inch display and 237mAh battery",
+   "summary": "An Azerbaijani retailer lists it at 159.99 manats (about US$94) with a 1.7-inch AMOLED display, a 17.4 g body and 5ATM water resistance. Samsung has not announced it."
+  },
+  "2026-12-24-oppo-a7-ultra-china-launch": {
+   "title": "OPPO A7 Ultra launches in China with a 12,000mAh battery and a tougher body",
+   "summary": "It has a Dimensity 7400 Max, a 6.78-inch 1.5K display, 80W charging and an IP69K rating, from 3,099 yuan. There is no word on Malaysia."
+  },
+  "2026-12-24-iphone-18-18e-air-2-dummies": {
+   "title": "iPhone 18, 18e and Air 2 dummy units pictured together: the two cheaper models look more alike",
+   "summary": "The image from leaker Sonny Dickson shows the two iPhone 18 cameras protruding directly from the back without the raised platform, while the iPhone Air 2 gains a second lens."
   }
  }
 };
