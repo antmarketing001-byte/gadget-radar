@@ -5177,7 +5177,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Quad speakers",
-    "certs": "SGS 5-star drop resistance · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
+    "certs": "SGS 5-star drop resistance · TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light",
+    "chipset": "Snapdragon 680 (4*Cortex-A73@2.4GHz + 4*Cortex-A53@1.9GHz)"
    }
   },
   "huawei-matepad-11-5-s-2026": {
@@ -5294,7 +5295,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Stereo speakers",
-    "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
+    "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light",
+    "chipset": "Snapdragon 680 (4*Cortex-A73@2.4GHz + 4*Cortex-A53@1.9GHz)"
    }
   },
   "redmagic-astra-golden-saga-limited-edition": {
@@ -5454,7 +5456,8 @@ window.RADAR_EN = {
     "Connected Network Sharing"
    ],
    "specs": {
-    "speakers": "Quad speakers"
+    "speakers": "Quad speakers",
+    "chipset": "Snapdragon 680 (4*Cortex-A73@2.4GHz + 4*Cortex-A53@1.9GHz)"
    },
    "price_note": "HONOR Store lists RM799; currently out of stock"
   },
@@ -6675,7 +6678,8 @@ window.RADAR_EN = {
   },
   "nothing-ear-3": {
    "specs": {
-    "driver": "12mm dynamic"
+    "driver": "12mm dynamic",
+    "codecs": "AAC, SBC, LDAC, Hi-Res"
    },
    "features": [
     "Super Mic calls (3 mics per bud + bone conduction)",
@@ -6933,7 +6937,10 @@ window.RADAR_EN = {
     "LOW LATENCY FOR RESPONSIVE USER EXPERIENCE",
     "LED"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM429"
+   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM429",
+   "specs": {
+    "codecs": "AAC, SBC, LDAC, Hi-Res"
+   }
   },
   "nothing-ear": {
    "features": [
