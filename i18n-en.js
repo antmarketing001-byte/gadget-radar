@@ -24,7 +24,7 @@ window.RADAR_EN = {
    }
   },
   "redmagic-12-pro": {
-   "price_note": "REDMAGIC Malaysia store launch promo is back, RM500 off (8-25 December): RM3,999 / RM4,499 / RM5,399, then back to RM4,499 (12+256GB) / RM4,999 (16+512GB) / RM5,899 (16+1TB)",
+   "price_note": "REDMAGIC Malaysia store launch promo (RM500 off) ended on 25 December; now back to RM4,499 (12+256GB) / RM4,999 (16+512GB) / RM5,899 (16+1TB)",
    "features": [
     "Bypass charging while gaming"
    ],
@@ -9319,7 +9319,7 @@ window.RADAR_EN = {
    }
   },
   "xiaomi-18-pro-max": {
-   "price_note": "mi.com price RM5,499 (12+256GB) / RM5,999 (12+512GB) / RM6,999 (16+1TB, RM1,000 early-bird rebate), regular RM5,999 / RM6,499 / RM7,999, end of offer not announced; the 16+1TB is sold only at Xiaomi Store and mi.com; some 12+512GB colours are out of stock",
+   "price_note": "mi.com price RM5,499 (12+256GB) / RM5,999 (12+512GB) / RM6,999 (16+1TB, RM1,000 early-bird rebate until 31 January 2027), regular RM5,999 / RM6,499 / RM7,999, end date for the other two versions not announced; the 16+1TB is sold only at Xiaomi Store and mi.com; some 12+512GB colours are out of stock",
    "features": [
     "2.9-inch AMOLED rear display (976×596, 1–120Hz)",
     "Xiaomi Privacy Display (hardware privacy screen)",
@@ -10883,6 +10883,38 @@ window.RADAR_EN = {
   "2026-12-25-xiaomi-watch-s5-rm659-my": {
    "title": "Xiaomi Watch S5 46mm goes up from RM639 to RM659 on mi.com",
    "summary": "The Black and Silver versions are now RM659 (list price RM799), and Jungle Green and Ceramic Blue are RM719 (list price RM899)."
+  },
+  "2026-12-26-redmagic-12-pro-price-back-my": {
+   "title": "REDMAGIC 12 Pro launch promo ends: Malaysia store back to RM4,499 and up",
+   "summary": "The RM500 discount ran until 25 December. The official store now lists RM4,499 (12+256GB), RM4,999 (16+512GB) and RM5,899 (16+1TB)."
+  },
+  "2026-12-24-samsung-malaysia-fake-whatsapp-groups": {
+   "title": "Samsung Malaysia warns of fake WhatsApp groups promising rewards or commission",
+   "summary": "Samsung Malaysia says such groups are not affiliated with it and may scam people or phish for information. Do not open links, files or QR codes shared there; call 1800 88 9999 to check, or 997 if you have already paid."
+  },
+  "2026-12-26-honor-tablet-x10-note-china": {
+   "title": "Honor Tablet X10 Note launches in China: 7.5-inch screen, 9,000mAh battery and dual SIM",
+   "summary": "It has a Snapdragon 4 Gen 4, a 120Hz LCD, 45W charging and an IP69K rating, from 1,899 yuan with sales from 30 December. Global availability is not announced."
+  },
+  "2026-12-26-galaxy-s27-ocean-mode-video": {
+   "title": "Galaxy S27 series may record underwater video, up to 4K 60fps on the main camera",
+   "summary": "Code in a new Expert RAW build adds video recording to Ocean Mode and mentions a 200MP main sensor. Samsung has not confirmed it."
+  },
+  "2026-12-25-redmi-turbo-6-pro-max-leak": {
+   "title": "REDMI Turbo 6 Pro Max tipped to get a 7-inch display and a battery above 10,000mAh",
+   "summary": "Digital Chat Station says it uses a Dimensity 9-series chip, a metal frame and a 3D ultrasonic fingerprint sensor. A January 2027 debut in China is expected, but Xiaomi has not announced it."
+  },
+  "2026-12-24-ipad-air-11-oled-production": {
+   "title": "OLED panels for the 11-inch iPad Air reportedly in mass production, launch expected in H1 2027",
+   "summary": "ZDNet Korea reports that BOE has Apple's approval to make the 11-inch panels, with Samsung expected to share those orders and supply all 13-inch panels."
+  },
+  "2026-12-24-iphone-20-thinner-magsafe": {
+   "title": "iPhone 20 tipped to be thinner with a bigger battery and a dual-ring MagSafe",
+   "summary": "Leaker Fixed Focus Digital says the design is still awaiting engineering validation and largely keeps the iPhone 18 look, while two magnet rings should hold accessories more firmly."
+  },
+  "2026-12-24-nothing-2027-laptop-watch-foldable-tease": {
+   "title": "Nothing teases a laptop, smartwatch and foldable products for 2027",
+   "summary": "The hint comes from the latest Ear (note) promotional video. None of the devices have been confirmed."
   }
  }
 };

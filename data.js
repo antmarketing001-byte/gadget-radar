@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-25T04:22:00+08:00",
+ "updated": "2026-12-26T04:20:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -586,36 +586,30 @@ window.RADAR_DATA = {
    "brand": "RedMagic",
    "model": "RedMagic 12 Pro",
    "launch_my": "2026-11-10",
-   "price_myr": 3999,
+   "price_myr": 4499,
    "status": "在售",
-   "price_note": "REDMAGIC 大马官方商店首发优惠回归，减 RM500（12 月 8–25 日）：RM3,999 / RM4,499 / RM5,399，之后恢复 RM4,499（12+256GB）/ RM4,999（16+512GB）/ RM5,899（16+1TB）",
+   "price_note": "REDMAGIC 大马官方商店首发优惠（减 RM500）已于 12 月 25 日结束，现恢复 RM4,499（12+256GB）/ RM4,999（16+512GB）/ RM5,899（16+1TB）",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_myr": 3999,
-     "price_date": "2026-12-09",
-     "price_old": 4499,
-     "promo_until": "2026-12-25"
+     "price_myr": 4499,
+     "price_date": "2026-12-26"
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_myr": 4499,
-     "price_date": "2026-12-09",
-     "price_old": 4999,
-     "promo_until": "2026-12-25"
+     "price_myr": 4999,
+     "price_date": "2026-12-26"
     },
     {
      "label": "16+1TB",
      "ram_gb": 16,
      "storage_gb": 1024,
-     "price_myr": 5399,
-     "price_date": "2026-12-09",
-     "price_old": 5899,
-     "promo_until": "2026-12-25"
+     "price_myr": 5899,
+     "price_date": "2026-12-26"
     }
    ],
    "specs": {
@@ -27080,7 +27074,7 @@ window.RADAR_DATA = {
    "price_myr": 5499,
    "status": "在售",
    "image": "img/phone/xiaomi-18-pro-max.png",
-   "price_note": "mi.com 现价 RM5,499（12+256GB）/ RM5,999（12+512GB）/ RM6,999（16+1TB，早鸟回扣 RM1,000），原价 RM5,999 / RM6,499 / RM7,999，优惠结束日期未公布；16+1TB 仅在 Xiaomi Store 与 mi.com 发售，12+512GB 部分颜色缺货",
+   "price_note": "mi.com 现价 RM5,499（12+256GB）/ RM5,999（12+512GB）/ RM6,999（16+1TB，早鸟回扣 RM1,000，至 2027 年 1 月 31 日），原价 RM5,999 / RM6,499 / RM7,999，其余两个版本的优惠结束日期未公布；16+1TB 仅在 Xiaomi Store 与 mi.com 发售，12+512GB 部分颜色缺货",
    "variants": [
     {
      "label": "12+256GB",
@@ -27105,7 +27099,8 @@ window.RADAR_DATA = {
      "price_myr": 6999,
      "price_old": 7999,
      "price_date": "2026-12-24",
-     "launch_my": "2026-12-23"
+     "launch_my": "2026-12-23",
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -27162,7 +27157,8 @@ window.RADAR_DATA = {
     "https://www.mi.com/my/product/xiaomi-18-pro-max/buy/",
     "https://www.mi.com/my/product/xiaomi-18-pro-max/specs/",
     "https://soyacincau.com/2026/11/18/xiaomi-18-pro-and-18-pro-max-malaysia-launch-price-specs/",
-    "https://soyacincau.com/2026/12/23/xiaomi-18-pro-max-16gb-1tb-storage-malaysia-price-specs/"
+    "https://soyacincau.com/2026/12/23/xiaomi-18-pro-max-16gb-1tb-storage-malaysia-price-specs/",
+    "https://productnation.co/my/32533/xiaomi-18-pro-max-1tb-malaysia-price-lIdG/"
    ]
   },
   {
@@ -28341,6 +28337,46 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-26-redmagic-12-pro-price-back-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-26",
+   "source": "REDMAGIC Malaysia",
+   "url": "https://my.redmagic.gg/products/redmagic-12-pro",
+   "title": "REDMAGIC 12 Pro 首发优惠结束，大马官网回到 RM4,499 起",
+   "summary": "减 RM500 的优惠 12 月 25 日截止，官网现售 RM4,499（12+256GB）、RM4,999（16+512GB）、RM5,899（16+1TB）。",
+   "device_ids": [
+    "redmagic-12-pro"
+   ]
+  },
+  {
+   "id": "2026-12-26-honor-tablet-x10-note-china",
+   "region": "INTL",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2026-12-26",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/25/honor-tablet-x10-note-launches-as-a-smartphone-tablet-hybrid-with-9000mah-battery-and-7-5-inch-display/",
+   "title": "荣耀平板 X10 Note 在中国发布：7.5 英寸屏、9,000mAh，可插双卡",
+   "summary": "配骁龙 4 Gen 4、120Hz LCD 屏、45W 快充与 IP69K 防护，1,899 元起，12 月 30 日开卖；海外上市未公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-26-galaxy-s27-ocean-mode-video",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-26",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
+   "title": "传 Galaxy S27 系列支持水下录像，主摄可拍 4K 60fps",
+   "summary": "新版 Expert RAW 的程序代码显示 Ocean Mode 将加入录像功能，并提到 2 亿像素主摄；三星尚未证实。",
+   "device_ids": [
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
    "id": "2026-12-25-xiaomi-watch-s5-rm659-my",
    "region": "MY",
    "category": "watch",
@@ -28413,6 +28449,18 @@ window.RADAR_DATA = {
     "infinix-note-60-5g",
     "infinix-xpad-30"
    ]
+  },
+  {
+   "id": "2026-12-25-redmi-turbo-6-pro-max-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-25",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/25/redmi-turbo-6-pro-max-leak-hints-at-over-10000mah-battery-and-7-inch-display/",
+   "title": "传 REDMI Turbo 6 Pro Max 配 7 英寸大屏，电池超过 10,000mAh",
+   "summary": "爆料人数码闲聊站称它采用天玑 9 系芯片、金属中框与 3D 超声波指纹；预计 2027 年 1 月在中国发布，小米尚未公布。",
+   "device_ids": []
   },
   {
    "id": "2026-12-24-huawei-year-end-deals-ended-my",
@@ -28558,6 +28606,58 @@ window.RADAR_DATA = {
    "device_ids": [
     "iphone-17"
    ]
+  },
+  {
+   "id": "2026-12-24-samsung-malaysia-fake-whatsapp-groups",
+   "region": "MY",
+   "category": "phone",
+   "kind": "行业",
+   "date": "2026-12-24",
+   "source": "ProductNation",
+   "url": "https://productnation.co/my/32539/samsung-malaysia-fake-whatsapp-group-scam-pUUg/",
+   "title": "三星大马提醒：以「做任务领佣金」招揽的 WhatsApp 群是假的",
+   "summary": "三星大马表示这类群组与公司无关，可能骗钱或套取个人资料；别打开群里的链接、文件或二维码，有疑问可拨 1800 88 9999，已付款请拨 997。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-24-ipad-air-11-oled-production",
+   "region": "INTL",
+   "category": "tablet",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
+   "title": "传 11 英寸 iPad Air 的 OLED 屏已开始量产，新机 2027 上半年推出",
+   "summary": "ZDNet Korea 报道，京东方已获苹果批准量产 11 英寸面板，三星预计分担 11 英寸订单并供应全部 13 英寸面板。",
+   "device_ids": [
+    "ipad-air-m4-11"
+   ]
+  },
+  {
+   "id": "2026-12-24-iphone-20-thinner-magsafe",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+   "title": "传标准版 iPhone 20 更轻薄、电池更大，MagSafe 改为双磁环",
+   "summary": "爆料人「定焦数码」称设计仍在工程验证阶段，外观大致沿用 iPhone 18，双磁环可让配件吸得更牢。",
+   "device_ids": [
+    "iphone-17"
+   ]
+  },
+  {
+   "id": "2026-12-24-nothing-2027-laptop-watch-foldable-tease",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-24",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412196/nothing-laptop-smartwatch-foldable-2027/",
+   "title": "Nothing 宣传片暗示 2027 年推出笔电、智能手表与折叠产品",
+   "summary": "线索来自 Ear (note) 的最新宣传影片，官方尚未确认任何一款产品。",
+   "device_ids": []
   },
   {
    "id": "2026-12-23-huawei-year-end-deals-end-dates-my",
@@ -31830,9 +31930,9 @@ window.RADAR_DATA = {
     "8+256GB": "2026-11-28=1599 2026-12-02=1499 2026-12-16=1599 2026-12-17=1499"
    },
    "redmagic-12-pro": {
-    "12+256GB": "2026-11-28=4499 2026-12-09=3999",
-    "16+512GB": "2026-11-28=4999 2026-12-09=4499",
-    "16+1TB": "2026-11-28=5899 2026-12-09=5399"
+    "12+256GB": "2026-11-28=4499 2026-12-09=3999 2026-12-26=4499",
+    "16+512GB": "2026-11-28=4999 2026-12-09=4499 2026-12-26=4999",
+    "16+1TB": "2026-11-28=5899 2026-12-09=5399 2026-12-26=5899"
    },
    "iqoo-16": {
     "12+256GB": "2026-12-09=5499",
