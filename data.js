@@ -28372,7 +28372,7 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
    "title": "传 Galaxy S27 系列支持水下录像，主摄可拍 4K 60fps",
    "summary": "新版 Expert RAW 的程序代码显示 Ocean Mode 将加入录像功能，并提到 2 亿像素主摄；三星尚未证实。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "galaxy-s26-ultra"
    ]
   },
@@ -28519,7 +28519,7 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
    "title": "传 OPPO Find N7 改走阔折叠路线，农历新年后全球发布",
    "summary": "爆料人数码闲聊站称 Find N7 内屏约 7.6 英寸，机身比例接近 Galaxy Z Fold8 与 iPhone Duo；发布时间或在 2 月至 3 月。OPPO 已确认会在全球推出，大马上市时间未公布。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "oppo-find-n6"
    ]
   },
@@ -28561,7 +28561,7 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
    "title": "Nothing 官宣 Phone (4c) 12 月 28 日在印度发布",
    "summary": "官方称它是「进入 Nothing 的新起点」，设计更简约，采用高尔夫球纹理后盖；价格与完整配置未公布，也未提大马上市。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "nothing-phone-4b"
    ]
   },
@@ -28575,7 +28575,7 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/24/samsung-galaxy-fit-4-price-and-full-specs-leak-through-early-retail-listing/",
    "title": "三星 Galaxy Fit 4 遭零售商提前上架：1.7 英寸屏、237mAh 电池",
    "summary": "阿塞拜疆零售商标价 159.99 马纳特（约 94 美元），列出 1.7 英寸 AMOLED 屏、17.4 克与 5ATM 防水；三星尚未公布。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "samsung-fit3"
    ]
   },
@@ -28589,7 +28589,7 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
    "title": "OPPO A7 Ultra 在中国发布：12,000mAh 电池，主打耐摔",
    "summary": "配天玑 7400 Max、6.78 英寸 1.5K 屏、80W 快充与 IP69K，零售价 3,099 元起；大马上市时间未公布。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "oppo-a7-pro-max-5g"
    ]
   },
@@ -28603,7 +28603,7 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
    "title": "iPhone 18、18e 与 Air 2 机模同框曝光：两款平价机型外观更接近",
    "summary": "爆料人 Sonny Dickson 的图片显示，iPhone 18 的两颗镜头直接从机背凸起，不再有整块平台；iPhone Air 2 多了第二颗镜头。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "iphone-17"
    ]
   },
@@ -28629,7 +28629,7 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
    "title": "传 11 英寸 iPad Air 的 OLED 屏已开始量产，新机 2027 上半年推出",
    "summary": "ZDNet Korea 报道，京东方已获苹果批准量产 11 英寸面板，三星预计分担 11 英寸订单并供应全部 13 英寸面板。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "ipad-air-m4-11"
    ]
   },
@@ -28643,7 +28643,7 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
    "title": "传标准版 iPhone 20 更轻薄、电池更大，MagSafe 改为双磁环",
    "summary": "爆料人「定焦数码」称设计仍在工程验证阶段，外观大致沿用 iPhone 18，双磁环可让配件吸得更牢。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "iphone-17"
    ]
   },
@@ -28736,7 +28736,7 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
    "title": "传 Nothing Phone (4c) 取消透明背板，定位更平价",
    "summary": "曝光图显示它采用普通聚碳酸酯实色后盖、药丸形双摄模组，没有品牌标志性的透明设计和灯效；Nothing 尚未证实。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "nothing-phone-4b"
    ]
   },
@@ -28846,7 +28846,7 @@ window.RADAR_DATA = {
    "url": "https://www.lowyat.net/2026/412105/nothing-phone-5a-lite-leak/",
    "title": "传 Nothing Phone (5a) Lite 将至：配置反而比上一代低",
    "summary": "DevCheck 资料显示它用 6.67 英寸 HD+ 120Hz 屏幕、天玑 6300 Apex、4+128GB 与 5,200mAh 电池，且没有 NFC；外媒推测最早明年 1 月底发布，Nothing 尚未证实。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "nothing-phone-3a-lite"
    ]
   },
@@ -29039,7 +29039,7 @@ window.RADAR_DATA = {
    "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
    "title": "Redmi Pad 3 在中国发布：电池升级至 10,000mAh",
    "summary": "Redmi Pad 3 延续 Pad 2 的 11 英寸 2.5K 90Hz 屏和 Helio G100 Ultra，主要升级为 10,000mAh 电池（18W 充电），最高 8+256GB，保留 3.5mm 耳机孔。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "redmi-pad-2"
    ]
   },
@@ -29053,7 +29053,7 @@ window.RADAR_DATA = {
    "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
    "title": "传 nubia Z90 将于 1 月 14 日全球发布",
    "summary": "泄露资料显示 nubia Z90 搭载骁龙 8 Elite Gen 5、200MP 主摄与 64MP 3 倍潜望长焦、7,100mAh 电池、80W 有线 / 50W 无线充电，机身 7.62mm、IP68/IP69。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "nubia-z80-ultra"
    ]
   },
@@ -31017,7 +31017,7 @@ window.RADAR_DATA = {
    "url": "https://soyacincau.com/2026/11/22/samsung-won-joon-choi-new-mobile-mx-chief-succeeds-tm-roh/",
    "title": "三星任命崔元俊（Won-Joon Choi）为移动业务（MX）新负责人，接替卢泰文",
    "summary": "三星 11 月 20 日宣布，曾主导 Galaxy S26 与 Z Fold8 发布的 MX 首席运营官崔元俊升任 MX 业务负责人；卢泰文继续担任 DX 部门负责人兼联席 CEO。",
-   "device_ids": [
+   "device_ids": [], "related_ids": [
     "galaxy-s26",
     "galaxy-z-fold8"
    ]
