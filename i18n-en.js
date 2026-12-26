@@ -63,7 +63,7 @@ window.RADAR_EN = {
    ]
   },
   "iqoo-16": {
-   "price_note": "Launched and on sale in Malaysia on 8 December; the vivo E-Store launch prices RM5,499 / RM5,899 / RM6,399, first due to end on 17 December, were still live on 18 December with no new end date shown; regular prices RM5,799 (12+256GB) / RM6,199 (12+512GB) / RM6,599 (16+512GB)",
+   "price_note": "vivo E-Store promo price until 31 December: RM5,499 (12+256GB) / RM5,899 (12+512GB) / RM6,399 (16+512GB); struck-through RM5,799 / RM6,199 / RM6,599",
    "features": [
     "Direct-drive power (bypasses the battery while gaming)",
     "5,000Hz touch sampling"
@@ -94,7 +94,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "vivo E-Store now RM5,799 (struck-through RM5,999); the earlier RM5,099 deal has ended; no end date stated"
+   "price_note": "vivo E-Store promo price RM5,399 until 3 January; struck-through RM5,999 (previously sold at RM5,799)"
   },
   "vivo-x500": {
    "features": [
@@ -114,7 +114,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo speakers"
-   }
+   },
+   "price_note": "vivo E-Store promo price until 3 January, then back to RM4,699 (12+256GB) / RM5,299 (12+512GB)"
   },
   "oppo-find-x10": {
    "features": [
@@ -304,7 +305,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "vivo E-Store cut RM200: RM6,199 (12+256GB) / RM6,799 (12+512GB), struck-through RM6,399 / RM6,999; no end date shown"
+   "price_note": "vivo E-Store promo price RM5,799 (12+256GB) / RM6,399 (12+512GB) until 3 January; struck-through RM6,399 / RM6,999"
   },
   "iphone-18-pro-max": {
    "features": [
@@ -815,7 +816,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber 3,800 mm²",
     "certs": "MIL-STD-810H military-grade · SGS 5-star sunlight-readable display · SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: 6+128GB from RM1,399 and 6+256GB from RM1,699 (depending on colour); 8+256GB cut to RM1,899 (regular RM1,999); no end date stated"
+   "price_note": "vivo E-Store promo price until 31 December: RM1,399 (6+128GB) / RM1,699 (6+256GB) / RM1,899 (8+256GB); struck-through RM1,499 / RM1,799 / RM1,999"
   },
   "pixel-11-pro": {
    "features": [
@@ -1719,7 +1720,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · 400% volume",
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo store: the 6+128GB Flash Deal has ended, now RM1,099 (regular RM1,299); 6+256GB RM1,299, 8+256GB RM1,499"
+   "price_note": "vivo E-Store promo price until 31 December: RM1,099 (6+128GB) / RM1,299 (6+256GB) / RM1,499 (8+256GB); struck-through RM1,299 / RM1,499 / RM1,699"
   },
   "xiaomi-17t": {
    "features": [
@@ -1837,7 +1838,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store: 8+256GB cut again to RM1,599 (struck-through RM1,999, currently out of stock); 12+256GB RM2,199; no end date stated"
+   "price_note": "vivo E-Store promo price until 31 December: RM1,599 (8+256GB); struck-through RM1,999; currently out of stock"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -1868,7 +1869,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store: 8+128GB cut again to RM1,199 (struck-through RM1,499); 8+256GB RM1,599; no end date stated"
+   "price_note": "vivo E-Store promo price until 31 December: RM1,199 (8+128GB); struck-through RM1,499"
   },
   "oppo-a6c": {
    "features": [
@@ -2353,7 +2354,8 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Symmetrical stereo speakers"
-   }
+   },
+   "price_note": "vivo E-Store promo price until 31 December: RM1,899 (8+512GB); struck-through RM1,999"
   },
   "tecno-camon-50-ultra": {
    "specs": {
@@ -2850,7 +2852,7 @@ window.RADAR_EN = {
    "specs": {
     "certs": "SGS 5-star drop resistance · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "vivo E-Store 12.12 Special has ended: 8+256GB back to RM1,599; 6+128GB now RM799 (struck-through RM899)"
+   "price_note": "vivo E-Store promo price until 31 December: RM799 (6+128GB); struck-through RM899"
   },
   "xiaomi-leica-leitzphone-powered-by-xiaomi": {
    "features": [
@@ -4731,7 +4733,7 @@ window.RADAR_EN = {
     "thickness_note": "Some colours 9.7 / 4.55 mm, 226 g",
     "certs": "TÜV Rheinland Full Care Display"
    },
-   "price_note": "vivo E-Store: 16+512GB now RM5,999 (struck-through RM6,999; the earlier deal price was RM4,999); no end date stated"
+   "price_note": "vivo E-Store promo price until 31 December: RM5,999 (16+512GB); struck-through RM6,999"
   },
   "vivo-x200-pro": {
    "features": [
@@ -4791,7 +4793,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free"
-   }
+   },
+   "price_note": "vivo E-Store promo price until 31 December: RM3,165 (12+256GB); struck-through RM3,599"
   },
   "vivo-x300-pro": {
    "features": [
@@ -4821,7 +4824,8 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free"
-   }
+   },
+   "price_note": "vivo E-Store promo price until 31 December: RM3,799 (12+256GB); struck-through RM4,299"
   },
   "vivo-y21d": {
    "features": [
@@ -6889,7 +6893,7 @@ window.RADAR_EN = {
     "Personalized Theme Pop-Ups",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "vivo Malaysia E-Store now RM79 (regular RM129); no end date shown"
+   "price_note": "vivo E-Store promo price until 31 December: RM79; struck-through RM129"
   },
   "iqoo-buds-pro": {
    "features": [
@@ -6899,7 +6903,7 @@ window.RADAR_EN = {
     "Find My Earphones",
     "10-min charge: 3.5 Hours"
    ],
-   "price_note": "RM149 on the vivo online store (struck-through price RM199)"
+   "price_note": "vivo E-Store promo price until 31 December: RM149; struck-through RM199"
   },
   "nothing-cmf-buds-2": {
    "features": [
@@ -9093,7 +9097,7 @@ window.RADAR_EN = {
    }
   },
   "vivo-v80-5g": {
-   "price_note": "Pre-orders have ended; on open sale on the vivo E-Store from 28 Nov at RM2,499 / RM2,799 / RM3,399 (struck-through RM2,599 / RM2,899 / RM3,499), no end date shown",
+   "price_note": "vivo E-Store promo price until 31 December: RM2,499 (8+128GB) / RM2,799 (8+256GB) / RM3,399 (8+512GB); struck-through RM2,599 / RM2,899 / RM3,499",
    "features": [
     "3D Stellar Design (Starwish Purple)",
     "50MP ZEISS OIS main camera (LYTIA 700V)",
@@ -9647,7 +9651,7 @@ window.RADAR_EN = {
    }
   },
   "iqoo-16s": {
-   "price_note": "Launched and on sale in Malaysia on 8 December; the vivo E-Store launch prices RM2,999 / RM3,399, first due to end on 17 December, were still live on 18 December with no new end date shown; regular prices RM3,199 (8+256GB) / RM3,499 (12+256GB)",
+   "price_note": "vivo E-Store promo price until 31 December: RM2,999 (8+256GB) / RM3,399 (12+256GB); struck-through RM3,199 / RM3,499",
    "specs": {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
@@ -10915,6 +10919,30 @@ window.RADAR_EN = {
   "2026-12-24-nothing-2027-laptop-watch-foldable-tease": {
    "title": "Nothing teases a laptop, smartwatch and foldable products for 2027",
    "summary": "The hint comes from the latest Ear (note) promotional video. None of the devices have been confirmed."
+  },
+  "2026-12-27-vivo-x500-series-promo-until-3-jan-my": {
+   "title": "vivo X500 series discounted on the Malaysian store until 3 January, from RM4,499",
+   "summary": "X500 is RM200 off at RM4,499 / RM5,099. X500 Pro is RM5,399 and X500 Pro Max is RM5,799 / RM6,399, both RM400 lower than yesterday. No official announcement seen."
+  },
+  "2026-12-26-iqoo-16r-china-telecom-listing": {
+   "title": "iQOO 16R appears at China Telecom: Dimensity 9500M, 9,100mAh and a 13 January date",
+   "summary": "The listing also shows a 6.59-inch display, 100W charging and a 200MP main camera. It is a different phone from the iQOO 16s sold in Malaysia. iQOO has not announced it."
+  },
+  "2026-12-26-apple-2027-18-new-products": {
+   "title": "Apple tipped to launch at least 18 products in 2027, including smart glasses and AirPods with cameras",
+   "summary": "The list also has the iPhone 18, 18e, Air 2, 20 Pro and a second iPhone Duo, plus a possible redesign for Apple Watch Series 13. Apple has confirmed none of it."
+  },
+  "2026-12-25-oppo-find-n7-7000mah-price-leak": {
+   "title": "OPPO Find N7 tipped for a battery of around 7,000mAh and a price above 10,000 yuan",
+   "summary": "Digital Chat Station says it is in trial production with a 7.6-inch inner and a 5.5-inch cover screen, and could cost 10,999 yuan. OPPO has not announced it."
+  },
+  "2026-12-25-iphone-20-pro-quad-curved-glass": {
+   "title": "Alleged iPhone 20 Pro quad-curved cover glass leaks, curving down on all four sides",
+   "summary": "Ice Universe says the images come from Foxconn. The higher-end models are also tipped to grow to 6.4 and 7 inches. Apple has not commented."
+  },
+  "2026-12-25-pixel-11-india-price-rise": {
+   "title": "Pixel 11 series reportedly going up by as much as Rs 15,000 in India from 1 January",
+   "summary": "A notice to retailers moves the 256GB Pixel 11 from Rs 89,999 to Rs 99,999. The report covers India only and does not mention Malaysian prices."
   }
  }
 };

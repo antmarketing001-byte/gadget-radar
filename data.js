@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-26T04:20:00+08:00",
+ "updated": "2026-12-27T04:19:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -739,7 +739,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 5499,
    "status": "在售",
-   "price_note": "12 月 8 日大马发布并开卖；原定至 12 月 17 日的 vivo 官网首发价 RM5,499 / RM5,899 / RM6,399 在 12 月 18 日仍有效，官网未标新的截止日期；原价 RM5,799（12+256GB）/ RM6,199（12+512GB）/ RM6,599（16+512GB）",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM5,499（12+256GB） / RM5,899（12+512GB） / RM6,399（16+512GB），划线价 RM5,799 / RM6,199 / RM6,599",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
@@ -789,7 +789,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 5499,
      "price_date": "2026-12-18",
-     "price_old": 5799
+     "price_old": 5799,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "12+512GB",
@@ -797,7 +798,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5899,
      "price_date": "2026-12-18",
-     "price_old": 6199
+     "price_old": 6199,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "16+512GB",
@@ -805,7 +807,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 6399,
      "price_date": "2026-12-18",
-     "price_old": 6599
+     "price_old": 6599,
+     "promo_until": "2026-12-31"
     }
    ]
   },
@@ -817,7 +820,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "12 月 8 日大马发布并开卖；原定至 12 月 17 日的 vivo 官网首发价 RM2,999 / RM3,399 在 12 月 18 日仍有效，官网未标新的截止日期；原价 RM3,199（8+256GB）/ RM3,499（12+256GB）",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM2,999（8+256GB） / RM3,399（12+256GB），划线价 RM3,199 / RM3,499",
    "variants": [
     {
      "label": "8+256GB",
@@ -825,7 +828,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 2999,
      "price_date": "2026-12-18",
-     "price_old": 3199
+     "price_old": 3199,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "12+256GB",
@@ -833,7 +837,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 3399,
      "price_date": "2026-12-18",
-     "price_old": 3499
+     "price_old": 3499,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -886,17 +891,18 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro",
    "launch_my": "2026-10-27",
-   "price_myr": 5799,
+   "price_myr": 5399,
    "status": "在售",
-   "price_note": "vivo 官网 E-Store 现价 RM5,799（划线价 RM5,999），此前优惠价 RM5,099 已结束；未注明截止日期",
+   "price_note": "vivo 官网优惠价 RM5,399 至 1 月 3 日，划线价 RM5,999（此前售 RM5,799）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5799,
-     "price_date": "2026-12-22",
+     "price_myr": 5399,
+     "price_date": "2026-12-27",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_old": 5999
+     "price_old": 5999,
+     "promo_until": "2027-01-03"
     }
    ],
    "specs": {
@@ -955,23 +961,27 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500",
    "launch_my": "2026-10-27",
-   "price_myr": 4699,
+   "price_myr": 4499,
    "status": "在售",
-   "price_note": "",
+   "price_note": "vivo 官网优惠价至 1 月 3 日，之后恢复 RM4,699（12+256GB）/ RM5,299（12+512GB）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 4699,
-     "price_date": "2026-11-02",
+     "price_myr": 4499,
+     "price_date": "2026-12-27",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 4699,
+     "promo_until": "2027-01-03"
     },
     {
      "label": "12+512GB",
-     "price_myr": 5299,
-     "price_date": "2026-11-02",
+     "price_myr": 5099,
+     "price_date": "2026-12-27",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 5299,
+     "promo_until": "2027-01-03"
     }
    ],
    "specs": {
@@ -1456,25 +1466,27 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X500 Pro Max",
    "launch_my": "2026-11-03",
-   "price_myr": 6199,
+   "price_myr": 5799,
    "status": "在售",
-   "price_note": "vivo 官网 E-Store 降价 RM200：RM6,199（12+256GB）/ RM6,799（12+512GB），划线价 RM6,399 / RM6,999，截止日期未注明",
+   "price_note": "vivo 官网优惠价 RM5,799（12+256GB）/ RM6,399（12+512GB）至 1 月 3 日，划线价 RM6,399 / RM6,999",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 6199,
-     "price_date": "2026-12-07",
+     "price_myr": 5799,
+     "price_date": "2026-12-27",
      "ram_gb": 12,
      "storage_gb": 256,
-     "price_old": 6399
+     "price_old": 6399,
+     "promo_until": "2027-01-03"
     },
     {
      "label": "12+512GB",
-     "price_myr": 6799,
-     "price_date": "2026-12-07",
+     "price_myr": 6399,
+     "price_date": "2026-12-27",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_old": 6999
+     "price_old": 6999,
+     "promo_until": "2027-01-03"
     }
    ],
    "specs": {
@@ -2890,7 +2902,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/vivo-v80-lite-5g.png",
-   "price_note": "vivo 官网：6+128GB RM1,399 起、6+256GB RM1,699 起（视颜色），8+256GB 降至 RM1,899（原价 RM1,999）；截止日期未公布",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,399（6+128GB） / RM1,699（6+256GB） / RM1,899（8+256GB），划线价 RM1,499 / RM1,799 / RM1,999",
    "variants": [
     {
      "label": "6+128GB",
@@ -2898,7 +2910,8 @@ window.RADAR_DATA = {
      "price_old": 1499,
      "price_date": "2026-10-27",
      "ram_gb": 6,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "6+256GB",
@@ -2906,7 +2919,8 @@ window.RADAR_DATA = {
      "price_old": 1799,
      "price_date": "2026-10-27",
      "ram_gb": 6,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+256GB",
@@ -2914,7 +2928,8 @@ window.RADAR_DATA = {
      "price_date": "2026-12-03",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1999
+     "price_old": 1999,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -5376,7 +5391,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-06",
    "price_myr": 1099,
    "status": "在售",
-   "price_note": "vivo 官网 6+128GB Flash Deal 结束，现价 RM1,099（原价 RM1,299）；6+256GB RM1,299、8+256GB RM1,499",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,099（6+128GB） / RM1,299（6+256GB） / RM1,499（8+256GB），划线价 RM1,299 / RM1,499 / RM1,699",
    "variants": [
     {
      "label": "6+128GB",
@@ -5385,7 +5400,8 @@ window.RADAR_DATA = {
      "launch_my": "2026-08",
      "price_date": "2026-12-20",
      "ram_gb": 6,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "6+256GB",
@@ -5393,7 +5409,8 @@ window.RADAR_DATA = {
      "price_date": "2026-11-15",
      "ram_gb": 6,
      "storage_gb": 256,
-     "price_old": 1499
+     "price_old": 1499,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+256GB",
@@ -5401,7 +5418,8 @@ window.RADAR_DATA = {
      "price_date": "2026-11-15",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1699
+     "price_old": 1699,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -5711,7 +5729,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网 E-Store 8+256GB 再降至 RM1,599（划线价 RM1,999，目前缺货）；12+256GB RM2,199；未注明截止日期",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,599（8+256GB），划线价 RM1,999；目前缺货",
    "variants": [
     {
      "label": "8+256GB",
@@ -5719,7 +5737,8 @@ window.RADAR_DATA = {
      "price_date": "2026-12-20",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1999
+     "price_old": 1999,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "12+256GB",
@@ -5792,7 +5811,7 @@ window.RADAR_DATA = {
    "price_myr": 1199,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网 E-Store 8+128GB 再降至 RM1,199（划线价 RM1,499）；8+256GB RM1,599；未注明截止日期",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,199（8+128GB），划线价 RM1,499",
    "variants": [
     {
      "label": "8+128GB",
@@ -5800,7 +5819,8 @@ window.RADAR_DATA = {
      "price_date": "2026-12-20",
      "ram_gb": 8,
      "storage_gb": 128,
-     "price_old": 1499
+     "price_old": 1499,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+256GB",
@@ -7270,7 +7290,7 @@ window.RADAR_DATA = {
    "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/vivo-v70-fe-5g.png",
-   "price_note": "",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,899（8+512GB），划线价 RM1,999",
    "variants": [
     {
      "label": "8+256GB",
@@ -7285,7 +7305,8 @@ window.RADAR_DATA = {
      "price_old": 1999,
      "price_date": "2026-04-13",
      "ram_gb": 8,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "12+256GB",
@@ -8718,7 +8739,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/phone/vivo-y21-5g.png",
-   "price_note": "vivo 官网 12.12 特价已结束，8+256GB 恢复 RM1,599；6+128GB 现价 RM799（划线价 RM899）",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM799（6+128GB），划线价 RM899",
    "variants": [
     {
      "label": "6+128GB",
@@ -8726,7 +8747,8 @@ window.RADAR_DATA = {
      "price_old": 899,
      "price_date": "2026-10-19",
      "ram_gb": 6,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "4+128GB",
@@ -14288,7 +14310,7 @@ window.RADAR_DATA = {
    "price_myr": 5999,
    "status": "在售",
    "image": "img/phone/vivo-x-fold5.png",
-   "price_note": "vivo 官网 E-Store：16+512GB 现价 RM5,999（划线价 RM6,999，此前优惠价 RM4,999）；未注明截止日期",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM5,999（16+512GB），划线价 RM6,999",
    "variants": [
     {
      "label": "16+512GB",
@@ -14296,7 +14318,8 @@ window.RADAR_DATA = {
      "price_old": 6999,
      "price_date": "2026-12-20",
      "ram_gb": 16,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -14436,7 +14459,7 @@ window.RADAR_DATA = {
    "price_myr": 3165,
    "status": "在售",
    "image": "img/phone/vivo-x300.png",
-   "price_note": "",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,165（12+256GB），划线价 RM3,599",
    "variants": [
     {
      "label": "12+256GB",
@@ -14444,7 +14467,8 @@ window.RADAR_DATA = {
      "price_old": 3599,
      "price_date": "2026-03-16",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "16+512GB",
@@ -14514,7 +14538,7 @@ window.RADAR_DATA = {
    "price_myr": 3799,
    "status": "在售",
    "image": "img/phone/vivo-x300-pro.png",
-   "price_note": "",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,799（12+256GB），划线价 RM4,299",
    "variants": [
     {
      "label": "12+256GB",
@@ -14522,7 +14546,8 @@ window.RADAR_DATA = {
      "price_old": 4299,
      "price_date": "2026-09-14",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "16+512GB",
@@ -21179,7 +21204,7 @@ window.RADAR_DATA = {
    "price_myr": 79,
    "status": "在售",
    "image": "img/earbuds/iqoo-buds-air.png",
-   "price_note": "vivo 官网 E-Store 现价 RM79（原价 RM129），未写截止日期",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM79，划线价 RM129",
    "specs": {
     "driver": "12mm, 20 Hz-20000 Hz",
     "codecs": "AAC/SBC",
@@ -21204,7 +21229,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 129,
-   "price_date": "2026-12-19"
+   "price_date": "2026-12-19",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "iqoo-buds-pro",
@@ -21214,7 +21240,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 149,
    "status": "在售",
-   "price_note": "vivo 官网 RM149（划线价 RM199）",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM149，划线价 RM199",
    "specs": {
     "driver": "10mm, 20 Hz-20000 Hz",
     "codecs": "AAC, SBC, DeepX 4.0 stereo sound",
@@ -21238,7 +21264,8 @@ window.RADAR_DATA = {
    "sources": [],
    "image": "img/earbuds/iqoo-buds-pro.png",
    "price_old": 199,
-   "price_date": "2026-11-21"
+   "price_date": "2026-11-21",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "nothing-cmf-buds-2",
@@ -26727,7 +26754,7 @@ window.RADAR_DATA = {
    "price_myr": 2499,
    "status": "在售",
    "image": "img/phone/vivo-v80-5g.png",
-   "price_note": "预购期已结束，11 月 28 日起 vivo 官网现货开卖：RM2,499 / RM2,799 / RM3,399（划线价 RM2,599 / RM2,899 / RM3,499），优惠截止日期未注明",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM2,499（8+128GB） / RM2,799（8+256GB） / RM3,399（8+512GB），划线价 RM2,599 / RM2,899 / RM3,499",
    "specs": {
     "refresh_hz": 144,
     "tele_mp": 50,
@@ -26787,7 +26814,8 @@ window.RADAR_DATA = {
      "storage_gb": 128,
      "price_myr": 2499,
      "price_old": 2599,
-     "price_date": "2026-11-28"
+     "price_date": "2026-11-28",
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+256GB",
@@ -26795,7 +26823,8 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 2799,
      "price_old": 2899,
-     "price_date": "2026-11-28"
+     "price_date": "2026-11-28",
+     "promo_until": "2026-12-31"
     },
     {
      "label": "8+512GB",
@@ -26803,7 +26832,8 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 3399,
      "price_old": 3499,
-     "price_date": "2026-11-28"
+     "price_date": "2026-11-28",
+     "promo_until": "2026-12-31"
     }
    ]
   },
@@ -28337,6 +28367,22 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-27-vivo-x500-series-promo-until-3-jan-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-27",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2742",
+   "title": "vivo X500 系列官网限时降价至 1 月 3 日，X500 RM4,499 起",
+   "summary": "X500 减 RM200，售 RM4,499 / RM5,099；X500 Pro 售 RM5,399；X500 Pro Max 售 RM5,799 / RM6,399，后两款比昨天再低 RM400。未见官方公告。",
+   "device_ids": [
+    "vivo-x500",
+    "vivo-x500-pro",
+    "vivo-x500-pro-max"
+   ]
+  },
+  {
    "id": "2026-12-26-redmagic-12-pro-price-back-my",
    "region": "MY",
    "category": "phone",
@@ -28372,9 +28418,38 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/25/galaxy-s27-series-leak-hints-at-underwater-video-recording-in-samsungs-ocean-mode/",
    "title": "传 Galaxy S27 系列支持水下录像，主摄可拍 4K 60fps",
    "summary": "新版 Expert RAW 的程序代码显示 Ocean Mode 将加入录像功能，并提到 2 亿像素主摄；三星尚未证实。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "galaxy-s26-ultra"
    ]
+  },
+  {
+   "id": "2026-12-26-iqoo-16r-china-telecom-listing",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-26",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/26/iqoo-16r-china-telecom-listing-confirms-design-dimensity-9500m-chip-and-9100mah-battery/",
+   "title": "iQOO 16R 现身中国电信：天玑 9500M、9,100mAh，标示 1 月 13 日发布",
+   "summary": "页面还显示 6.59 英寸屏、100W 快充与 2 亿像素主摄，与大马在售的 iQOO 16s 是不同机型；iQOO 尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "iqoo-16s",
+    "iqoo-16"
+   ]
+  },
+  {
+   "id": "2026-12-26-apple-2027-18-new-products",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-26",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/26/apple-expected-to-launch-18-new-products-in-2027-including-smart-glasses-camera-equipped-airpods-and-iphone-20-pro/",
+   "title": "传苹果 2027 年至少推 18 款新品，含智能眼镜与带摄像头的 AirPods",
+   "summary": "名单还包括 iPhone 18、18e、Air 2、20 Pro 与第二代 iPhone Duo，Apple Watch Series 13 可能大改设计；均未获苹果证实。",
+   "device_ids": []
   },
   {
    "id": "2026-12-25-xiaomi-watch-s5-rm659-my",
@@ -28463,6 +28538,53 @@ window.RADAR_DATA = {
    "device_ids": []
   },
   {
+   "id": "2026-12-25-oppo-find-n7-7000mah-price-leak",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-25",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/25/oppo-find-n7-leak-with-bigger-battery-higher-price/",
+   "title": "传 OPPO Find N7 电池约 7,000mAh，售价或超过 1 万元人民币",
+   "summary": "数码闲聊站称它已进入试产，配 7.6 英寸内屏与 5.5 英寸外屏，定价可能是 10,999 元；OPPO 尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "oppo-find-n6"
+   ]
+  },
+  {
+   "id": "2026-12-25-iphone-20-pro-quad-curved-glass",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-25",
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+   "title": "疑似 iPhone 20 Pro 四曲面玻璃盖板曝光，四边都向下弯",
+   "summary": "爆料人 Ice Universe 称图片来自富士康；高阶版屏幕传增至 6.4 与 7 英寸，苹果未回应。",
+   "device_ids": [],
+   "related_ids": [
+    "iphone-18-pro"
+   ]
+  },
+  {
+   "id": "2026-12-25-pixel-11-india-price-rise",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2026-12-25",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/24/pixel-11-series-getting-costlier-by-up-to-rs-15000-from-january-1/",
+   "title": "传 Pixel 11 系列 1 月 1 日起在印度涨价，最多加 15,000 卢比",
+   "summary": "渠道通知显示，Pixel 11 256GB 由 89,999 卢比调至 99,999 卢比；报道只涉及印度，未提到大马售价。",
+   "device_ids": [
+    "pixel-11",
+    "pixel-11-pro",
+    "google-pixel-11-pro-xl",
+    "google-pixel-11-pro-fold"
+   ]
+  },
+  {
    "id": "2026-12-24-huawei-year-end-deals-ended-my",
    "region": "MY",
    "category": "phone",
@@ -28519,7 +28641,8 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
    "title": "传 OPPO Find N7 改走阔折叠路线，农历新年后全球发布",
    "summary": "爆料人数码闲聊站称 Find N7 内屏约 7.6 英寸，机身比例接近 Galaxy Z Fold8 与 iPhone Duo；发布时间或在 2 月至 3 月。OPPO 已确认会在全球推出，大马上市时间未公布。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "oppo-find-n6"
    ]
   },
@@ -28561,7 +28684,8 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/24/nothing-phone-4c-official-teaser-date/",
    "title": "Nothing 官宣 Phone (4c) 12 月 28 日在印度发布",
    "summary": "官方称它是「进入 Nothing 的新起点」，设计更简约，采用高尔夫球纹理后盖；价格与完整配置未公布，也未提大马上市。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "nothing-phone-4b"
    ]
   },
@@ -28575,7 +28699,8 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/24/samsung-galaxy-fit-4-price-and-full-specs-leak-through-early-retail-listing/",
    "title": "三星 Galaxy Fit 4 遭零售商提前上架：1.7 英寸屏、237mAh 电池",
    "summary": "阿塞拜疆零售商标价 159.99 马纳特（约 94 美元），列出 1.7 英寸 AMOLED 屏、17.4 克与 5ATM 防水；三星尚未公布。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "samsung-fit3"
    ]
   },
@@ -28589,7 +28714,8 @@ window.RADAR_DATA = {
    "url": "https://www.gizmochina.com/2026/12/24/oppo-a7-ultra-launches-with-a-12000mah-battery-and-tougher-glass/",
    "title": "OPPO A7 Ultra 在中国发布：12,000mAh 电池，主打耐摔",
    "summary": "配天玑 7400 Max、6.78 英寸 1.5K 屏、80W 快充与 IP69K，零售价 3,099 元起；大马上市时间未公布。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "oppo-a7-pro-max-5g"
    ]
   },
@@ -28603,7 +28729,8 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
    "title": "iPhone 18、18e 与 Air 2 机模同框曝光：两款平价机型外观更接近",
    "summary": "爆料人 Sonny Dickson 的图片显示，iPhone 18 的两颗镜头直接从机背凸起，不再有整块平台；iPhone Air 2 多了第二颗镜头。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "iphone-17"
    ]
   },
@@ -28629,7 +28756,8 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
    "title": "传 11 英寸 iPad Air 的 OLED 屏已开始量产，新机 2027 上半年推出",
    "summary": "ZDNet Korea 报道，京东方已获苹果批准量产 11 英寸面板，三星预计分担 11 英寸订单并供应全部 13 英寸面板。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "ipad-air-m4-11"
    ]
   },
@@ -28643,7 +28771,8 @@ window.RADAR_DATA = {
    "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
    "title": "传标准版 iPhone 20 更轻薄、电池更大，MagSafe 改为双磁环",
    "summary": "爆料人「定焦数码」称设计仍在工程验证阶段，外观大致沿用 iPhone 18，双磁环可让配件吸得更牢。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "iphone-17"
    ]
   },
@@ -28736,7 +28865,8 @@ window.RADAR_DATA = {
    "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
    "title": "传 Nothing Phone (4c) 取消透明背板，定位更平价",
    "summary": "曝光图显示它采用普通聚碳酸酯实色后盖、药丸形双摄模组，没有品牌标志性的透明设计和灯效；Nothing 尚未证实。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "nothing-phone-4b"
    ]
   },
@@ -28846,7 +28976,8 @@ window.RADAR_DATA = {
    "url": "https://www.lowyat.net/2026/412105/nothing-phone-5a-lite-leak/",
    "title": "传 Nothing Phone (5a) Lite 将至：配置反而比上一代低",
    "summary": "DevCheck 资料显示它用 6.67 英寸 HD+ 120Hz 屏幕、天玑 6300 Apex、4+128GB 与 5,200mAh 电池，且没有 NFC；外媒推测最早明年 1 月底发布，Nothing 尚未证实。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "nothing-phone-3a-lite"
    ]
   },
@@ -29039,7 +29170,8 @@ window.RADAR_DATA = {
    "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
    "title": "Redmi Pad 3 在中国发布：电池升级至 10,000mAh",
    "summary": "Redmi Pad 3 延续 Pad 2 的 11 英寸 2.5K 90Hz 屏和 Helio G100 Ultra，主要升级为 10,000mAh 电池（18W 充电），最高 8+256GB，保留 3.5mm 耳机孔。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "redmi-pad-2"
    ]
   },
@@ -29053,7 +29185,8 @@ window.RADAR_DATA = {
    "url": "https://www.gsmarena.com/nubia_z90_leak_reveals_colors_and_specs_global_launch_date_tipped-news-75957.php",
    "title": "传 nubia Z90 将于 1 月 14 日全球发布",
    "summary": "泄露资料显示 nubia Z90 搭载骁龙 8 Elite Gen 5、200MP 主摄与 64MP 3 倍潜望长焦、7,100mAh 电池、80W 有线 / 50W 无线充电，机身 7.62mm、IP68/IP69。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "nubia-z80-ultra"
    ]
   },
@@ -31017,7 +31150,8 @@ window.RADAR_DATA = {
    "url": "https://soyacincau.com/2026/11/22/samsung-won-joon-choi-new-mobile-mx-chief-succeeds-tm-roh/",
    "title": "三星任命崔元俊（Won-Joon Choi）为移动业务（MX）新负责人，接替卢泰文",
    "summary": "三星 11 月 20 日宣布，曾主导 Galaxy S26 与 Z Fold8 发布的 MX 首席运营官崔元俊升任 MX 业务负责人；卢泰文继续担任 DX 部门负责人兼联席 CEO。",
-   "device_ids": [], "related_ids": [
+   "device_ids": [],
+   "related_ids": [
     "galaxy-s26",
     "galaxy-z-fold8"
    ]
@@ -31944,7 +32078,11 @@ window.RADAR_DATA = {
     "12+256GB": "2026-12-09=3399"
    },
    "vivo-x500-pro": {
-    "12+256GB": "2026-11-28=5799 2026-12-01=5999 2026-12-07=5799 2026-12-11=5099 2026-12-22=5799"
+    "12+256GB": "2026-11-28=5799 2026-12-01=5999 2026-12-07=5799 2026-12-11=5099 2026-12-22=5799 2026-12-27=5399"
+   },
+   "vivo-x500": {
+    "12+256GB": "2026-11-28=4699 2026-12-27=4499",
+    "12+512GB": "2026-11-28=5299 2026-12-27=5099"
    },
    "oppo-find-x10": {
     "12+256GB": "2026-11-28=4999 2026-12-10=4799",
@@ -31964,8 +32102,8 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=8299 2026-12-01=8699"
    },
    "vivo-x500-pro-max": {
-    "12+256GB": "2026-11-28=6199 2026-12-01=6399 2026-12-07=6199",
-    "12+512GB": "2026-11-28=6799 2026-12-01=6999 2026-12-07=6799"
+    "12+256GB": "2026-11-28=6199 2026-12-01=6399 2026-12-07=6199 2026-12-27=5799",
+    "12+512GB": "2026-11-28=6799 2026-12-01=6999 2026-12-07=6799 2026-12-27=6399"
    },
    "oppo-a6x-5g": {
     "4+128GB": "2026-11-28=999 2026-12-01=1099 2026-12-02=999"
