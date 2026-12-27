@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-27T04:19:00+08:00",
+ "updated": "2026-12-28T04:17:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -26715,7 +26715,7 @@ window.RADAR_DATA = {
     "os": "OriginOS 7 (Android 17)",
     "update_years": null,
     "dimming": null,
-    "cooling": null,
+    "cooling": "VC 均热板 4,666mm²",
     "speakers": "立体声双扬声器",
     "certs": null
    },
@@ -26728,12 +26728,18 @@ window.RADAR_DATA = {
     "红外遥控",
     "NFC"
    ],
-   "ai_features": [],
+   "ai_features": [
+    "AI 萌宠桌面伙伴 (AI Pet Pals)",
+    "AI 柔光环人像 2.0 (AI Aura Light Portrait)",
+    "AI 创意相机",
+    "AI 录音转写与摘要 (AI Recorder)"
+   ],
    "sources": [
     "https://shop.vivo.com/my/product/2790",
     "https://www.lowyat.net/2026/409056/vivo-v80-fe-sirim-approval/",
     "https://technave.com/gadget/vivo-V80-FE-Price-in-Malaysia-Specs-47798.html",
-    "https://nanoreview.net/en/phone/vivo-v80-fe"
+    "https://nanoreview.net/en/phone/vivo-v80-fe",
+    "https://www.vivo.com/my/products/v80-fe"
    ],
    "variants": [
     {
@@ -27939,7 +27945,7 @@ window.RADAR_DATA = {
     "stylus": null,
     "cellular": null,
     "os": "Android 14（可升级至 Android 15）",
-    "dimming": null,
+    "dimming": "无 PWM 频闪",
     "cooling": null,
     "speakers": "立体声双扬声器 · Dolby Atmos",
     "certs": null
@@ -27951,7 +27957,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://www.lenovo.com/my/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-one/len103l0027"
+    "https://www.lenovo.com/my/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-one/len103l0027",
+    "https://nanoreview.net/en/tablet/lenovo-tab-one"
    ]
   },
   {
@@ -28380,6 +28387,51 @@ window.RADAR_DATA = {
     "vivo-x500",
     "vivo-x500-pro",
     "vivo-x500-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-27-honor-800-pro-max-imei",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-27",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/27/honor-800-and-honor-800-pro-max-show-up-in-imei-database/",
+   "title": "荣耀 Honor 800 与 800 Pro Max 现身 IMEI 数据库，疑似国际版",
+   "summary": "型号为 LIN-NX9 与 LNP-NX9，NX9 结尾通常是荣耀国际版；数据库没有列出规格，荣耀也尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "honor-600-pro"
+   ]
+  },
+  {
+   "id": "2026-12-27-galaxy-s27-ultra-colours",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-27",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
+   "title": "传 Galaxy S27 Ultra 有五种颜色，发布会在 2 月举行",
+   "summary": "爆料人 Evan Blass 列出 Aqua Blue、Blue Black、Cream、Pink Vanilla 与 Raspberry 五色；三星尚未证实颜色和日期。",
+   "device_ids": [],
+   "related_ids": [
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
+   "id": "2026-12-27-nothing-phone-4c-tcl-60r",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-27",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/26/nothing-phone-4c-appears-surprisingly-similar-to-e119-tcl-phone-from-2025/",
+   "title": "网友指 Nothing Phone (4c) 与 119 欧元的 TCL 60R 5G 规格相近",
+   "summary": "两者传闻规格都是 6.7 英寸 HD+ 120Hz LCD、天玑 6300 与 5,200mAh 电池，但 4c 传支持 33W 充电（TCL 为 10W）；4c 规格未获 Nothing 证实。",
+   "device_ids": [],
+   "related_ids": [
+    "nothing-phone-4b"
    ]
   },
   {

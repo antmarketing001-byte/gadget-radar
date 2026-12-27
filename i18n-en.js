@@ -9698,7 +9698,8 @@ window.RADAR_EN = {
    "price_note": "Listed as Coming Soon on Lenovo.com Malaysia; Malaysian price not announced yet; no official announcement seen",
    "specs": {
     "os": "Android 14 (upgradable to Android 15)",
-    "speakers": "Stereo speakers · Dolby Atmos"
+    "speakers": "Stereo speakers · Dolby Atmos",
+    "dimming": "No PWM flicker"
    },
    "features": [
     "microSD expansion",
@@ -9709,7 +9710,8 @@ window.RADAR_EN = {
   "vivo-v80-fe": {
    "price_note": "Can be ordered on the vivo E-Store from 8 Dec: 6+256GB RM2,399 (gold, green, black); no official announcement seen",
    "specs": {
-    "speakers": "Stereo speakers"
+    "speakers": "Stereo speakers",
+    "cooling": "Vapor chamber 4,666 mm²"
    },
    "features": [
     "50MP OIS main camera",
@@ -9720,7 +9722,12 @@ window.RADAR_EN = {
     "IR blaster",
     "NFC"
    ],
-   "ai_features": []
+   "ai_features": [
+    "AI Pet Pals display companion",
+    "AI Aura Light Portrait 2.0",
+    "AI Creative Camera",
+    "AI Recorder (transcripts and summaries)"
+   ]
   },
   "huawei-watch-d3": {
    "price_note": "On sale on the HUAWEI Store from 15 Dec: RM1,999 (same price for all three straps), with gifts including FreeBuds SE 2",
@@ -10943,6 +10950,18 @@ window.RADAR_EN = {
   "2026-12-25-pixel-11-india-price-rise": {
    "title": "Pixel 11 series reportedly going up by as much as Rs 15,000 in India from 1 January",
    "summary": "A notice to retailers moves the 256GB Pixel 11 from Rs 89,999 to Rs 99,999. The report covers India only and does not mention Malaysian prices."
+  },
+  "2026-12-27-honor-800-pro-max-imei": {
+   "title": "Honor 800 and 800 Pro Max appear in the IMEI database, likely as global versions",
+   "summary": "The model numbers are LIN-NX9 and LNP-NX9; Honor normally uses the NX9 ending for international models. The database lists no specs and Honor has not announced the phones."
+  },
+  "2026-12-27-galaxy-s27-ultra-colours": {
+   "title": "Galaxy S27 Ultra tipped to come in five colours, with a February launch event",
+   "summary": "Leaker Evan Blass lists Aqua Blue, Blue Black, Cream, Pink Vanilla and Raspberry. Samsung has confirmed neither the colours nor the date."
+  },
+  "2026-12-27-nothing-phone-4c-tcl-60r": {
+   "title": "Nothing Phone (4c) said to closely match the €119 TCL 60R 5G on paper",
+   "summary": "Both are described with a 6.7-inch HD+ 120Hz LCD, Dimensity 6300 and a 5,200mAh battery, though the 4c is tipped for 33W charging against 10W on the TCL. Nothing has not confirmed the 4c specs."
   }
  }
 };
