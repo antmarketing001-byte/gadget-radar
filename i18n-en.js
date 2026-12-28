@@ -242,7 +242,7 @@ window.RADAR_EN = {
    }
   },
   "vivo-x-fold6": {
-   "price_note": "RM8,699 on the vivo E-Store; SoyaCincau (6 Dec) reports an extra RM400 cash rebate (RM8,299 after rebate) and gifts worth RM3,760; the store price itself is unchanged",
+   "price_note": "vivo E-Store promo price until 31 December: RM8,299, then back to RM8,699",
    "features": [
     "Dual-Screen Fingerprint Sensors",
     "IR Blaster",
@@ -1838,7 +1838,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "SGS Low Blue Light · SGS Low Flicker"
    },
-   "price_note": "vivo E-Store promo price until 31 December: RM1,599 (8+256GB); struck-through RM1,999; currently out of stock"
+   "price_note": "vivo E-Store promo price until 31 December: RM1,899 (8+256GB); struck-through RM1,999"
   },
   "iqoo-z11x-5g": {
    "features": [
@@ -3245,7 +3245,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Full Care Display · TÜV Rheinland circular polarization"
    },
-   "price_note": "Official store 12+256GB back to RM3,999 (was on offer at RM3,299); 16+1TB not listed on the official store at the moment"
+   "price_note": "vivo E-Store promo price until 31 December: RM3,799 (12+256GB), then back to RM3,999; 16+1TB not listed on the official store at the moment"
   },
   "honor-magic8-pro": {
    "features": [
@@ -9407,7 +9407,7 @@ window.RADAR_EN = {
    ]
   },
   "realme-watch-s5": {
-   "price_note": "Official realme store on Lazada: listed at RM499, less the store's own RM100 voucher (checked 25 Dec, platform vouchers not counted)",
+   "price_note": "Price at the official realme store on Lazada (checked 29 Dec, platform vouchers not counted); the earlier RM100 store voucher has ended",
    "features": [
     "Triple-action button design",
     "110 sports modes",
@@ -10962,6 +10962,38 @@ window.RADAR_EN = {
   "2026-12-27-nothing-phone-4c-tcl-60r": {
    "title": "Nothing Phone (4c) said to closely match the €119 TCL 60R 5G on paper",
    "summary": "Both are described with a 6.7-inch HD+ 120Hz LCD, Dimensity 6300 and a 5,200mAh battery, though the 4c is tipped for 33W charging against 10W on the TCL. Nothing has not confirmed the 4c specs."
+  },
+  "2026-12-29-vivo-x-fold6-iqoo-15-promo-my": {
+   "title": "vivo X Fold6 drops to RM8,299 and iQOO 15 to RM3,799 on the official store until 31 December",
+   "summary": "The X Fold6 (12+512GB) is RM400 off and the iQOO 15 (12+256GB) RM200 off. The iQOO Z11 (8+256GB) goes up from RM1,599 to RM1,899 and is back in stock. No official announcement was seen."
+  },
+  "2026-12-29-realme-watch-s5-rm499-my": {
+   "title": "realme Watch S5 back to RM499 on the official Lazada store as the store voucher ends",
+   "summary": "It was RM399 on 25 December after a RM100 store voucher; the store now simply lists it at RM499. Platform vouchers are not counted."
+  },
+  "2026-12-28-nothing-phone-4c-launch-india": {
+   "title": "Nothing Phone (4c) launches in India: Dimensity 6300, 4+128GB only, Rs 23,999",
+   "summary": "It has a 5,200mAh battery with 18W charging and 7.5W reverse charging, a 50MP main camera and microSD up to 2TB, but drops the see-through back and Glyph lights. Rs 23,999 is about US$258."
+  },
+  "2026-12-28-nothing-3a-4a-battery-drain": {
+   "title": "Nothing looks into overnight battery drain on Phone (3a) and (4a), asks owners to help test",
+   "summary": "CEO Carl Pei is asking affected owners to run a three-night test with different mobile network settings. Complaints go back months; Nothing has not confirmed a cause or announced a fix."
+  },
+  "2026-12-28-vivo-y700-pro-max-jan-5": {
+   "title": "vivo Y700 Pro Max set for a 5 January launch in China with a 12,300mAh battery and a focus on durability",
+   "summary": "vivo says it has the longest battery life of any vivo phone, with thicker microcrystal glass, an aviation-aluminium frame, a waterproof structure, a rear flashlight and an orange FLARE button. The IP rating, full specs and price come at launch."
+  },
+  "2026-12-28-iphone-18-18e-air-2-march-10": {
+   "title": "iPhone 18, 18e and Air 2 tipped for 10 March",
+   "summary": "The claim comes from the X account @earlyappleleaks, which is not a well-established source, and does not say whether it means an announcement or on-sale date. Bloomberg's Mark Gurman has pointed to February or March for the iPhone 18 and 18e, with the Air 2 possibly later."
+  },
+  "2026-12-28-galaxy-buds-active-studio-images": {
+   "title": "Clear images of Samsung's Galaxy Buds Active and Galaxy Studio leak; both may arrive with the S27 series",
+   "summary": "The Buds Active use an ear-hook design in black and white/beige, with an IP68 rating rumoured; the over-ear Galaxy Studio comes in similar colours. A separate report says the Buds Active case may lack wireless charging. Samsung has not confirmed any of this."
+  },
+  "2026-12-29-honor-wide-foldable-7000mah": {
+   "title": "Honor's wide foldable tipped to carry a battery of about 7,000mAh, roughly 50% more than the iPhone Duo",
+   "summary": "Leaker Digital Chat Station cites a regulatory filing showing two battery cells. A 200MP main camera, a 50MP ultrawide and a periscope lens are also rumoured. The iPhone Duo has 4,883mAh. Honor has not announced the phone."
   }
  }
 };

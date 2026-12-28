@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-28T04:17:00+08:00",
+ "updated": "2026-12-29T04:20:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -1384,17 +1384,19 @@ window.RADAR_DATA = {
    "brand": "vivo",
    "model": "X Fold6",
    "launch_my": "2026-10-28",
-   "price_myr": 8699,
+   "price_myr": 8299,
    "status": "在售",
    "image": "img/phone/vivo-x-fold6.png",
-   "price_note": "vivo 官网售价 RM8,699；据 SoyaCincau（12 月 6 日），另有 RM400 现金回扣（折后 RM8,299）及价值 RM3,760 的赠品，官网价格未变",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM8,299，之后恢复 RM8,699",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 8699,
-     "price_date": "2026-12-01",
+     "price_myr": 8299,
+     "price_date": "2026-12-29",
      "ram_gb": 12,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 8699,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -5726,15 +5728,15 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO Z11 5G",
    "launch_my": "2026-05",
-   "price_myr": 1599,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,599（8+256GB），划线价 RM1,999；目前缺货",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,899（8+256GB），划线价 RM1,999",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1599,
-     "price_date": "2026-12-20",
+     "price_myr": 1899,
+     "price_date": "2026-12-29",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1999,
@@ -9934,17 +9936,19 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 15",
    "launch_my": "2025-12-09",
-   "price_myr": 3999,
+   "price_myr": 3799,
    "status": "在售",
    "image": "img/phone/iqoo-15.png",
-   "price_note": "官网 12+256GB 恢复 RM3,999（此前优惠价 RM3,299）；16+1TB 目前未在官网商店列出",
+   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,799（12+256GB），之后恢复 RM3,999；16+1TB 目前未在官网商店列出",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3999,
-     "price_date": "2026-12-08",
+     "price_myr": 3799,
+     "price_date": "2026-12-29",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 3999,
+     "promo_until": "2026-12-31"
     },
     {
      "label": "16+1TB",
@@ -27367,10 +27371,10 @@ window.RADAR_DATA = {
    "brand": "realme",
    "model": "Watch S5",
    "launch_my": "2026-11",
-   "price_myr": 399,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/realme-watch-s5.png",
-   "price_note": "realme Lazada 官方店标价 RM499，减店家券 RM100 后的价格（12 月 25 日查，不含平台优惠）",
+   "price_note": "realme Lazada 官方店售价（12 月 29 日查，不含平台优惠）；此前 RM100 店家券优惠已结束",
    "specs": {
     "display_size_in": 1.43,
     "display_type": "AMOLED",
@@ -27407,8 +27411,7 @@ window.RADAR_DATA = {
     "https://www.realme.com/my/realme-watch-s5",
     "https://www.lazada.com.my/products/i14930405301.html"
    ],
-   "price_old": 499,
-   "price_date": "2026-12-25"
+   "price_date": "2026-12-29"
   },
   {
    "id": "infinix-zclip-2-pro",
@@ -27959,7 +27962,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.lenovo.com/my/en/p/tablets/android-tablets/lenovo-tab-series/lenovo-tab-one/len103l0027",
     "https://nanoreview.net/en/tablet/lenovo-tab-one"
-   ]
+   ],
+   "image": "img/tablet/lenovo-tab-one.png"
   },
   {
    "id": "huawei-watch-air",
@@ -28373,6 +28377,126 @@ window.RADAR_DATA = {
   }
  ],
  "news": [
+  {
+   "id": "2026-12-29-vivo-x-fold6-iqoo-15-promo-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-29",
+   "source": "vivo Malaysia E-Store",
+   "url": "https://shop.vivo.com/my/product/2749",
+   "title": "vivo X Fold6 官网降至 RM8,299，iQOO 15 降至 RM3,799，到 12 月 31 日",
+   "summary": "X Fold6（12+512GB）减 RM400，iQOO 15（12+256GB）减 RM200。同时 iQOO Z11（8+256GB）由 RM1,599 调高到 RM1,899，重新有货。未见官方公告。",
+   "device_ids": [
+    "vivo-x-fold6",
+    "iqoo-15",
+    "iqoo-z11-5g"
+   ]
+  },
+  {
+   "id": "2026-12-29-realme-watch-s5-rm499-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "价格",
+   "date": "2026-12-29",
+   "source": "realme Malaysia (Lazada)",
+   "url": "https://www.lazada.com.my/products/pdp-i14930405301.html",
+   "title": "realme Watch S5 店家券优惠结束，官方 Lazada 店回到 RM499",
+   "summary": "12 月 25 日扣除 RM100 店家券后为 RM399，现在店内直接标价 RM499。平台优惠未计算在内。",
+   "device_ids": [
+    "realme-watch-s5"
+   ]
+  },
+  {
+   "id": "2026-12-29-honor-wide-foldable-7000mah",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-29",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+   "title": "传荣耀阔折叠手机配约 7,000mAh 电池，比 iPhone Duo 多约五成",
+   "summary": "爆料人数码闲聊站引述监管备案，电池由两块电芯组成。另传配 2 亿像素主摄、5,000 万像素超广角和潜望长焦。iPhone Duo 为 4,883mAh。荣耀尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "honor-magic-v6",
+    "iphone-duo"
+   ]
+  },
+  {
+   "id": "2026-12-28-nothing-phone-4c-launch-india",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-28",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412293/nothing-phone-4c-official/",
+   "title": "Nothing Phone (4c) 在印度发布：天玑 6300、只有 4+128GB，售 23,999 卢比",
+   "summary": "5,200mAh 电池，支持 18W 充电与 7.5W 反向充电；5,000 万像素主摄，可插最大 2TB 存储卡，取消透明背板和 Glyph 灯。23,999 卢比约合 258 美元。",
+   "device_ids": [],
+   "related_ids": [
+    "nothing-phone-4b"
+   ]
+  },
+  {
+   "id": "2026-12-28-nothing-3a-4a-battery-drain",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "系统",
+   "date": "2026-12-28",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/nothing-phone-3a-4a-battery-drain-3750087/",
+   "title": "Nothing 调查 Phone (3a)、(4a) 夜间异常耗电，请用户协助测试",
+   "summary": "CEO Carl Pei 请受影响的用户做三晚测试，比较不同移动网络设置下的耗电。投诉已持续数月，Nothing 尚未确认原因，也没有公布修复时间。",
+   "device_ids": [
+    "nothing-phone-4a",
+    "nothing-phone-3a"
+   ]
+  },
+  {
+   "id": "2026-12-28-vivo-y700-pro-max-jan-5",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-28",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/",
+   "title": "vivo Y700 Pro Max 定于 1 月 5 日在中国发布：12,300mAh 电池，主打耐用",
+   "summary": "vivo 称这是其续航最长的手机，采用加厚微晶玻璃、航空铝中框和防水结构，后置带手电筒与橙色 FLARE 键。防护等级、完整规格和售价留待发布会公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-28-iphone-18-18e-air-2-march-10",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-28",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/27/iphone-18-18e-and-air-2-launch-date-tipped/",
+   "title": "传 iPhone 18、18e 与 Air 2 将在 3 月 10 日登场",
+   "summary": "消息来自 X 账号 @earlyappleleaks，可信度有限，也没说明是发布还是开卖。彭博记者 Gurman 此前指 iPhone 18 与 18e 在 2 至 3 月推出，Air 2 可能稍晚。",
+   "device_ids": [],
+   "related_ids": [
+    "iphone-17",
+    "iphone-18-pro"
+   ]
+  },
+  {
+   "id": "2026-12-28-galaxy-buds-active-studio-images",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "传闻",
+   "date": "2026-12-28",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-buds-active-studio-colors-leak-3750160/",
+   "title": "三星 Galaxy Buds Active 与 Galaxy Studio 清晰图曝光，或随 S27 系列发布",
+   "summary": "Buds Active 采用耳挂设计，有黑色和白/米色，传支持 IP68；Galaxy Studio 头戴耳机也有相近配色。另有报道指 Buds Active 充电盒可能不支持无线充电。三星尚未证实。",
+   "device_ids": [],
+   "related_ids": [
+    "galaxy-buds4-pro",
+    "galaxy-buds4"
+   ]
+  },
   {
    "id": "2026-12-27-vivo-x500-series-promo-until-3-jan-my",
    "region": "MY",
@@ -32151,7 +32275,7 @@ window.RADAR_DATA = {
     "4+128GB": "2026-12-01=849"
    },
    "vivo-x-fold6": {
-    "12+512GB": "2026-11-28=8299 2026-12-01=8699"
+    "12+512GB": "2026-11-28=8299 2026-12-01=8699 2026-12-29=8299"
    },
    "vivo-x500-pro-max": {
     "12+256GB": "2026-11-28=6199 2026-12-01=6399 2026-12-07=6199 2026-12-27=5799",
@@ -32227,7 +32351,7 @@ window.RADAR_DATA = {
     "12+512GB": "2026-12-25=2559"
    },
    "iqoo-z11-5g": {
-    "8+256GB": "2026-12-03=1979 2026-12-13=1599 2026-12-19=1999 2026-12-20=1599"
+    "8+256GB": "2026-12-03=1979 2026-12-13=1599 2026-12-19=1999 2026-12-20=1599 2026-12-29=1899"
    },
    "iqoo-z11x-5g": {
     "8+128GB": "2026-11-28=1399 2026-12-13=1199 2026-12-19=1499 2026-12-20=1199",
@@ -32296,7 +32420,7 @@ window.RADAR_DATA = {
     "16+512GB": "2026-11-28=6688 2026-12-24=8688 2026-12-25=6688"
    },
    "iqoo-15": {
-    "12+256GB": "2026-11-28=3299 2026-12-08=3999"
+    "12+256GB": "2026-11-28=3299 2026-12-08=3999 2026-12-29=3799"
    },
    "poco-f8-pro": {
     "12+256GB": "2026-11-28=2499 2026-12-01=2699 2026-12-02=2399 2026-12-16=2699 2026-12-17=2399",
@@ -32652,7 +32776,7 @@ window.RADAR_DATA = {
     "": "2026-12-15=559"
    },
    "realme-watch-s5": {
-    "": "2026-11-28=499 2026-12-25=399"
+    "": "2026-11-28=499 2026-12-25=399 2026-12-29=499"
    },
    "sony-mdr-3r": {
     "银色": "2026-12-05=299",
