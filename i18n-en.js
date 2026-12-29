@@ -72,7 +72,14 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
-   }
+   },
+   "ai_features": [
+    "AI Next Up (schedule reminders)",
+    "AI Recorder (transcripts and summaries)",
+    "AI call answering and call summaries",
+    "AI Visual Effect",
+    "AI Dynamic Widget"
+   ]
   },
   "vivo-x500-pro": {
    "features": [
@@ -1198,7 +1205,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,599"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM1,599"
   },
   "oppo-reno16-5g": {
    "features": [
@@ -2034,7 +2041,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM2,199"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM2,199"
   },
   "honor-500-smart-5g": {
    "features": [
@@ -3423,7 +3430,7 @@ window.RADAR_EN = {
    }
   },
   "nothing-phone-3": {
-   "price_note": "Nothing.tech year-end deal until 31 Dec: 12+256GB RM2,399 / 16+512GB RM2,799 (regular RM2,599 / RM2,999)",
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027: 12+256GB RM2,399 / 16+512GB RM2,799 (regular RM2,599 / RM2,999)",
    "features": [
     "Glyph Matrix rear display",
     "Glyph Toys",
@@ -3808,7 +3815,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,499"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM1,499"
   },
   "nothing-phone-3a-lite": {
    "features": [
@@ -3829,7 +3836,7 @@ window.RADAR_EN = {
     "dimming": "DC dimming",
     "speakers": "Single speaker"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,199"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM1,199"
   },
   "nothing-phone-3a-pro": {
    "features": [
@@ -6228,7 +6235,7 @@ window.RADAR_EN = {
     "Hi-Res AUX",
     "10-min charge: 4 Hour"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM1,499"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM1,499"
   },
   "huawei-freebuds-neo": {
    "features": [
@@ -6250,7 +6257,7 @@ window.RADAR_EN = {
     "LED",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM399"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM399"
   },
   "oppo-enco-buds3s": {
    "features": [
@@ -6526,7 +6533,7 @@ window.RADAR_EN = {
     "driver": "40mm, RF 20 Hz 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC HI-RES"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM699"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM699"
   },
   "oppo-enco-clip2-open-earbuds": {
    "features": [
@@ -6690,7 +6697,7 @@ window.RADAR_EN = {
     "Up to 45dB real-time adaptive ANC",
     "10-minute charge for 10 hours"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM759"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM759"
   },
   "airpods-pro-3": {
    "specs": {
@@ -6929,7 +6936,7 @@ window.RADAR_EN = {
     "3 mics",
     "10-min charge: 3 Hour"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM299"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM299"
   },
   "nothing-cmf-headphone-pro": {
    "features": [
@@ -6941,7 +6948,7 @@ window.RADAR_EN = {
     "LOW LATENCY FOR RESPONSIVE USER EXPERIENCE",
     "LED"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM429",
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM429",
    "specs": {
     "codecs": "AAC, SBC, LDAC, Hi-Res"
    }
@@ -7300,7 +7307,7 @@ window.RADAR_EN = {
     "Fast Pair",
     "10-min charge: 2 Hour"
    ],
-   "price_note": "RM209 on Sony Malaysia online store (regular RM299); no end date stated"
+   "price_note": "Now RM213 on the Sony Malaysia site (regular RM299); no end date shown"
   },
   "sony-wf-c710n": {
    "features": [
@@ -8150,7 +8157,7 @@ window.RADAR_EN = {
    "ai_features": [
     "ChatGPT voice assistant"
    ],
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM419"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM419"
   },
   "huawei-watch-gt6-pro": {
    "specs": {
@@ -9157,7 +9164,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "driver": "12.4mm dynamic driver (titanium-coated PET dome)"
-   }
+   },
+   "price_note": "Year-end price RM109 until 10 Jan 2027, regular RM129 (from media reports; not listed on the Nothing store)"
   },
   "nothing-cmf-clip-pro": {
    "features": [
@@ -9171,7 +9179,7 @@ window.RADAR_EN = {
    "specs": {
     "driver": "10.8mm dual-magnet dynamic driver"
    },
-   "price_note": "Nothing.tech year-end deal until 31 Dec; regular RM359"
+   "price_note": "Nothing.tech year-end deal extended until 10 Jan 2027; regular RM359"
   },
   "realme-16-pro-5g-harry-potter-edition": {
    "features": [
@@ -9654,13 +9662,22 @@ window.RADAR_EN = {
    "price_note": "vivo E-Store promo price until 31 December: RM2,999 (8+256GB) / RM3,399 (12+256GB); struck-through RM3,199 / RM3,499",
    "specs": {
     "cooling": "Vapor chamber",
-    "speakers": "Stereo speakers"
+    "speakers": "Stereo speakers",
+    "certs": "SGS 5-star drop resistance · SGS Low Blue Light"
    },
    "features": [
     "1.5K 144Hz Eyecare Display",
     "3x periscope telephoto",
     "BlueVolt battery",
     "90W FlashCharge"
+   ],
+   "ai_features": [
+    "AI Next Up (schedule reminders)",
+    "AI Recorder (transcripts and summaries)",
+    "AI Cross-App Drag",
+    "AI Search",
+    "AI Dynamic Widget",
+    "AI Pet Pals display companion"
    ]
   },
   "oppo-watch-5": {
@@ -9848,7 +9865,7 @@ window.RADAR_EN = {
    ]
   },
   "nubia-neo-5-gt-aquacore-cooling-edition": {
-   "price_note": "nubia official store pre-order price is now RM1,799 (RRP RM1,985); the RM1,699 early-bird price has ended; still a pre-order, ships in about 30 days",
+   "price_note": "nubia official store pre-order price is now RM1,799 (RRP RM2,049); the RM1,699 early-bird price has ended; still a pre-order, ships in about 30 days",
    "specs": {
     "cooling": "AquaCore liquid cooling (piezoelectric micropump) + built-in fan + vapor chamber",
     "speakers": "Stereo speakers · DTS:X Ultra"
@@ -10994,6 +11011,38 @@ window.RADAR_EN = {
   "2026-12-29-honor-wide-foldable-7000mah": {
    "title": "Honor's wide foldable tipped to carry a battery of about 7,000mAh, roughly 50% more than the iPhone Duo",
    "summary": "Leaker Digital Chat Station cites a regulatory filing showing two battery cells. A 200MP main camera, a 50MP ultrawide and a periscope lens are also rumoured. The iPhone Duo has 4,883mAh. Honor has not announced the phone."
+  },
+  "2026-12-23-nothing-deals-extended-10-jan-my": {
+   "title": "Nothing and CMF extend their Malaysian year-end deals to 10 January, with up to RM200 off",
+   "summary": "The sale was due to end on 31 December. Phone (4a) is RM1,999, Phone (3) from RM2,399, Phone (4b) RM1,449 and Ear (3a) RM349; CMF Buds Neo is RM109 and Watch 3 Pro RM369."
+  },
+  "2026-12-30-sony-wf-c510-rm213-my": {
+   "title": "Sony WF-C510 edges up from RM209 to RM213 on the Malaysian site",
+   "summary": "It is still below the regular RM299. The site shows no end date for the offer."
+  },
+  "2026-12-30-galaxy-buds-hearing-aid-fda": {
+   "title": "Samsung Galaxy Buds4 Pro and Buds3 Pro can now work as FDA-cleared hearing aids",
+   "summary": "The feature is for mild to moderate hearing loss. A new Hearing Care app in the Galaxy Store adds hearing aid, hearing test and hearing protection tools; the hearing aid needs a Galaxy phone on Android 17. We saw no word on availability in Malaysia."
+  },
+  "2026-12-30-galaxy-s27-ultra-3x-crop": {
+   "title": "Galaxy S27 Ultra tipped to drop its 3x telephoto for a main-camera crop that may look worse",
+   "summary": "Leaker Ice Universe says 3x shots cropped from the new 200MP main camera look worse than those from the earlier 10MP 3x lens. Samsung has not announced the phone."
+  },
+  "2026-12-29-galaxy-s27-series-nbtc-oman": {
+   "title": "All four Galaxy S27 models appear in regulatory listings in Thailand and Oman",
+   "summary": "Oman's register names the S27, S27+, S27 Pro and S27 Ultra, while Thailand's NBTC lists the international Pro and Ultra. The filings give no specs; launch is expected in late January or February."
+  },
+  "2026-12-29-honor-x90-pro-max-13500mah": {
+   "title": "Honor X90 Pro Max confirmed with a 13,500mAh battery ahead of its 4 January launch in China",
+   "summary": "It supports 90W wired charging and up to 30W wired reverse charging, with a 7-inch 1.5K 120Hz screen. Reservations are open in China with up to 12GB of RAM and 512GB of storage; pricing is not out yet."
+  },
+  "2026-12-29-iphone-18e-camera-control": {
+   "title": "iPhone 18e rumoured to gain the Camera Control button and a redesigned body",
+   "summary": "The claim comes from Digital Chat Station. Neither the iPhone 16e nor the 17e has the button, and whether the screen gets a higher refresh rate is still unclear. Launch is expected in spring 2027."
+  },
+  "2026-12-29-airpods-pro-3-storage-bug": {
+   "title": "AirPods Pro 3 firmware bug can fill up iPhone storage, with no fix yet",
+   "summary": "The iPhone keeps downloading the same firmware; some users saw System Data pass 130GB, while others are not affected. Forgetting the AirPods in Bluetooth settings stops it for now, but it returns once they are reconnected."
   }
  }
 };

@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-29T04:20:00+08:00",
+ "updated": "2026-12-30T04:17:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -772,14 +772,21 @@ window.RADAR_DATA = {
     "直驱供电（游戏时绕过电池）",
     "5000Hz 触控采样"
    ],
-   "ai_features": [],
+   "ai_features": [
+    "AI 日程提醒 (AI Next Up)",
+    "AI 录音转写与摘要 (AI Recorder)",
+    "AI 智能接听与通话摘要",
+    "AI 视觉特效",
+    "AI 动态小组件"
+   ],
    "sources": [
     "https://www.lowyat.net/2026/406099/iqoo-16-launch-malaysia/",
     "https://soyacincau.com/2026/09/30/iqoo-16-launched-with-snapdragon-8-elite-extreme-gen-6-chipset-165hz-refresh-rate-and-8400mah-battery/amp/",
     "https://www.fonearena.com/blog/493703/iqoo-16-price-specifications.html/amp",
     "https://nanoreview.net/en/phone/vivo-iqoo-16",
     "https://shop.vivo.com/my/product/2787",
-    "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/"
+    "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
+    "https://www.iqoo.com/my/products/iqoo-16"
    ],
    "image": "img/phone/iqoo-16.png",
    "variants": [
@@ -867,7 +874,7 @@ window.RADAR_DATA = {
     "dimming": null,
     "cooling": "VC 均热板",
     "speakers": "立体声双扬声器",
-    "certs": null
+    "certs": "SGS 五星抗摔认证 · SGS 低蓝光认证"
    },
    "features": [
     "1.5K 144Hz 护眼屏",
@@ -875,13 +882,21 @@ window.RADAR_DATA = {
     "BlueVolt 蓝海电池",
     "90W 闪充"
    ],
-   "ai_features": [],
+   "ai_features": [
+    "AI 日程提醒 (AI Next Up)",
+    "AI 录音转写与摘要 (AI Recorder)",
+    "AI 跨应用拖放",
+    "AI 搜索",
+    "AI 动态小组件",
+    "AI 萌宠桌面伙伴 (AI Pet Pals)"
+   ],
    "sources": [
     "https://shop.vivo.com/my/product/2788",
     "https://shop.vivo.com/my/product/2786",
     "https://www.lowyat.net/2026/410173/iqoo-16s-sirim-snapdragon-8s-gen-4-soc/",
     "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
-    "https://nanoreview.net/en/phone/vivo-iqoo-16s"
+    "https://nanoreview.net/en/phone/vivo-iqoo-16s",
+    "https://www.iqoo.com/my/products/iqoo-16s"
    ],
    "image": "img/phone/iqoo-16s.png"
   },
@@ -4092,7 +4107,7 @@ window.RADAR_DATA = {
    "price_myr": 1449,
    "status": "在售",
    "image": "img/phone/nothing-phone-4b.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,599",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM1,599",
    "variants": [
     {
      "label": "8+128GB",
@@ -4101,7 +4116,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-06",
      "ram_gb": 8,
      "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     }
    ],
    "specs": {
@@ -4137,7 +4152,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://nanoreview.net/en/phone/nothing-phone-4b",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ]
   },
   {
@@ -6391,7 +6407,7 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/nothing-phone-4a.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM2,199",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM2,199",
    "variants": [
     {
      "label": "12+256GB",
@@ -6400,7 +6416,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 2199,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     }
    ],
    "specs": {
@@ -6441,7 +6457,8 @@ window.RADAR_DATA = {
     "https://www.lowyat.net/2026/388060/nothing-phone-4a-series-malaysia/",
     "https://my.priceshop.com/en/news/nothing-phone-4a-snapdragon-7s-gen-4-midranger-with-glyph-bar-priced-at-rm1999",
     "https://nanoreview.net/en/phone/nothing-phone-4a",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ]
   },
   {
@@ -10491,7 +10508,7 @@ window.RADAR_DATA = {
    "launch_my": "2025-07",
    "price_myr": 2399,
    "status": "在售",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日：12+256GB RM2,399 / 16+512GB RM2,799（原价 RM2,599 / RM2,999）",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日：12+256GB RM2,399 / 16+512GB RM2,799（原价 RM2,599 / RM2,999）",
    "variants": [
     {
      "label": "12+256GB",
@@ -10500,7 +10517,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 256,
      "price_date": "2026-12-06",
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     },
     {
      "label": "16+512GB",
@@ -10509,7 +10526,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 512,
      "price_date": "2026-12-06",
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     }
    ],
    "specs": {
@@ -10554,7 +10571,8 @@ window.RADAR_DATA = {
     "https://soyacincau.com/2026/09/25/nothing-phone-3-malaysia-price-cut/",
     "https://productnation.co/my/31968/nothing-phone-3-new-price-malaysia-HTw9/",
     "https://nanoreview.net/en/phone/nothing-phone-3",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "image": "img/phone/nothing-phone-3.png"
   },
@@ -11574,7 +11592,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,499",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM1,499",
    "variants": [
     {
      "label": "12+256GB",
@@ -11583,7 +11601,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-06",
      "ram_gb": 12,
      "storage_gb": 256,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     }
    ],
    "specs": {
@@ -11619,7 +11637,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://nanoreview.net/en/phone/nothing-phone-3a",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ]
   },
   {
@@ -11631,7 +11650,7 @@ window.RADAR_DATA = {
    "price_myr": 1109,
    "status": "在售",
    "image": "img/phone/nothing-phone-3a-lite.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,199",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM1,199",
    "variants": [
     {
      "label": "8+256GB",
@@ -11640,7 +11659,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1199,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-10"
     }
    ],
    "specs": {
@@ -11682,7 +11701,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://nanoreview.net/en/phone/nothing-phone-3a-lite",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ]
   },
   {
@@ -19535,7 +19555,7 @@ window.RADAR_DATA = {
    "price_myr": 1349,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-1-pro.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM1,499",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM1,499",
    "specs": {
     "driver": "40mm, 13 × 8 mm, 3.2 × 6.0 × 1.15 mm, 20 Hz - 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LC3",
@@ -19561,11 +19581,12 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 1499,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "huawei-freebuds-neo",
@@ -19609,7 +19630,7 @@ window.RADAR_DATA = {
    "price_myr": 349,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3a.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM399",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM399",
    "specs": {
     "driver": "12mm, 20 Hz - 40000 Hz, PMI+TPU",
     "codecs": "LDAC, SBC, AAC",
@@ -19634,11 +19655,12 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 399,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "oppo-enco-buds3s",
@@ -20195,7 +20217,7 @@ window.RADAR_DATA = {
    "price_myr": 659,
    "status": "在售",
    "image": "img/earbuds/nothing-headphone-a.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM699",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM699",
    "specs": {
     "driver": "40mm, RF 20 Hz 到 40000 Hz",
     "codecs": "AAC, LDAC, SBC, LDAC 與 HI-RES 認證",
@@ -20222,11 +20244,12 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 699,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "oppo-enco-clip2-open-earbuds",
@@ -20620,7 +20643,7 @@ window.RADAR_DATA = {
    "price_myr": 629,
    "status": "在售",
    "image": "img/earbuds/nothing-ear-3.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM759",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM759",
    "specs": {
     "anc": true,
     "driver": "12mm 动圈",
@@ -20644,11 +20667,12 @@ window.RADAR_DATA = {
    "sources": [
     "https://soyacincau.com/2025/09/19/nothing-ear-3-launched-rm-759-in-malaysia-features-super-mic-45db-anc-and-longer-battery-life/",
     "https://productnation.co/my/31143/nothing-ear-3-launch-RM759-release-malaysia",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 759,
    "price_date": "2026-11-28",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "airpods-pro-3",
@@ -21373,7 +21397,7 @@ window.RADAR_DATA = {
    "price_myr": 249,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-buds-pro-2.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM299",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM299",
    "specs": {
     "weight_total_g": 55.8,
     "driver": "11mm, 6mm",
@@ -21393,10 +21417,12 @@ window.RADAR_DATA = {
     "充电 10 分钟听 3 小时"
    ],
    "ai_features": [],
-   "sources": [],
+   "sources": [
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
+   ],
    "price_old": 299,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "nothing-cmf-headphone-pro",
@@ -21407,7 +21433,7 @@ window.RADAR_DATA = {
    "price_myr": 389,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-headphone-pro.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM429",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM429",
    "specs": {
     "driver": "40mm, 20 Hz – 20 kHz",
     "codecs": "AAC、SBC、LDAC, Hi-Res",
@@ -21431,11 +21457,12 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 429,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "nothing-ear",
@@ -22632,10 +22659,10 @@ window.RADAR_DATA = {
    "brand": "Sony",
    "model": "WF-C510",
    "launch_my": null,
-   "price_myr": 209,
+   "price_myr": 213,
    "status": "在售",
    "image": "img/earbuds/sony-wf-c510.png",
-   "price_note": "Sony 大马官网现售 RM209（原价 RM299），未注明截止日期",
+   "price_note": "Sony 大马官网现售 RM213（原价 RM299），未注明截止日期",
    "specs": {
     "driver": "6mm, 20 Hz-20000 Hz",
     "codecs": "AAC, SBC, DSEE",
@@ -22656,7 +22683,8 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.sony.com.my/headphones/products/wf-c510"
    ],
-   "price_old": 299
+   "price_old": 299,
+   "price_date": "2026-12-30"
   },
   {
    "id": "sony-wf-c710n",
@@ -24491,7 +24519,7 @@ window.RADAR_DATA = {
    "price_myr": 369,
    "status": "在售",
    "image": "img/watch/cmf-watch-3-pro.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM419",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM419",
    "specs": {
     "display_size_in": 1.43,
     "case_mm": null,
@@ -24525,11 +24553,12 @@ window.RADAR_DATA = {
    "sources": [
     "https://soyacincau.com/2025/09/08/cmf-watch-3-pro-malaysia-price-specs-features/",
     "https://www.lowyat.net/2025/365287/cmf-watch-3-pro-lands-in-malaysia/",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 419,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "huawei-watch-gt6-pro",
@@ -26957,10 +26986,10 @@ window.RADAR_DATA = {
    "brand": "Nothing",
    "model": "CMF Buds Neo",
    "launch_my": "2026-10-19",
-   "price_myr": 129,
+   "price_myr": 109,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-buds-neo.png",
-   "price_note": "",
+   "price_note": "年终优惠价 RM109 至 2027 年 1 月 10 日，原价 RM129（据媒体报道，Nothing 官网商店未列出此款）",
    "specs": {
     "anc": true,
     "anc_db": 35,
@@ -26980,8 +27009,12 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [
     "https://www.lowyat.net/2026/407735/cmf-clip-pro-buds-neo-malaysia/",
-    "https://soyacincau.com/2026/10/19/cmf-buds-neo-and-clips-pro-malaysia-up-to-52-hours-battery-life-and-hybrid-anc-from-rm129/"
-   ]
+    "https://soyacincau.com/2026/10/19/cmf-buds-neo-and-clips-pro-malaysia-up-to-52-hours-battery-life-and-hybrid-anc-from-rm129/",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
+   ],
+   "price_old": 129,
+   "price_date": "2026-12-30",
+   "promo_until": "2027-01-10"
   },
   {
    "id": "nothing-cmf-clip-pro",
@@ -26992,7 +27025,7 @@ window.RADAR_DATA = {
    "price_myr": 300,
    "status": "在售",
    "image": "img/earbuds/nothing-cmf-clip-pro.png",
-   "price_note": "Nothing 官网年终优惠至 12 月 31 日；原价 RM359",
+   "price_note": "Nothing 官网年终优惠延长至 2027 年 1 月 10 日；原价 RM359",
    "specs": {
     "anc": false,
     "driver": "10.8mm 双磁动圈单元",
@@ -27015,11 +27048,12 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.lowyat.net/2026/407735/cmf-clip-pro-buds-neo-malaysia/",
     "https://technave.com/gadget/CMF-Clip-Pro-and-Buds-Neo-Malaysia-launch-starting-price-at-RM129-47667.html",
-    "https://my.nothing.tech/collections/sale"
+    "https://my.nothing.tech/collections/sale",
+    "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U"
    ],
    "price_old": 359,
    "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-10"
   },
   {
    "id": "xiaomi-18-pro",
@@ -28149,14 +28183,14 @@ window.RADAR_DATA = {
    "price_myr": 1799,
    "status": "预购",
    "image": "img/phone/nubia-neo-5-gt-aquacore-cooling-edition.png",
-   "price_note": "nubia 官网商店预购价现为 RM1,799（建议零售价 RM1,985），早鸟价 RM1,699 已结束；仍为预购，约 30 天发货",
+   "price_note": "nubia 官网商店预购价现为 RM1,799（官网划线价 RM2,049），早鸟价 RM1,699 已结束；仍为预购，约 30 天发货",
    "variants": [
     {
      "label": "12+256GB",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_myr": 1799,
-     "price_old": 1985,
+     "price_old": 2049,
      "price_date": "2026-12-18"
     }
    ],
@@ -28378,6 +28412,49 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-30-sony-wf-c510-rm213-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "价格",
+   "date": "2026-12-30",
+   "source": "Sony Malaysia",
+   "url": "https://www.sony.com.my/headphones/products/wf-c510",
+   "title": "Sony WF-C510 大马官网价由 RM209 微调至 RM213",
+   "summary": "仍低于原价 RM299，官网未注明优惠截止日期。",
+   "device_ids": [
+    "sony-wf-c510"
+   ]
+  },
+  {
+   "id": "2026-12-30-galaxy-buds-hearing-aid-fda",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "系统",
+   "date": "2026-12-30",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+   "title": "三星 Galaxy Buds4 Pro 与 Buds3 Pro 可当助听器用，已获美国 FDA 许可",
+   "summary": "适用于轻度至中度听力损失。Galaxy Store 新增的 Hearing Care 应用提供助听、听力测试和听力保护功能，助听功能须搭配 Android 17 的 Galaxy 手机。大马是否开放未见说明。",
+   "device_ids": [
+    "galaxy-buds4-pro"
+   ]
+  },
+  {
+   "id": "2026-12-30-galaxy-s27-ultra-3x-crop",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-30",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/29/samsung-galaxy-s27-ultra-3x-telephoto-camera-leak/",
+   "title": "传 Galaxy S27 Ultra 取消 3 倍长焦，改用主摄裁切，画质或不如前代",
+   "summary": "爆料人 Ice Universe 称，新 2 亿像素主摄裁切出的 3 倍照片比前代 1,000 万像素 3 倍镜头更差。三星尚未公布新机。",
+   "device_ids": [],
+   "related_ids": [
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
    "id": "2026-12-29-vivo-x-fold6-iqoo-15-promo-my",
    "region": "MY",
    "category": "phone",
@@ -28421,6 +28498,63 @@ window.RADAR_DATA = {
    "related_ids": [
     "honor-magic-v6",
     "iphone-duo"
+   ]
+  },
+  {
+   "id": "2026-12-29-galaxy-s27-series-nbtc-oman",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-29",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/28/galaxy-s27-s27-s27-pro-and-s27-ultra-surface-in-new-regulatory-filings/",
+   "title": "Galaxy S27 系列四款型号现身泰国与阿曼监管名单",
+   "summary": "阿曼名单列出 S27、S27+、S27 Pro 与 S27 Ultra，泰国 NBTC 则有 Pro 与 Ultra 的国际版。文件没有规格，新机预计 1 月底至 2 月发布。",
+   "device_ids": [],
+   "related_ids": [
+    "galaxy-s26",
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
+   "id": "2026-12-29-honor-x90-pro-max-13500mah",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-29",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/29/honor-x90-pro-max-13500mah-battery-90w-charging/",
+   "title": "荣耀 X90 Pro Max 确认配 13,500mAh 电池，1 月 4 日在中国发布",
+   "summary": "支持 90W 有线充电与最高 30W 反向充电，配 7 英寸 1.5K 120Hz 屏。中国商城已开放预订，最高 12GB 内存与 512GB 存储，售价未公布。",
+   "device_ids": []
+  },
+  {
+   "id": "2026-12-29-iphone-18e-camera-control",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-29",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
+   "title": "传 iPhone 18e 首次加入相机控制按钮，外壳重新设计",
+   "summary": "消息来自数码闲聊站。iPhone 16e 与 17e 都没有这个按钮；屏幕是否改为高刷新率仍不清楚。预计 2027 年春季推出。",
+   "device_ids": [],
+   "related_ids": [
+    "iphone-17"
+   ]
+  },
+  {
+   "id": "2026-12-29-airpods-pro-3-storage-bug",
+   "region": "INTL",
+   "category": "earbuds",
+   "kind": "系统",
+   "date": "2026-12-29",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+   "title": "AirPods Pro 3 固件漏洞会占满 iPhone 储存空间，暂无修复",
+   "summary": "iPhone 会反复下载同一份固件，部分用户的“系统数据”涨到 130GB 以上，也有人不受影响。在蓝牙设置里忽略耳机可先止住，重新连接后会再出现。",
+   "device_ids": [
+    "airpods-pro-3"
    ]
   },
   {
@@ -29072,6 +29206,25 @@ window.RADAR_DATA = {
     "galaxy-buds4-pro",
     "nothing-headphone-1-pro",
     "airpods-pro-3"
+   ]
+  },
+  {
+   "id": "2026-12-23-nothing-deals-extended-10-jan-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2026-12-23",
+   "source": "KLGadgetGuy (Newswav)",
+   "url": "https://newswav.com/article/nothing-and-cmf-extend-malaysia-new-year-deals-until-10-january-2027-A2612_GqXE9U",
+   "title": "Nothing 与 CMF 大马年终优惠延长至 1 月 10 日，最多减 RM200",
+   "summary": "原定 12 月 31 日结束。Phone (4a) RM1,999、Phone (3) RM2,399 起、Phone (4b) RM1,449，Ear (3a) RM349；CMF Buds Neo RM109、Watch 3 Pro RM369。",
+   "device_ids": [
+    "nothing-phone-4a",
+    "nothing-phone-3",
+    "nothing-phone-4b",
+    "nothing-ear-3a",
+    "nothing-cmf-buds-neo",
+    "cmf-watch-3-pro"
    ]
   },
   {
@@ -32672,7 +32825,7 @@ window.RADAR_DATA = {
     "": "2026-12-03=699"
    },
    "sony-wf-c510": {
-    "": "2026-12-03=209"
+    "": "2026-12-03=209 2026-12-30=213"
    },
    "techlife-studio-h1": {
     "": "2026-12-25=199"
@@ -32761,6 +32914,9 @@ window.RADAR_DATA = {
    },
    "vivo-v80-fe": {
     "6+256GB": "2026-12-08=2399"
+   },
+   "nothing-cmf-buds-neo": {
+    "": "2026-11-28=129 2026-12-30=109"
    },
    "nothing-cmf-clip-pro": {
     "": "2026-11-28=290 2026-12-01=300"
