@@ -5142,7 +5142,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "certs": "TÜV Rheinland ultra-thin bending resistance"
    },
-   "price_note": "Huawei store limited-time price 12+512GB RM4,999 (regular RM5,999) until 31 Dec"
+   "price_note": "Huawei store limited-time price 12+512GB RM5,499 (regular RM5,999) until 31 Dec; it was RM4,999 up to 30 Dec"
   },
   "poco-pad-c1": {
    "features": [
@@ -5550,7 +5550,7 @@ window.RADAR_EN = {
     "speakers": "Six speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Promo ended on 30 November; back to RM2,499 on the HUAWEI Store"
+   "price_note": "Huawei store limited-time price 12+256GB RM2,199 (regular RM2,499) until 31 Dec"
   },
   "huawei-matepad-se-11": {
    "features": [
@@ -5565,7 +5565,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Huawei store limited-time prices: 4+128GB RM949 (regular RM1,099) until 31 Dec; 8+128GB not listed on the store today (previously RM1,199, regular RM1,299)"
+   "price_note": "Huawei store limited-time prices: 4+128GB RM899 (regular RM1,099) until 31 Dec; 8+128GB not listed on the store today (previously RM1,199, regular RM1,299)"
   },
   "infinix-xpad-30e": {
    "features": [
@@ -7946,7 +7946,7 @@ window.RADAR_EN = {
    "specs": {
     "gps": "GPS (L1 + L5 Dual-band)/GLONASS/BeiDou (B1I + B1C + B2a"
    },
-   "price_note": "Huawei store limited-time price RM649 (regular RM799) until 31 Dec (some colours until 30 Dec)"
+   "price_note": "Huawei store limited-time price until 31 Dec: green fluoroelastomer version RM599, other colours RM649 (regular RM799)"
   },
   "huawei-watch-fit-5-pro": {
    "features": [
@@ -8095,7 +8095,7 @@ window.RADAR_EN = {
     "Sleep Breathing Awareness",
     "Pulse wave arrhythmia analysis"
    ],
-   "price_note": "Huawei store limited-time price ended on 14 Dec; polymer-case version back to RM189; aluminium-case version RM199 (regular RM219) until 30 Dec"
+   "price_note": "Huawei store limited-time price until 5 Jan: polymer-case version RM139 (regular RM189), aluminium-case version RM169 (regular RM219)"
   },
   "huawei-band-11-pro": {
    "features": [
@@ -8107,7 +8107,7 @@ window.RADAR_EN = {
     "Sleep Mode",
     "Heart Rate"
    ],
-   "price_note": "Huawei store limited-time price ended on 14 Dec; back to RM269"
+   "price_note": "Huawei store limited-time price RM229 (regular RM269) until 5 Jan"
   },
   "xiaomi-watch-5": {
    "features": [
@@ -8342,7 +8342,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM499 (regular RM599, non-NFC version) until 30 Dec"
+   "price_note": "Huawei store limited-time price RM449 (regular RM599, non-NFC version) until 31 Dec"
   },
   "huawei-watch-fit-4-nfc": {
    "features": [
@@ -8359,7 +8359,7 @@ window.RADAR_EN = {
     "Stress Mode",
     "Blood Oxygen"
    ],
-   "price_note": "Huawei store limited-time price RM549 (regular RM599, NFC version) until 30 Dec"
+   "price_note": "Huawei store limited-time price RM499 (regular RM599, NFC version) until 31 Dec"
   },
   "huawei-watch-fit-4-pro": {
    "features": [
@@ -9977,6 +9977,31 @@ window.RADAR_EN = {
     "One-Tap Ask Screen",
     "AI Writing"
    ]
+  },
+  "huawei-matepad-pro-12": {
+   "features": [
+    "Only 4.7 mm thick and 454 g, full-metal unibody",
+    "40 W wired reverse charging",
+    "GoPaint (3D oil painting, splatter and fluid brushes)",
+    "Huawei Notes",
+    "Air mouse mode (turn pages with the stylus)",
+    "Smart Antenna 2.0 (four Wi-Fi antennas)",
+    "HUAWEI SOUND 4-speaker crossover system",
+    "Optional HUAWEI Glide Keyboard"
+   ],
+   "ai_features": [
+    "PC-level WPS Office AI",
+    "AI speech-to-text with speaker recognition",
+    "AI Tutor",
+    "Celia assistant from the stylus AI Button"
+   ],
+   "specs": {
+    "display_type": "Flexible OLED PaperMatte Display",
+    "cooling": "7.2 W centralised cooling system",
+    "speakers": "Quad speakers",
+    "certs": "TÜV Rheinland Full Care Display 5.0 · SGS Low Visual Fatigue A+ 3.0"
+   },
+   "price_note": "Listed on the Huawei Malaysia site; its store system already holds the 12+512GB PaperMatte version with keyboard at RM5,499, but the buy page is not open and no sale date is announced, so the final price may differ"
   }
  },
  "news": {
@@ -11043,6 +11068,42 @@ window.RADAR_EN = {
   "2026-12-29-airpods-pro-3-storage-bug": {
    "title": "AirPods Pro 3 firmware bug can fill up iPhone storage, with no fix yet",
    "summary": "The iPhone keeps downloading the same firmware; some users saw System Data pass 130GB, while others are not affected. Forgetting the AirPods in Bluetooth settings stops it for now, but it returns once they are reconnected."
+  },
+  "2026-12-31-huawei-matepad-pro-12-listed-my": {
+   "title": "Huawei MatePad Pro 12 quietly appears on the Malaysian site: 4.7 mm body, 10,400 mAh battery",
+   "summary": "It has a 12-inch 3K 144Hz PaperMatte OLED screen, weighs 454 g. The store system already holds a 12+512GB keyboard bundle at RM5,499, but the buy page is not open; no sale date or official announcement has been seen."
+  },
+  "2026-12-31-huawei-band-11-fit-4-deals-my": {
+   "title": "New deals on the Huawei Malaysia store: Band 11 from RM139, Watch FIT 4 from RM449",
+   "summary": "Band 11 and Band 11 Pro (RM229) are discounted until 5 January. Watch FIT 5 drops to RM599 and up, MatePad 12 X to RM2,199 and MatePad SE 11 to RM899 until 31 December. MatePad Pro Max goes up from RM4,999 to RM5,499."
+  },
+  "2026-12-30-vivo-x500-pro-max-dxomark-170-my": {
+   "title": "vivo X500 Pro Max scores 170 in the DXOMARK camera test",
+   "summary": "It gets 171 for photos and 169 for video, with telephoto shots keeping plenty of detail. Weak points are flat portraits under strong backlight and lost shadow detail in low-light video."
+  },
+  "2026-12-30-nothing-headphone-1-pro-review-my": {
+   "title": "Lowyat reviews the Nothing Headphone (1) Pro: strong triple-driver sound, awkward Flat EQ switch",
+   "summary": "Vocals are crisp and instruments well separated, and Flat EQ turns off all sound processing in one move. The switch sits inside the left cup, spatial audio is weak and the hard case is heavy."
+  },
+  "2026-12-30-galaxy-s27-17-february": {
+   "title": "Samsung tipped to launch the Galaxy S27 series on 17 February, about a week earlier than last time",
+   "summary": "The date comes from X tipster SPYGO19726, with four models expected including a new S27 Pro. Samsung has not announced a date."
+  },
+  "2026-12-30-pixel-camera-coach-removed": {
+   "title": "Google is removing the Camera Coach photo guide from the Pixel 10 and Pixel 11",
+   "summary": "It stops working from 31 January because few people used it. Google is emailing owners, and photo tips remain in the My Pixel app."
+  },
+  "2026-12-31-galaxy-watch-hrv-bug": {
+   "title": "Samsung confirms a bug behind wrong HRV readings on Galaxy Watches, with a fix to come",
+   "summary": "After the One UI 9 Watch update, some watches show overnight heart rate variability falling by about half for no reason. Samsung gives no date for the fix; treat these readings as unreliable until then."
+  },
+  "2026-12-31-honor-800-magic-v7-images": {
+   "title": "Honor 800 and Magic V7 designs leak, and both go for a wider screen",
+   "summary": "The Magic V7 is tipped to have three rear cameras and a battery of about 7,000 mAh, appearing at MWC in March with a global launch in June or July. The Honor 800 is said to have a small rear display and an 8,000 mAh battery. Honor has not announced either."
+  },
+  "2026-12-30-iqoo-16r-official-teaser": {
+   "title": "iQOO starts teasing the iQOO 16R as a photography and performance phone, with bundle reservations open in China",
+   "summary": "The official poster hides the colours and rear cameras. It is rumoured to have a 6.59-inch 185Hz screen and a 9,100 mAh battery; we saw no word on a Malaysian release."
   }
  }
 };

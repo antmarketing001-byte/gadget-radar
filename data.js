@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-30T04:17:00+08:00",
+ "updated": "2026-12-31T04:20:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -15565,15 +15565,15 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad Pro Max",
    "launch_my": "2026-06",
-   "price_myr": 4999,
+   "price_myr": 5499,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-pro-max.png",
-   "price_note": "华为官网限时价 12+512GB RM4,999（原价 RM5,999），至 12 月 31 日",
+   "price_note": "华为官网限时价 12+512GB RM5,499（原价 RM5,999），至 12 月 31 日；12 月 30 日前为 RM4,999",
    "variants": [
     {
      "label": "12+512GB",
-     "price_myr": 4999,
-     "price_date": "2026-12-25",
+     "price_myr": 5499,
+     "price_date": "2026-12-31",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 5999,
@@ -16978,17 +16978,19 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 12 X PaperMatte Edition",
    "launch_my": null,
-   "price_myr": 2499,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-12-x-papermatte-edition.png",
-   "price_note": "优惠已于 11 月 30 日结束，华为官网恢复 RM2,499",
+   "price_note": "华为官网限时价 12+256GB RM2,199（原价 RM2,499），至 12 月 31 日",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2499,
-     "price_date": "2026-12-01",
+     "price_myr": 2199,
+     "price_date": "2026-12-31",
      "ram_gb": 12,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 2499,
+     "promo_until": "2026-12-31"
     }
    ],
    "specs": {
@@ -17031,16 +17033,16 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad SE 11\"",
    "launch_my": null,
-   "price_myr": 949,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网限时价：4+128GB RM949（原价 RM1,099）至 12 月 31 日；8+128GB 今天未在官网列出（此前 RM1,199，原价 RM1,299）",
+   "price_note": "华为官网限时价：4+128GB RM899（原价 RM1,099）至 12 月 31 日；8+128GB 今天未在官网列出（此前 RM1,199，原价 RM1,299）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
-     "price_myr": 949,
+     "price_myr": 899,
      "price_old": 1099,
-     "price_date": "2026-12-15",
+     "price_date": "2026-12-31",
      "ram_gb": 4,
      "storage_gb": 128,
      "promo_until": "2026-12-31"
@@ -17087,6 +17089,77 @@ window.RADAR_DATA = {
    "sources": [
     "https://consumer.huawei.com/my/tablets/matepad-se-11/",
     "https://nanoreview.net/en/tablet/huawei-matepad-se-11"
+   ]
+  },
+  {
+   "id": "huawei-matepad-pro-12",
+   "category": "tablet",
+   "brand": "Huawei",
+   "model": "MatePad Pro 12 (2026)",
+   "launch_my": null,
+   "price_myr": 5499,
+   "status": "即将上市",
+   "image": "img/tablet/huawei-matepad-pro-12.png",
+   "price_note": "华为大马官网已上架产品页；商店系统已录入 12+512GB 柔光版（含键盘）RM5,499，但购买页尚未开放，开卖日期未公布，正式售价可能调整",
+   "variants": [
+    {
+     "label": "12+256GB",
+     "ram_gb": 12,
+     "storage_gb": 256,
+     "price_myr": null,
+     "price_date": "2026-12-31"
+    },
+    {
+     "label": "12+512GB",
+     "ram_gb": 12,
+     "storage_gb": 512,
+     "price_myr": 5499,
+     "price_date": "2026-12-31"
+    }
+   ],
+   "specs": {
+    "display_size_in": 12,
+    "display_type": "柔性 OLED 柔光屏 (PaperMatte)",
+    "resolution": "3036×1952",
+    "refresh_hz": 144,
+    "brightness_nits": 1600,
+    "chipset": "Kirin T93A",
+    "ram_gb": 12,
+    "storage_gb": 512,
+    "rear_mp": 50,
+    "front_mp": 12,
+    "battery_mah": 10400,
+    "wired_w": 66,
+    "weight_g": 454,
+    "thickness_mm": 4.7,
+    "stylus": "M-Pencil Pro",
+    "cellular": false,
+    "os": "HarmonyOS 4.3",
+    "dimming": null,
+    "cooling": "7.2W 集中散热系统",
+    "speakers": "四扬声器",
+    "certs": "TÜV 莱茵全护眼显示 5.0 · SGS 低视觉疲劳 A+ 3.0"
+   },
+   "features": [
+    "仅 4.7mm 厚、454g，全金属一体机身",
+    "40W 有线反向充电",
+    "GoPaint 绘画（3D 油画、泼溅、流畅笔刷）",
+    "华为备忘录",
+    "空中鼠标模式（触控笔翻页）",
+    "智能天线 2.0（四 Wi-Fi 天线）",
+    "华为 SOUND 四扬声器分频系统",
+    "可选配 HUAWEI Glide Keyboard 键盘"
+   ],
+   "ai_features": [
+    "PC 级 WPS Office AI",
+    "AI 语音转文字（区分说话人）",
+    "AI 辅导 (AI Tutor)",
+    "触控笔 AI 键唤起 Celia"
+   ],
+   "sources": [
+    "https://consumer.huawei.com/my/tablets/matepad-pro-12/specs/",
+    "https://consumer.huawei.com/my/tablets/matepad-pro-12/",
+    "https://www.notebookcheck.net/Ultra-thin-tablet-with-a-brilliant-OLED-Huawei-MatePad-Pro-12-2026-review.1468363.0.html"
    ]
   },
   {
@@ -24108,10 +24181,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 5",
    "launch_my": "2026-05",
-   "price_myr": 649,
+   "price_myr": 599,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网限时价 RM649（原价 RM799），至 12 月 31 日（部分颜色至 12 月 30 日）",
+   "price_note": "华为官网限时价至 12 月 31 日：绿色氟橡胶表带版 RM599，其他颜色 RM649（原价 RM799）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -24140,7 +24213,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 799,
-   "price_date": "2026-12-15",
+   "price_date": "2026-12-31",
    "promo_until": "2026-12-31"
   },
   {
@@ -24401,10 +24474,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11",
    "launch_my": "2026-03",
-   "price_myr": 189,
+   "price_myr": 139,
    "status": "在售",
    "image": "img/watch/huawei-band-11.png",
-   "price_note": "华为官网 12 月 14 日限时价结束，聚合物表壳版恢复 RM189；铝合金表壳版限时 RM199（原价 RM219）至 12 月 30 日",
+   "price_note": "华为官网限时价至 1 月 5 日：聚合物表壳版 RM139（原价 RM189），铝合金表壳版 RM169（原价 RM219）",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24429,7 +24502,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-31",
+   "price_old": 189,
+   "promo_until": "2027-01-05"
   },
   {
    "id": "huawei-band-11-pro",
@@ -24437,10 +24512,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "Band 11 Pro",
    "launch_my": "2026-03",
-   "price_myr": 269,
+   "price_myr": 229,
    "status": "在售",
    "image": "img/watch/huawei-band-11-pro.png",
-   "price_note": "华为官网 12 月 14 日限时价结束，恢复 RM269",
+   "price_note": "华为官网限时价 RM229（原价 RM269），至 1 月 5 日",
    "specs": {
     "display_size_in": 1.62,
     "display_type": "AMOLED, 286 × 482, PPI 347",
@@ -24460,7 +24535,9 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-15"
+   "price_date": "2026-12-31",
+   "price_old": 269,
+   "promo_until": "2027-01-05"
   },
   {
    "id": "xiaomi-watch-5",
@@ -24927,10 +25004,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 449,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网限时价 RM499（原价 RM599，非 NFC 版），至 12 月 30 日",
+   "price_note": "华为官网限时价 RM449（原价 RM599，非 NFC 版），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24957,8 +25034,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-15",
-   "promo_until": "2026-12-30"
+   "price_date": "2026-12-31",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -24966,10 +25043,10 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH FIT 4 NFC",
    "launch_my": null,
-   "price_myr": 549,
+   "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网限时价 RM549（原价 RM599，NFC 版），至 12 月 30 日",
+   "price_note": "华为官网限时价 RM499（原价 RM599，NFC 版），至 12 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24995,8 +25072,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 599,
-   "price_date": "2026-12-15",
-   "promo_until": "2026-12-30"
+   "price_date": "2026-12-31",
+   "promo_until": "2026-12-31"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -28412,6 +28489,71 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2026-12-31-huawei-matepad-pro-12-listed-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2026-12-31",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/tablets/matepad-pro-12/",
+   "title": "华为 MatePad Pro 12 悄悄上架大马官网：4.7mm 机身、10,400mAh 电池",
+   "summary": "12 英寸 3K 144Hz 柔光 OLED 屏，重 454g，商店系统已录入 12+512GB 键盘套装 RM5,499，但购买页尚未开放，开卖日期未公布，也未见官方发布消息。",
+   "device_ids": [
+    "huawei-matepad-pro-12"
+   ]
+  },
+  {
+   "id": "2026-12-31-huawei-band-11-fit-4-deals-my",
+   "region": "MY",
+   "category": "watch",
+   "kind": "优惠",
+   "date": "2026-12-31",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/Wearables/",
+   "title": "华为大马官网新一轮优惠：Band 11 RM139 起，Watch FIT 4 RM449 起",
+   "summary": "Band 11 与 Band 11 Pro（RM229）优惠到 1 月 5 日。Watch FIT 5 降至 RM599 起、MatePad 12 X RM2,199、MatePad SE 11 RM899，到 12 月 31 日。MatePad Pro Max 则由 RM4,999 调高到 RM5,499。",
+   "device_ids": [
+    "huawei-band-11",
+    "huawei-band-11-pro",
+    "huawei-watch-fit-4",
+    "huawei-watch-fit-4-nfc",
+    "huawei-watch-fit-5",
+    "huawei-matepad-12-x-papermatte-edition",
+    "huawei-matepad-se-11",
+    "huawei-matepad-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-31-galaxy-watch-hrv-bug",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "系统",
+   "date": "2026-12-31",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+   "title": "三星确认 Galaxy Watch 心率变异度（HRV）读数异常，将以更新修复",
+   "summary": "部分手表升级 One UI 9 Watch 后，夜间 HRV 读数无故大跌约五成。三星未说明修复时间，这段期间的读数不宜当真。",
+   "device_ids": [
+    "galaxy-watch9"
+   ]
+  },
+  {
+   "id": "2026-12-31-honor-800-magic-v7-images",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-31",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+   "title": "荣耀 Honor 800 与 Magic V7 外形曝光，两款都走宽屏路线",
+   "summary": "传 Magic V7 有三颗后摄、约 7,000mAh 电池，3 月 MWC 亮相，6 至 7 月全球发布。Honor 800 传有背面小屏与 8,000mAh 电池。荣耀尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "honor-magic-v6",
+    "honor-600"
+   ]
+  },
+  {
    "id": "2026-12-30-sony-wf-c510-rm213-my",
    "region": "MY",
    "category": "earbuds",
@@ -28452,6 +28594,86 @@ window.RADAR_DATA = {
    "device_ids": [],
    "related_ids": [
     "galaxy-s26-ultra"
+   ]
+  },
+  {
+   "id": "2026-12-30-vivo-x500-pro-max-dxomark-170-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "评测",
+   "date": "2026-12-30",
+   "source": "KLGadgetGuy",
+   "url": "https://klgadgetguy.com/vivo-x500-pro-max-scores-170-dxomark-camera-test/",
+   "title": "vivo X500 Pro Max 在 DXOMARK 相机测试拿下 170 分",
+   "summary": "照片 171 分、视频 169 分，长焦细节保留得好。弱点是强逆光人像偏平、弱光视频暗部细节流失。",
+   "device_ids": [
+    "vivo-x500-pro-max"
+   ]
+  },
+  {
+   "id": "2026-12-30-nothing-headphone-1-pro-review-my",
+   "region": "MY",
+   "category": "earbuds",
+   "kind": "评测",
+   "date": "2026-12-30",
+   "source": "Lowyat.NET",
+   "url": "https://www.lowyat.net/2026/412340/nothing-headphone-1-pro-review/",
+   "title": "Lowyat 评测 Nothing Headphone (1) Pro：三单元音质出色，Flat EQ 开关位置不顺手",
+   "summary": "人声清晰、乐器分离度好，Flat EQ 可一键关掉所有音效处理。缺点是开关藏在左耳罩内侧、空间音频效果一般，硬壳收纳盒也偏重。",
+   "device_ids": [
+    "nothing-headphone-1-pro"
+   ]
+  },
+  {
+   "id": "2026-12-30-galaxy-s27-17-february",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-30",
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/samsung-galaxy-s27-series-leaked-launch-date-3750964/",
+   "title": "传三星 2 月 17 日发布 Galaxy S27 系列，比上一代早约一周",
+   "summary": "消息来自 X 平台爆料人 SPYGO19726，预计有四款机型，新增 S27 Pro。三星尚未公布日期。",
+   "device_ids": [],
+   "related_ids": [
+    "galaxy-s26",
+    "galaxy-s26-ultra"
+   ]
+  },
+  {
+   "id": "2026-12-30-pixel-camera-coach-removed",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "系统",
+   "date": "2026-12-30",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+   "title": "Google 将从 Pixel 10 与 Pixel 11 移除 Camera Coach 拍照指导功能",
+   "summary": "1 月 31 日起停用，原因是使用的人不多。Google 正以电邮通知机主，拍照技巧仍可在 My Pixel 应用查看。",
+   "device_ids": [
+    "pixel-11",
+    "pixel-11-pro",
+    "google-pixel-11-pro-xl",
+    "google-pixel-10",
+    "google-pixel-10-pro",
+    "google-pixel-10-pro-xl",
+    "google-pixel-10a-5g"
+   ]
+  },
+  {
+   "id": "2026-12-30-iqoo-16r-official-teaser",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-30",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/30/iqoo-16r-official-teaser-rumored-specifications/",
+   "title": "iQOO 16R 官方预热开始，主打影像与性能，中国已开放预订礼包",
+   "summary": "官方海报未露出颜色与后摄。传配 6.59 英寸 185Hz 屏与 9,100mAh 电池，是否来马未见说明。",
+   "device_ids": [],
+   "related_ids": [
+    "iqoo-16s",
+    "iqoo-16"
    ]
   },
   {
@@ -32652,7 +32874,7 @@ window.RADAR_DATA = {
     "8+256GB": "2026-11-28=2999 2026-12-24=3999 2026-12-25=2999"
    },
    "huawei-matepad-pro-max": {
-    "12+512GB": "2026-11-28=4999 2026-12-24=5999 2026-12-25=4999"
+    "12+512GB": "2026-11-28=4999 2026-12-24=5999 2026-12-25=4999 2026-12-31=5499"
    },
    "poco-pad-c1": {
     "4+64GB": "2026-11-28=579 2026-12-01=699",
@@ -32691,10 +32913,13 @@ window.RADAR_DATA = {
     "8+256GB": "2026-11-28=1599 2026-12-01=1899 2026-12-05=1599 2026-12-24=1899 2026-12-25=1599"
    },
    "huawei-matepad-12-x-papermatte-edition": {
-    "12+256GB": "2026-11-28=2199 2026-12-01=2499"
+    "12+256GB": "2026-11-28=2199 2026-12-01=2499 2026-12-31=2199"
    },
    "huawei-matepad-se-11": {
-    "4+128GB · Wi-Fi": "2026-11-28=999 2026-12-01=949 2026-12-10=899 2026-12-15=949"
+    "4+128GB · Wi-Fi": "2026-11-28=999 2026-12-01=949 2026-12-10=899 2026-12-15=949 2026-12-31=899"
+   },
+   "huawei-matepad-pro-12": {
+    "12+512GB": "2026-12-31=5499"
    },
    "infinix-xpad-30e": {
     "4+128GB": "2026-12-23=699",
@@ -32852,7 +33077,7 @@ window.RADAR_DATA = {
     "46mm": "2026-11-30=659 2026-12-01=639 2026-12-25=659"
    },
    "huawei-watch-fit-5": {
-    "": "2026-11-28=649 2026-12-11=599 2026-12-15=649"
+    "": "2026-11-28=649 2026-12-11=599 2026-12-15=649 2026-12-31=599"
    },
    "huawei-watch-fit-5-pro": {
     "": "2026-11-28=899 2026-12-24=1099 2026-12-25=899"
@@ -32865,10 +33090,10 @@ window.RADAR_DATA = {
     "曜石黑": "2026-12-03=1399"
    },
    "huawei-band-11": {
-    "": "2026-11-28=189 2026-12-11=139 2026-12-15=189"
+    "": "2026-11-28=189 2026-12-11=139 2026-12-15=189 2026-12-31=139"
    },
    "huawei-band-11-pro": {
-    "": "2026-11-28=269 2026-12-11=229 2026-12-15=269"
+    "": "2026-11-28=269 2026-12-11=229 2026-12-15=269 2026-12-31=229"
    },
    "cmf-watch-3-pro": {
     "": "2026-11-28=349 2026-12-01=369"
@@ -32889,10 +33114,10 @@ window.RADAR_DATA = {
     "": "2026-11-28=1499 2026-12-24=1999 2026-12-25=1499"
    },
    "huawei-watch-fit-4": {
-    "": "2026-11-28=499 2026-12-11=449 2026-12-15=499"
+    "": "2026-11-28=499 2026-12-11=449 2026-12-15=499 2026-12-31=449"
    },
    "huawei-watch-fit-4-nfc": {
-    "": "2026-12-11=499 2026-12-15=549"
+    "": "2026-12-11=499 2026-12-15=549 2026-12-31=499"
    },
    "huawei-watch-gt-6": {
     "41mm": "2026-12-08=599 2026-12-11=1099 2026-12-12=599 2026-12-13=499 2026-12-19=599",
