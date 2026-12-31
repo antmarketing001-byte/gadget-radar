@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2026-12-31T04:20:00+08:00",
+ "updated": "2027-01-01T04:19:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -378,7 +378,7 @@ window.RADAR_DATA = {
    "price_myr": 2899,
    "status": "在售",
    "image": "img/phone/huawei-nova-16s-pro.png",
-   "price_note": "11 月 19 日起开卖：原价 RM3,299，官网即时回扣后 RM2,899，送最高值 RM1,956 赠品（含 1 年无忧换屏服务）；华为官网与官方 Shopee / Lazada / TikTok Shop 有售",
+   "price_note": "华为官网现价 RM2,899（12+512GB，原价 RM3,299，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "12+512GB",
@@ -387,7 +387,7 @@ window.RADAR_DATA = {
      "price_myr": 2899,
      "price_old": 3299,
      "price_date": "2026-11-20",
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -446,7 +446,7 @@ window.RADAR_DATA = {
    "price_myr": 1999,
    "status": "在售",
    "image": "img/phone/huawei-nova-16s.png",
-   "price_note": "11 月 19 日起开卖：原价 RM2,599，官网即时回扣后 RM1,999，送最高值 RM1,956 赠品（含 1 年无忧换屏服务）；华为官网与官方 Shopee / Lazada / TikTok Shop 有售",
+   "price_note": "华为官网现价 RM1,999（12+256GB，原价 RM2,599，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "12+256GB",
@@ -455,7 +455,7 @@ window.RADAR_DATA = {
      "price_myr": 1999,
      "price_old": 2599,
      "price_date": "2026-11-20",
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -511,16 +511,16 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "POCO X8s",
    "launch_my": "2026-11-10",
-   "price_myr": 1499,
+   "price_myr": 1599,
    "status": "在售",
-   "price_note": "mi.com 官网现价 RM1,499（8+256GB，划线价 RM1,699） / RM1,799（12+512GB，划线价 RM1,899）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM1,599（8+256GB，原价 RM1,699） / RM1,799（12+512GB，原价 RM1,899）",
    "variants": [
     {
      "label": "8+256GB",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_myr": 1499,
-     "price_date": "2026-12-17",
+     "price_myr": 1599,
+     "price_date": "2027-01-01",
      "price_old": 1699
     },
     {
@@ -660,7 +660,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-04",
    "price_myr": 5699,
    "status": "在售",
-   "price_note": "官网标价 RM5,999（12+512GB，单一版本），结账用 RM300 专属优惠券后 RM5,699，券有效至 12 月 31 日；另送保护壳、延长保修等赠品",
+   "price_note": "官网标价 RM5,999（12+512GB，单一版本），结账用 RM300 优惠券后 RM5,699；1 月 1 日查仍可领取，官网未标明新截止日期",
    "specs": {
     "display_size_in": 6.8,
     "display_type": "OLED",
@@ -726,8 +726,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 5699,
      "price_old": 5999,
-     "price_date": "2026-12-06",
-     "promo_until": "2026-12-31"
+     "price_date": "2026-12-06"
     }
    ]
   },
@@ -739,7 +738,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 5499,
    "status": "在售",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM5,499（12+256GB） / RM5,899（12+512GB） / RM6,399（16+512GB），划线价 RM5,799 / RM6,199 / RM6,599",
+   "price_note": "vivo 官网现价 RM5,499（12+256GB，原价 RM5,799，优惠至 1 月 5 日） / RM5,899（12+512GB，原价 RM6,199，优惠至 1 月 5 日） / RM6,599（16+512GB）；优惠只限部分颜色，其余颜色为原价",
    "specs": {
     "display_size_in": 6.85,
     "display_type": "2K LTPO AMOLED",
@@ -797,7 +796,7 @@ window.RADAR_DATA = {
      "price_myr": 5499,
      "price_date": "2026-12-18",
      "price_old": 5799,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-05"
     },
     {
      "label": "12+512GB",
@@ -806,16 +805,14 @@ window.RADAR_DATA = {
      "price_myr": 5899,
      "price_date": "2026-12-18",
      "price_old": 6199,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-05"
     },
     {
      "label": "16+512GB",
      "ram_gb": 16,
      "storage_gb": 512,
-     "price_myr": 6399,
-     "price_date": "2026-12-18",
-     "price_old": 6599,
-     "promo_until": "2026-12-31"
+     "price_myr": 6599,
+     "price_date": "2027-01-01"
     }
    ]
   },
@@ -827,7 +824,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-12-08",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM2,999（8+256GB） / RM3,399（12+256GB），划线价 RM3,199 / RM3,499",
+   "price_note": "vivo 官网现价 RM2,999（8+256GB，原价 RM3,199，优惠至 1 月 5 日） / RM3,399（12+256GB，原价 RM3,499，优惠至 1 月 5 日）；优惠只限部分颜色，其余颜色为原价",
    "variants": [
     {
      "label": "8+256GB",
@@ -836,7 +833,7 @@ window.RADAR_DATA = {
      "price_myr": 2999,
      "price_date": "2026-12-18",
      "price_old": 3199,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-05"
     },
     {
      "label": "12+256GB",
@@ -845,7 +842,7 @@ window.RADAR_DATA = {
      "price_myr": 3399,
      "price_date": "2026-12-18",
      "price_old": 3499,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-05"
     }
    ],
    "specs": {
@@ -1205,24 +1202,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C95 Pro",
    "launch_my": "2026-10",
-   "price_myr": 799,
+   "price_myr": 829,
    "status": "在售",
    "image": "img/phone/poco-c95-pro.png",
-   "price_note": "mi.com 官网现价 RM799（6+128GB，划线价 RM999） / RM979（8+256GB，划线价 RM1,199）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM829（6+128GB，原价 RM999） / RM999（8+256GB，原价 RM1,199）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 799,
+     "price_myr": 829,
      "price_old": 999,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 979,
+     "price_myr": 999,
      "price_old": 1199,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -1402,7 +1399,7 @@ window.RADAR_DATA = {
    "price_myr": 8299,
    "status": "在售",
    "image": "img/phone/vivo-x-fold6.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM8,299，之后恢复 RM8,699",
+   "price_note": "vivo 官网现价 RM8,299（12+512GB，原价 RM8,699）",
    "variants": [
     {
      "label": "12+512GB",
@@ -1410,8 +1407,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-29",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_old": 8699,
-     "promo_until": "2026-12-31"
+     "price_old": 8699
     }
    ],
    "specs": {
@@ -2033,26 +2029,24 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "A7 Pro 5G",
    "launch_my": "2026-09",
-   "price_myr": 1599,
+   "price_myr": 1699,
    "status": "在售",
    "image": "img/phone/oppo-a7-pro-5g.png",
-   "price_note": "OPPO 官网现价 RM1,599（6+256GB，划线价 RM1,699） / RM1,799（8+256GB，划线价 RM1,899）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
+   "price_note": "OPPO 官网现价 RM1,699（6+256GB） / RM1,899（8+256GB）",
    "variants": [
     {
      "label": "6+256GB",
-     "price_myr": 1599,
-     "price_date": "2026-12-02",
+     "price_myr": 1699,
+     "price_date": "2027-01-01",
      "ram_gb": 6,
-     "storage_gb": 256,
-     "price_old": 1699
+     "storage_gb": 256
     },
     {
      "label": "8+256GB",
-     "price_myr": 1799,
-     "price_date": "2026-12-02",
+     "price_myr": 1899,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "price_old": 1899
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -2117,18 +2111,17 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "A7 Pro Max 5G",
    "launch_my": "2026-09",
-   "price_myr": 2299,
+   "price_myr": 2499,
    "status": "在售",
    "image": "img/phone/oppo-a7-pro-max-5g.png",
-   "price_note": "OPPO 官网现价 RM2,299（8+256GB，划线价 RM2,499）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
+   "price_note": "OPPO 官网现价 RM2,499（8+256GB）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 2299,
-     "price_date": "2026-12-02",
+     "price_myr": 2499,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "price_old": 2499
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -2191,23 +2184,23 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Pro",
    "launch_my": "2026-09",
-   "price_myr": 2699,
+   "price_myr": 2899,
    "status": "在售",
    "image": "img/phone/poco-f9-pro.png",
-   "price_note": "mi.com 官网现价 RM2,699（12+256GB，划线价 RM3,299） / RM2,999（12+512GB，划线价 RM3,499）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM2,899（12+256GB，原价 RM3,299） / RM3,299（12+512GB，原价 RM3,499）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2699,
-     "price_date": "2026-12-17",
+     "price_myr": 2899,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3299
     },
     {
      "label": "12+512GB",
-     "price_myr": 2999,
-     "price_date": "2026-12-17",
+     "price_myr": 3299,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 3499
@@ -2263,31 +2256,31 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Ultra",
    "launch_my": "2026-09",
-   "price_myr": 3399,
+   "price_myr": 3599,
    "status": "在售",
    "image": "img/phone/poco-f9-ultra.png",
-   "price_note": "mi.com 官网现价 RM3,399（12+256GB，划线价 RM3,799） / RM3,899（16+512GB，划线价 RM4,299） / RM4,599（16+1TB，划线价 RM5,099）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM3,599（12+256GB，原价 RM3,799） / RM3,999（16+512GB，原价 RM4,299） / RM4,799（16+1TB，原价 RM5,099）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3399,
-     "price_date": "2026-12-17",
+     "price_myr": 3599,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3799
     },
     {
      "label": "16+512GB",
-     "price_myr": 3899,
-     "price_date": "2026-12-17",
+     "price_myr": 3999,
+     "price_date": "2027-01-01",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 4299
     },
     {
      "label": "16+1TB",
-     "price_myr": 4599,
-     "price_date": "2026-12-17",
+     "price_myr": 4799,
+     "price_date": "2027-01-01",
      "ram_gb": 16,
      "storage_gb": 1024,
      "price_old": 5099
@@ -2347,24 +2340,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8",
    "launch_my": "2026-09",
-   "price_myr": 1499,
+   "price_myr": 1559,
    "status": "在售",
    "image": "img/phone/poco-x8.png",
-   "price_note": "mi.com 官网现价 RM1,499（8+256GB，划线价 RM1,599） / RM1,699（12+256GB，划线价 RM1,799）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM1,559（8+256GB，原价 RM1,599） / RM1,749（12+256GB，原价 RM1,799）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1499,
+     "price_myr": 1559,
      "price_old": 1599,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "12+256GB",
-     "price_myr": 1699,
+     "price_myr": 1749,
      "price_old": 1799,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -2841,7 +2834,7 @@ window.RADAR_DATA = {
    "price_myr": 2899,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-s26-fe.png",
-   "price_note": "",
+   "price_note": "三星官网现价 RM2,899（8+128GB） / RM2,999（8+256GB，原价 RM3,299） / RM3,799（8+512GB，原价 RM4,099）；未标明截止日期",
    "variants": [
     {
      "label": "8+128GB",
@@ -2852,17 +2845,19 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+256GB",
-     "price_myr": 3299,
-     "price_date": "2026-11-16",
+     "price_myr": 2999,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 3299
     },
     {
      "label": "8+512GB",
-     "price_myr": 4099,
-     "price_date": "2026-11-16",
+     "price_myr": 3799,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 512
+     "storage_gb": 512,
+     "price_old": 4099
     }
    ],
    "specs": {
@@ -2919,7 +2914,7 @@ window.RADAR_DATA = {
    "price_myr": 1399,
    "status": "在售",
    "image": "img/phone/vivo-v80-lite-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,399（6+128GB） / RM1,699（6+256GB） / RM1,899（8+256GB），划线价 RM1,499 / RM1,799 / RM1,999",
+   "price_note": "vivo 官网现价 RM1,399（6+128GB，原价 RM1,499） / RM1,699（6+256GB，原价 RM1,799） / RM1,899（8+256GB，原价 RM1,999）",
    "variants": [
     {
      "label": "6+128GB",
@@ -2927,8 +2922,7 @@ window.RADAR_DATA = {
      "price_old": 1499,
      "price_date": "2026-10-27",
      "ram_gb": 6,
-     "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "storage_gb": 128
     },
     {
      "label": "6+256GB",
@@ -2936,8 +2930,7 @@ window.RADAR_DATA = {
      "price_old": 1799,
      "price_date": "2026-10-27",
      "ram_gb": 6,
-     "storage_gb": 256,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "8+256GB",
@@ -2945,8 +2938,7 @@ window.RADAR_DATA = {
      "price_date": "2026-12-03",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1999,
-     "promo_until": "2026-12-31"
+     "price_old": 1999
     }
    ],
    "specs": {
@@ -3161,32 +3153,32 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Z Fold8",
    "launch_my": "2026-08-14",
-   "price_myr": 6799,
+   "price_myr": 6399,
    "status": "在售",
    "image": "img/phone/galaxy-z-fold8.png",
-   "price_note": "Black Friday（11 月 30 日）后三星官网仍维持优惠价，新的截止日期未公布",
+   "price_note": "三星官网现价 RM6,399（12+256GB，原价 RM7,299） / RM7,199（12+512GB，原价 RM8,099） / RM8,799（16+1TB，原价 RM9,699）；未标明截止日期",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 6799,
+     "price_myr": 6399,
      "price_old": 7299,
-     "price_date": "2026-12-01",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 7599,
+     "price_myr": 7199,
      "price_old": 8099,
-     "price_date": "2026-12-01",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     },
     {
      "label": "16+1TB",
-     "price_myr": 9199,
+     "price_myr": 8799,
      "price_old": 9699,
-     "price_date": "2026-12-01",
+     "price_date": "2027-01-01",
      "ram_gb": 16,
      "storage_gb": 1024
     }
@@ -3965,7 +3957,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 2999,
    "status": "在售",
-   "price_note": "华为官网限时价 12+256GB RM2,999、12+512GB RM3,299（原价 RM3,699 / RM3,999），至 12 月 31 日",
+   "price_note": "华为官网限时价 12+256GB RM2,999、12+512GB RM3,299（原价 RM3,699 / RM3,999），至 1 月 31 日",
    "variants": [
     {
      "label": "12+256GB",
@@ -3974,7 +3966,7 @@ window.RADAR_DATA = {
      "price_myr": 2999,
      "price_date": "2026-12-25",
      "price_old": 3699,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "12+512GB",
@@ -3983,7 +3975,7 @@ window.RADAR_DATA = {
      "price_myr": 3299,
      "price_date": "2026-12-25",
      "price_old": 3999,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -4041,7 +4033,7 @@ window.RADAR_DATA = {
    "price_myr": 4499,
    "status": "在售",
    "image": "img/phone/huawei-pura-90s-pro-max.png",
-   "price_note": "华为官网限时价 12+512GB RM4,499（原价 RM4,899），至 12 月 31 日",
+   "price_note": "华为官网限时价 12+512GB RM4,499（原价 RM4,899），至 1 月 31 日",
    "variants": [
     {
      "label": "12+512GB",
@@ -4050,7 +4042,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 4899,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -4165,23 +4157,22 @@ window.RADAR_DATA = {
    "price_myr": 2399,
    "status": "在售",
    "image": "img/phone/oppo-reno16-5g.png",
-   "price_note": "OPPO 官网现价 RM2,399（8+256GB，划线价 RM2,699） / RM2,599（12+256GB，划线价 RM2,999） / RM3,199（12+512GB，划线价 RM3,499）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
+   "price_note": "OPPO 官网现价 RM2,399（8+256GB，原价 RM2,499） / RM2,599（12+256GB） / RM3,199（12+512GB，原价 RM3,499）",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 2399,
-     "price_date": "2026-12-02",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 2699
+     "price_old": 2499
     },
     {
      "label": "12+256GB",
      "price_myr": 2599,
-     "price_date": "2026-12-02",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
-     "storage_gb": 256,
-     "price_old": 2999
+     "storage_gb": 256
     },
     {
      "label": "12+512GB",
@@ -4257,24 +4248,22 @@ window.RADAR_DATA = {
    "launch_my": "2026-07",
    "price_myr": 1799,
    "status": "在售",
-   "price_note": "OPPO 官网现价 RM1,799（8+128GB，划线价 RM1,999，12.12 价延续中，未标明截止日期）/ RM1,999（8+256GB，划线价 RM2,299，优惠至 12 月 31 日）",
+   "price_note": "OPPO 官网现价 RM1,999（8+256GB） / RM1,799（8+128GB，原价 RM1,899）",
    "variants": [
     {
      "label": "8+256GB",
      "price_myr": 1999,
-     "price_date": "2026-12-11",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 256,
-     "price_old": 2299,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "8+128GB",
      "ram_gb": 8,
      "storage_gb": 128,
      "price_myr": 1799,
-     "price_date": "2026-12-02",
-     "price_old": 1999
+     "price_date": "2027-01-01",
+     "price_old": 1899
     }
    ],
    "specs": {
@@ -4345,15 +4334,15 @@ window.RADAR_DATA = {
    "price_myr": 1699,
    "status": "在售",
    "image": "img/phone/oppo-reno16-f-5g-eco-edition.png",
-   "price_note": "OPPO 官网现价 RM1,699（8+128GB，划线价 RM1,899）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
+   "price_note": "OPPO 官网现价 RM1,699（8+128GB，原价 RM1,799）",
    "variants": [
     {
      "label": "8+128GB",
      "price_myr": 1699,
-     "price_date": "2026-12-02",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 128,
-     "price_old": 1899
+     "price_old": 1799
     }
    ],
    "specs": {
@@ -4560,24 +4549,24 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy Z Fold8 Ultra",
    "launch_my": "2026-07",
-   "price_myr": 7599,
+   "price_myr": 7199,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-z-fold8-ultra.png",
-   "price_note": "Black Friday（11 月 30 日）后三星官网仍维持优惠价，新的截止日期未公布",
+   "price_note": "三星官网现价 RM7,199（12+256GB，原价 RM8,099） / RM7,999（12+512GB，原价 RM8,899） / RM9,999（16+1TB，原价 RM10,499）；未标明截止日期；16+1TB 今天未显示价格，为此前价格",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 7599,
+     "price_myr": 7199,
      "price_old": 8099,
-     "price_date": "2026-12-01",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 8399,
+     "price_myr": 7999,
      "price_old": 8899,
-     "price_date": "2026-12-01",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     },
@@ -4704,7 +4693,7 @@ window.RADAR_DATA = {
    "price_myr": 6999,
    "status": "在售",
    "image": "img/phone/honor-magic-v6.png",
-   "price_note": "官网限时特价（减 RM700）至 12 月 31 日，之后恢复 RM7,699（16+512GB）/ RM8,899（16+1TB）",
+   "price_note": "荣耀官网现价 RM6,999（16+512GB，原价 RM7,699，优惠至 1 月 31 日） / RM8,199（16+1TB，原价 RM8,899，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "16+512GB",
@@ -4713,7 +4702,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 7699,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "16+1TB",
@@ -4722,7 +4711,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 1024,
      "price_old": 8899,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -5409,7 +5398,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-06",
    "price_myr": 1099,
    "status": "在售",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,099（6+128GB） / RM1,299（6+256GB） / RM1,499（8+256GB），划线价 RM1,299 / RM1,499 / RM1,699",
+   "price_note": "vivo 官网现价 RM1,099（6+128GB，原价 RM1,299） / RM1,499（6+256GB） / RM1,499（8+256GB，原价 RM1,699）",
    "variants": [
     {
      "label": "6+128GB",
@@ -5418,17 +5407,14 @@ window.RADAR_DATA = {
      "launch_my": "2026-08",
      "price_date": "2026-12-20",
      "ram_gb": 6,
-     "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "storage_gb": 128
     },
     {
      "label": "6+256GB",
-     "price_myr": 1299,
-     "price_date": "2026-11-15",
+     "price_myr": 1499,
+     "price_date": "2027-01-01",
      "ram_gb": 6,
-     "storage_gb": 256,
-     "price_old": 1499,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "8+256GB",
@@ -5436,8 +5422,7 @@ window.RADAR_DATA = {
      "price_date": "2026-11-15",
      "ram_gb": 8,
      "storage_gb": 256,
-     "price_old": 1699,
-     "promo_until": "2026-12-31"
+     "price_old": 1699
     }
    ],
    "specs": {
@@ -5493,16 +5478,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Xiaomi 17T",
    "launch_my": "2026-06",
-   "price_myr": 2099,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/phone/xiaomi-17t.png",
-   "price_note": "mi.com 官网现价 RM2,099（12+256GB，划线价 RM2,399） / RM2,499（12+512GB）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM2,199（12+256GB，原价 RM2,399） / RM2,499（12+512GB）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2099,
+     "price_myr": 2199,
      "price_old": 2399,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -5747,7 +5732,7 @@ window.RADAR_DATA = {
    "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/iqoo-z11-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,899（8+256GB），划线价 RM1,999",
+   "price_note": "vivo 官网现价 RM1,899（8+256GB，原价 RM1,999，优惠至 1 月 31 日） / RM2,199（12+256GB）",
    "variants": [
     {
      "label": "8+256GB",
@@ -5756,7 +5741,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1999,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "12+256GB",
@@ -5829,7 +5814,7 @@ window.RADAR_DATA = {
    "price_myr": 1199,
    "status": "在售",
    "image": "img/phone/iqoo-z11x-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,199（8+128GB），划线价 RM1,499",
+   "price_note": "vivo 官网现价 RM1,199（8+128GB，原价 RM1,499，优惠至 1 月 31 日） / RM1,599（8+256GB）",
    "variants": [
     {
      "label": "8+128GB",
@@ -5838,7 +5823,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 128,
      "price_old": 1499,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "8+256GB",
@@ -5975,7 +5960,7 @@ window.RADAR_DATA = {
    "price_myr": 449,
    "status": "在售",
    "image": "img/phone/poco-c81-pro.png",
-   "price_note": "mi.com 官网现价 RM449（4+64GB，划线价 RM459） / RM679（4+128GB，划线价 RM699） / RM759（4+256GB，划线价 RM799）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM449（4+64GB，原价 RM459） / RM699（4+128GB） / RM799（4+256GB）",
    "variants": [
     {
      "label": "4+64GB",
@@ -5987,19 +5972,17 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+128GB",
-     "price_myr": 679,
-     "price_date": "2026-12-17",
+     "price_myr": 699,
+     "price_date": "2027-01-01",
      "ram_gb": 4,
-     "storage_gb": 128,
-     "price_old": 699
+     "storage_gb": 128
     },
     {
      "label": "4+256GB",
-     "price_myr": 759,
-     "price_date": "2026-12-17",
+     "price_myr": 799,
+     "price_date": "2027-01-01",
      "ram_gb": 4,
-     "storage_gb": 256,
-     "price_old": 799
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -6470,7 +6453,7 @@ window.RADAR_DATA = {
    "price_myr": 999,
    "status": "在售",
    "image": "img/phone/honor-500-smart-5g.png",
-   "price_note": "官网限时特价（减 RM300）至 12 月 31 日，之后恢复 RM1,299",
+   "price_note": "荣耀官网现价 RM999（8+256GB，原价 RM1,299，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "8+256GB",
@@ -6479,7 +6462,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1299,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -7309,7 +7292,7 @@ window.RADAR_DATA = {
    "price_myr": 1799,
    "status": "在售",
    "image": "img/phone/vivo-v70-fe-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM1,899（8+512GB），划线价 RM1,999",
+   "price_note": "vivo 官网现价 RM1,799（8+256GB） / RM1,999（8+512GB） / RM1,999（12+256GB）",
    "variants": [
     {
      "label": "8+256GB",
@@ -7320,12 +7303,10 @@ window.RADAR_DATA = {
     },
     {
      "label": "8+512GB",
-     "price_myr": 1899,
-     "price_old": 1999,
-     "price_date": "2026-04-13",
+     "price_myr": 1999,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 512,
-     "promo_until": "2026-12-31"
+     "storage_gb": 512
     },
     {
      "label": "12+256GB",
@@ -8065,32 +8046,32 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro",
    "launch_my": "2026-03",
-   "price_myr": 1799,
+   "price_myr": 1899,
    "status": "在售",
    "image": "img/phone/poco-x8-pro.png",
-   "price_note": "mi.com 官网现价 RM1,799（8+256GB，划线价 RM1,999） / RM2,059（8+512GB，划线价 RM2,299） / RM2,199（12+512GB，划线价 RM2,499）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM1,899（8+256GB，原价 RM1,999） / RM2,199（8+512GB，原价 RM2,299） / RM2,299（12+512GB，原价 RM2,499）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1799,
+     "price_myr": 1899,
      "price_old": 1999,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 2059,
+     "price_myr": 2199,
      "price_old": 2299,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 512
     },
     {
      "label": "12+512GB",
-     "price_myr": 2199,
+     "price_myr": 2299,
      "price_old": 2499,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -8157,24 +8138,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro Max",
    "launch_my": "2026-03",
-   "price_myr": 2399,
+   "price_myr": 2549,
    "status": "在售",
    "image": "img/phone/poco-x8-pro-max.png",
-   "price_note": "mi.com 官网现价 RM2,399（12+256GB，划线价 RM2,699） / RM2,599（12+512GB，划线价 RM2,999）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM2,549（12+256GB，原价 RM2,699） / RM2,799（12+512GB，原价 RM2,999）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2399,
+     "price_myr": 2549,
      "price_old": 2699,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
+     "price_myr": 2799,
      "price_old": 2999,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -8434,24 +8415,24 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy S26 Ultra",
    "launch_my": "2026-03",
-   "price_myr": 5299,
+   "price_myr": 4999,
    "status": "在售",
    "image": "img/phone/galaxy-s26-ultra.png",
-   "price_note": "官网仍为回扣价：页面写优惠至 11 月 15 日，但 11 月 16 日仍以回扣价销售，结束日期未公布",
+   "price_note": "三星官网现价 RM4,999（12+256GB，原价 RM5,999） / RM5,799（12+512GB，原价 RM6,799） / RM7,699（16+1TB，原价 RM8,399）；未标明截止日期；16+1TB 今天未显示价格，为此前价格",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5299,
+     "price_myr": 4999,
      "price_old": 5999,
-     "price_date": "2026-11-16",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 6099,
+     "price_myr": 5799,
      "price_old": 6799,
-     "price_date": "2026-11-16",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     },
@@ -8599,16 +8580,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy S26+",
    "launch_my": "2026-03",
-   "price_myr": 5099,
+   "price_myr": 5399,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-s26plus.png",
-   "price_note": "官网仍为回扣价：页面写优惠至 11 月 15 日，但 11 月 16 日仍以回扣价销售，结束日期未公布",
+   "price_note": "三星官网 12+256GB 恢复原价 RM5,399（此前优惠价 RM5,099）；12+512GB 今天未显示价格，为此前价格",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 5099,
-     "price_old": 5399,
-     "price_date": "2026-11-16",
+     "price_myr": 5399,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -8758,7 +8738,7 @@ window.RADAR_DATA = {
    "price_myr": 799,
    "status": "在售",
    "image": "img/phone/vivo-y21-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM799（6+128GB），划线价 RM899",
+   "price_note": "vivo 官网现价 RM799（6+128GB，原价 RM899） / RM999（4+128GB） / RM1,599（8+256GB） / RM1,199（4+256GB） / RM1,199（6+256GB）",
    "variants": [
     {
      "label": "6+128GB",
@@ -8766,8 +8746,7 @@ window.RADAR_DATA = {
      "price_old": 899,
      "price_date": "2026-10-19",
      "ram_gb": 6,
-     "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "storage_gb": 128
     },
     {
      "label": "4+128GB",
@@ -9497,7 +9476,7 @@ window.RADAR_DATA = {
    "price_myr": 6688,
    "status": "在售",
    "image": "img/phone/huawei-mate-x7.png",
-   "price_note": "华为官网限时价 16+512GB RM6,688（原价 RM8,688），至 12 月 31 日",
+   "price_note": "华为官网限时价 16+512GB RM6,688（原价 RM8,688），至 1 月 31 日",
    "variants": [
     {
      "label": "16+512GB",
@@ -9506,7 +9485,7 @@ window.RADAR_DATA = {
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 8688,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -9953,19 +9932,17 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "iQOO 15",
    "launch_my": "2025-12-09",
-   "price_myr": 3799,
+   "price_myr": 3999,
    "status": "在售",
    "image": "img/phone/iqoo-15.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,799（12+256GB），之后恢复 RM3,999；16+1TB 目前未在官网商店列出",
+   "price_note": "vivo 官网优惠已于 12 月 31 日结束，恢复 RM3,999（12+256GB）；16+1TB 目前未在官网商店列出",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3799,
-     "price_date": "2026-12-29",
+     "price_myr": 3999,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
-     "storage_gb": 256,
-     "price_old": 3999,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "16+1TB",
@@ -10218,24 +10195,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Pro",
    "launch_my": "2025-11",
-   "price_myr": 2399,
+   "price_myr": 2699,
    "status": "在售",
    "image": "img/phone/poco-f8-pro.png",
-   "price_note": "mi.com 官网现价 RM2,399（12+256GB，划线价 RM2,899） / RM2,599（12+512GB，划线价 RM3,099）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM2,699（12+256GB，原价 RM2,899） / RM2,799（12+512GB，原价 RM3,099）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2399,
+     "price_myr": 2699,
      "price_old": 2899,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2599,
+     "price_myr": 2799,
      "price_old": 3099,
-     "price_date": "2026-12-17",
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -10296,23 +10273,23 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Ultra",
    "launch_my": "2025-11",
-   "price_myr": 2999,
+   "price_myr": 3199,
    "status": "在售",
    "image": "img/phone/poco-f8-ultra.png",
-   "price_note": "mi.com 官网现价 RM2,999（12+256GB，划线价 RM3,299） / RM3,299（16+512GB，划线价 RM3,599）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM3,199（12+256GB，原价 RM3,299） / RM3,549（16+512GB，原价 RM3,599）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2999,
-     "price_date": "2026-12-17",
+     "price_myr": 3199,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3299
     },
     {
      "label": "16+512GB",
-     "price_myr": 3299,
-     "price_date": "2026-12-17",
+     "price_myr": 3549,
+     "price_date": "2027-01-01",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 3599
@@ -12758,26 +12735,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C71",
    "launch_my": null,
-   "price_myr": 629,
+   "price_myr": 659,
    "status": "在售",
    "image": "img/phone/poco-c71.png",
-   "price_note": "mi.com 官网现价 RM629（4+64GB，划线价 RM659） / RM679（4+128GB，划线价 RM699）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM659（4+64GB） / RM699（4+128GB）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 629,
-     "price_date": "2026-12-17",
+     "price_myr": 659,
+     "price_date": "2027-01-01",
      "ram_gb": 4,
-     "storage_gb": 64,
-     "price_old": 659
+     "storage_gb": 64
     },
     {
      "label": "4+128GB",
-     "price_myr": 679,
-     "price_date": "2026-12-17",
+     "price_myr": 699,
+     "price_date": "2027-01-01",
      "ram_gb": 4,
-     "storage_gb": 128,
-     "price_old": 699
+     "storage_gb": 128
     }
    ],
    "specs": {
@@ -14334,7 +14309,7 @@ window.RADAR_DATA = {
    "price_myr": 5999,
    "status": "在售",
    "image": "img/phone/vivo-x-fold5.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM5,999（16+512GB），划线价 RM6,999",
+   "price_note": "vivo 官网现价 RM5,999（16+512GB，原价 RM6,999）",
    "variants": [
     {
      "label": "16+512GB",
@@ -14342,8 +14317,7 @@ window.RADAR_DATA = {
      "price_old": 6999,
      "price_date": "2026-12-20",
      "ram_gb": 16,
-     "storage_gb": 512,
-     "promo_until": "2026-12-31"
+     "storage_gb": 512
     }
    ],
    "specs": {
@@ -14483,7 +14457,7 @@ window.RADAR_DATA = {
    "price_myr": 3165,
    "status": "在售",
    "image": "img/phone/vivo-x300.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,165（12+256GB），划线价 RM3,599",
+   "price_note": "vivo 官网现价 RM3,165（12+256GB，原价 RM3,599） / RM4,099（16+512GB）",
    "variants": [
     {
      "label": "12+256GB",
@@ -14491,8 +14465,7 @@ window.RADAR_DATA = {
      "price_old": 3599,
      "price_date": "2026-03-16",
      "ram_gb": 12,
-     "storage_gb": 256,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "16+512GB",
@@ -14562,7 +14535,7 @@ window.RADAR_DATA = {
    "price_myr": 3799,
    "status": "在售",
    "image": "img/phone/vivo-x300-pro.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM3,799（12+256GB），划线价 RM4,299",
+   "price_note": "vivo 官网现价 RM3,799（12+256GB，原价 RM4,299） / RM4,699（16+512GB） / RM5,199（16+1TB）",
    "variants": [
     {
      "label": "12+256GB",
@@ -14570,8 +14543,7 @@ window.RADAR_DATA = {
      "price_old": 4299,
      "price_date": "2026-09-14",
      "ram_gb": 12,
-     "storage_gb": 256,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     },
     {
      "label": "16+512GB",
@@ -15211,17 +15183,18 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Pad 20",
    "launch_my": "2026-09",
-   "price_myr": 1999,
+   "price_myr": 1799,
    "status": "在售",
-   "price_note": "",
+   "price_note": "荣耀官网现价 RM1,799（6+256GB，原价 RM1,999，优惠至 1 月 31 日） / RM2,299（8+256GB，原价 RM3,097）",
    "variants": [
     {
      "label": "6+256GB",
-     "price_myr": 1999,
-     "price_old": 2797,
-     "price_date": "2026-10-19",
+     "price_myr": 1799,
+     "price_old": 1999,
+     "price_date": "2027-01-01",
      "ram_gb": 6,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "promo_until": "2027-01-31"
     },
     {
      "label": "8+256GB",
@@ -15420,7 +15393,7 @@ window.RADAR_DATA = {
    "price_myr": 2999,
    "status": "在售",
    "image": "img/tablet/matepad-air-2026.png",
-   "price_note": "华为官网限时价 8+256GB RM2,999（原价 RM3,999），至 12 月 31 日",
+   "price_note": "华为官网限时价 8+256GB RM2,999（原价 RM3,999），至 1 月 31 日",
    "variants": [
     {
      "label": "8+256GB",
@@ -15429,7 +15402,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 3999,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -15568,7 +15541,7 @@ window.RADAR_DATA = {
    "price_myr": 5499,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-pro-max.png",
-   "price_note": "华为官网限时价 12+512GB RM5,499（原价 RM5,999），至 12 月 31 日；12 月 30 日前为 RM4,999",
+   "price_note": "华为官网限时价 12+512GB RM5,499（原价 RM5,999），至 1 月 31 日；12 月 30 日前为 RM4,999",
    "variants": [
     {
      "label": "12+512GB",
@@ -15577,7 +15550,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 5999,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -15804,19 +15777,17 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "MatePad 11.5 S 2026",
    "launch_my": "2026-04",
-   "price_myr": 1599,
+   "price_myr": 2199,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-s-2026.png",
-   "price_note": "华为官网商店 12 月 23 日显示「已无法购买」；此前限时价 RM1,599（原价 RM2,199）",
+   "price_note": "华为官网商店 12 月 23 日起显示「已无法购买」；原价 RM2,199，此前限时价 RM1,599 已于 12 月 31 日结束",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 1599,
-     "price_date": "2026-12-12",
+     "price_myr": 2199,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
-     "storage_gb": 256,
-     "price_old": 2199,
-     "promo_until": "2026-12-31"
+     "storage_gb": 256
     }
    ],
    "specs": {
@@ -16263,18 +16234,17 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad 8",
    "launch_my": "2026-03",
-   "price_myr": 1699,
+   "price_myr": 1799,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-8.png",
-   "price_note": "mi.com 官网现价 RM1,699（8+128GB，划线价 RM1,799） / RM2,099（8+256GB）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM1,799（8+128GB） / RM2,099（8+256GB）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1699,
-     "price_date": "2026-12-17",
+     "price_myr": 1799,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 128,
-     "price_old": 1799
+     "storage_gb": 128
     },
     {
      "label": "8+256GB",
@@ -16655,7 +16625,7 @@ window.RADAR_DATA = {
    "price_myr": 1899,
    "status": "在售",
    "image": "img/tablet/honor-pad-10.png",
-   "price_note": "官网限时特价（减 RM100）至 12 月 31 日，之后恢复 RM1,999（Wi-Fi）/ RM2,199（5G）",
+   "price_note": "荣耀官网现价 RM1,899（8+256GB · Wi-Fi，原价 RM1,999，优惠至 1 月 31 日） / RM2,099（8+256GB · 5G，原价 RM2,199，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "8+256GB · Wi-Fi",
@@ -16664,7 +16634,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1999,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "8+256GB · 5G",
@@ -16676,7 +16646,7 @@ window.RADAR_DATA = {
       "cellular": true
      },
      "price_old": 2199,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -16786,7 +16756,7 @@ window.RADAR_DATA = {
    "price_myr": 1199,
    "status": "在售",
    "image": "img/tablet/honor-pad-x9a.png",
-   "price_note": "LTE 版官网限时特价（减 RM500）至 12 月 31 日，之后恢复 RM1,699；Wi-Fi 版 RM1,499",
+   "price_note": "荣耀官网现价 RM1,499（8+128GB） / RM1,199（8+256GB · LTE，原价 RM1,699，优惠至 1 月 31 日）",
    "variants": [
     {
      "label": "8+128GB",
@@ -16806,7 +16776,7 @@ window.RADAR_DATA = {
       "cellular": true
      },
      "price_old": 1699,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -16857,7 +16827,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025.png",
-   "price_note": "华为官网限时价 8+128GB RM1,299（原价 RM1,599），至 12 月 31 日",
+   "price_note": "华为官网限时价 8+128GB RM1,299（原价 RM1,599），至 1 月 31 日",
    "variants": [
     {
      "label": "8+128GB",
@@ -16866,7 +16836,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 128,
      "price_old": 1599,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -16919,7 +16889,7 @@ window.RADAR_DATA = {
    "price_myr": 1599,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-11-5-2025-papermatte-edition.png",
-   "price_note": "华为官网限时价 8+256GB RM1,599（原价 RM1,899），至 12 月 31 日",
+   "price_note": "华为官网限时价 8+256GB RM1,599（原价 RM1,899），至 1 月 31 日",
    "variants": [
     {
      "label": "8+256GB",
@@ -16928,7 +16898,7 @@ window.RADAR_DATA = {
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 1899,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -16981,7 +16951,7 @@ window.RADAR_DATA = {
    "price_myr": 2199,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-12-x-papermatte-edition.png",
-   "price_note": "华为官网限时价 12+256GB RM2,199（原价 RM2,499），至 12 月 31 日",
+   "price_note": "华为官网限时价 12+256GB RM2,199（原价 RM2,499），至 1 月 31 日",
    "variants": [
     {
      "label": "12+256GB",
@@ -16990,7 +16960,7 @@ window.RADAR_DATA = {
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 2499,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -17036,7 +17006,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/tablet/huawei-matepad-se-11.png",
-   "price_note": "华为官网限时价：4+128GB RM899（原价 RM1,099）至 12 月 31 日；8+128GB 今天未在官网列出（此前 RM1,199，原价 RM1,299）",
+   "price_note": "华为官网限时价：4+128GB RM899（原价 RM1,099）至 1 月 31 日；8+128GB 目前未在官网列出（原价 RM1,299，此前优惠价 RM1,199 已结束）",
    "variants": [
     {
      "label": "4+128GB · Wi-Fi",
@@ -17045,16 +17015,14 @@ window.RADAR_DATA = {
      "price_date": "2026-12-31",
      "ram_gb": 4,
      "storage_gb": 128,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     },
     {
      "label": "8+128GB · Wi-Fi",
-     "price_myr": 1199,
-     "price_date": "2026-11-30",
+     "price_myr": 1299,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
-     "storage_gb": 128,
-     "price_old": 1299,
-     "promo_until": "2026-12-31"
+     "storage_gb": 128
     }
    ],
    "specs": {
@@ -17096,11 +17064,11 @@ window.RADAR_DATA = {
    "category": "tablet",
    "brand": "Huawei",
    "model": "MatePad Pro 12 (2026)",
-   "launch_my": null,
+   "launch_my": "2027-01-01",
    "price_myr": 5499,
-   "status": "即将上市",
+   "status": "在售",
    "image": "img/tablet/huawei-matepad-pro-12.png",
-   "price_note": "华为大马官网已上架产品页；商店系统已录入 12+512GB 柔光版（含键盘）RM5,499，但购买页尚未开放，开卖日期未公布，正式售价可能调整",
+   "price_note": "1 月 1 日起在华为官网开卖：12+512GB 柔光版（附键盘）RM5,499；12+256GB 未在大马官网列出",
    "variants": [
     {
      "label": "12+256GB",
@@ -17157,6 +17125,7 @@ window.RADAR_DATA = {
     "触控笔 AI 键唤起 Celia"
    ],
    "sources": [
+    "https://consumer.huawei.com/my/offer/tablets/matepad-pro-12-buy/",
     "https://consumer.huawei.com/my/tablets/matepad-pro-12/specs/",
     "https://consumer.huawei.com/my/tablets/matepad-pro-12/",
     "https://www.notebookcheck.net/Ultra-thin-tablet-with-a-brilliant-OLED-Huawei-MatePad-Pro-12-2026-review.1468363.0.html"
@@ -19207,23 +19176,23 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad 7 Pro",
    "launch_my": null,
-   "price_myr": 2199,
+   "price_myr": 2299,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-7-pro.png",
-   "price_note": "mi.com 官网现价 RM2,199（8+256GB，划线价 RM2,499） / RM2,499（12+512GB，划线价 RM2,699）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM2,299（8+256GB，原价 RM2,499） / RM2,599（12+512GB，原价 RM2,699）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 2199,
-     "price_date": "2026-12-17",
+     "price_myr": 2299,
+     "price_date": "2027-01-01",
      "ram_gb": 8,
      "storage_gb": 256,
      "price_old": 2499
     },
     {
      "label": "12+512GB",
-     "price_myr": 2499,
-     "price_date": "2026-12-17",
+     "price_myr": 2599,
+     "price_date": "2027-01-01",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 2699
@@ -19381,10 +19350,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Earbuds 5e",
    "launch_my": "2026-10-30",
-   "price_myr": 119,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/honor-earbuds-5e.png",
-   "price_note": "官网限时特价（减 RM30）至 12 月 31 日，之后恢复 RM149",
+   "price_note": "荣耀官网优惠已于 12 月 31 日结束，恢复原价 RM149",
    "specs": {
     "driver": "12mm 动圈单元",
     "codecs": "Hi-Res Lossless Certification, 24bit, 110dB, LHDC 5.0",
@@ -19413,9 +19382,7 @@ window.RADAR_DATA = {
     "https://www.honor.com/my/audio/honor-earbuds-5e/buy/",
     "https://pokde.net/?p=265066"
    ],
-   "price_date": "2026-12-02",
-   "price_old": 149,
-   "promo_until": "2026-12-31"
+   "price_date": "2027-01-01"
   },
   {
    "id": "honor-earbuds-x10-play",
@@ -19423,10 +19390,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Earbuds X10 Play",
    "launch_my": "2026-10-30",
-   "price_myr": 49,
+   "price_myr": 59,
    "status": "在售",
    "image": "img/earbuds/honor-earbuds-x10-play.png",
-   "price_note": "官网限时特价（减 RM10）至 12 月 31 日，之后恢复 RM59",
+   "price_note": "荣耀官网优惠已于 12 月 31 日结束，恢复原价 RM59",
    "specs": {
     "driver": "13mm 强劲单元, 20 Hz - 20 kHz",
     "codecs": "AAC, SBC, HONOR Lab EQ Preset Optimization Configuration",
@@ -19455,9 +19422,7 @@ window.RADAR_DATA = {
     "https://www.honor.com/my/audio/honor-earbuds-x10-play/buy/",
     "https://www.lowyat.net/2026/408832/honor-pad-x7b-affordable-earbuds/"
    ],
-   "price_date": "2026-12-02",
-   "price_old": 59,
-   "promo_until": "2026-12-31"
+   "price_date": "2027-01-01"
   },
   {
    "id": "vivo-buds-clip",
@@ -19587,7 +19552,7 @@ window.RADAR_DATA = {
    "price_myr": 189,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-5-max.png",
-   "price_note": "华为官网限时价 RM189（原价 RM249），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM189（原价 RM249），至 1 月 31 日",
    "specs": {
     "driver": "10mm 动圈单元, 20 Hz - 20 kHz",
     "codecs": "LDAC, AAC, SBC, mSBC, Certified Hi-Res Audio Wireless",
@@ -19617,7 +19582,7 @@ window.RADAR_DATA = {
    ],
    "price_old": 249,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "nothing-headphone-1-pro",
@@ -19669,7 +19634,7 @@ window.RADAR_DATA = {
    "launch_my": "2026-09",
    "price_myr": 399,
    "status": "在售",
-   "price_note": "华为官网限时价 RM399（原价 RM499），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM399（原价 RM499），至 1 月 31 日",
    "specs": {
     "driver": "11 mm 多孔均衡动圈单元, 20–40000 Hz",
     "codecs": "Authentic sound, LDAC, HWA Audio Wireless, Hi-Res",
@@ -19692,7 +19657,7 @@ window.RADAR_DATA = {
    "image": "img/earbuds/huawei-freebuds-neo.png",
    "price_date": "2026-12-25",
    "price_old": 499,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "nothing-ear-3a",
@@ -19741,10 +19706,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Buds3s",
    "launch_my": "2026-09",
-   "price_myr": 129,
+   "price_myr": 149,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-buds3s.png",
-   "price_note": "OPPO 官网现价 RM129（划线价 RM249），未标明截止日期",
+   "price_note": "OPPO 官网现价 RM149（原价 RM249）",
    "specs": {
     "driver": "12.4mm 动圈单元, 114 dB@1kHz, 20 Hz~20 KHz",
     "codecs": "AAC, SBC, OPPO Alive Audio",
@@ -19770,7 +19735,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_date": "2026-12-24",
+   "price_date": "2027-01-01",
    "price_old": 249
   },
   {
@@ -20109,10 +20074,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Earbuds X10 Lite",
    "launch_my": "2026-06",
-   "price_myr": 79,
+   "price_myr": 99,
    "status": "在售",
    "image": "img/earbuds/honor-earbuds-x10-lite.png",
-   "price_note": "官网限时特价（减 RM20）至 12 月 31 日，之后恢复 RM99",
+   "price_note": "荣耀官网优惠已于 12 月 31 日结束，恢复原价 RM99",
    "specs": {
     "driver": "12.4mm 动圈单元",
     "codecs": "Dynamic Bass",
@@ -20136,9 +20101,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 99,
-   "promo_until": "2026-12-31",
-   "price_date": "2026-12-02"
+   "price_date": "2027-01-01"
   },
   {
    "id": "redmi-buds-8",
@@ -20330,10 +20293,10 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Enco Clip2 Open Earbuds",
    "launch_my": "2026-04",
-   "price_myr": 599,
+   "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/oppo-enco-clip2-open-earbuds.png",
-   "price_note": "OPPO 官网现价 RM599（划线价 RM799）；12.12 Mega Sale 原定 12 月 15 日结束，官网目前仍显示此价，未标明新截止日期",
+   "price_note": "OPPO 官网现价 RM699（原价 RM799）",
    "specs": {
     "driver": "11mm + 9mm, 20~40kHz",
     "codecs": "LHDC 5.0/AAC/SBC, Sound Tuning by Dynaudio, Hi-Res Audio",
@@ -20359,7 +20322,7 @@ window.RADAR_DATA = {
    "sources": [
     "https://www.oppo.com/my/product/oppo-enco-clip2-open-earbuds.P.P1100809"
    ],
-   "price_date": "2026-12-02",
+   "price_date": "2027-01-01",
    "price_old": 799
   },
   {
@@ -20641,7 +20604,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/earbuds/huawei-freeclip-2.png",
-   "price_note": "华为官网限时价 RM699（原价 RM749），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM699（原价 RM749），至 1 月 31 日",
    "specs": {
     "driver": "10.8 mm 强劲双振膜单元, 20 Hz to 20 kHz",
     "battery_buds_h": 9,
@@ -20669,7 +20632,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 749,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "redmi-buds-8-lite",
@@ -21043,7 +21006,7 @@ window.RADAR_DATA = {
    "price_myr": 299,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-7i.png",
-   "price_note": "华为官网限时价 RM299（原价 RM329），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM299（原价 RM329），至 1 月 31 日",
    "specs": {
     "driver": "11 mm 四磁动圈单元, 20 Hz to 40 kHz",
     "codecs": "Hi-Res",
@@ -21073,7 +21036,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 329,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-freebuds-se-4-anc",
@@ -21084,7 +21047,7 @@ window.RADAR_DATA = {
    "price_myr": 109,
    "status": "在售",
    "image": "img/earbuds/huawei-freebuds-se-4-anc.png",
-   "price_note": "华为官网限时价 RM109（原价 RM249），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM109（原价 RM249），至 1 月 31 日",
    "specs": {
     "driver": "10mm, 20-20KHz",
     "codecs": "AAC, SBC, mSBC",
@@ -21101,7 +21064,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 249,
    "price_date": "2026-12-15",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-freeclip",
@@ -21109,9 +21072,9 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "FreeClip",
    "launch_my": null,
-   "price_myr": 459,
+   "price_myr": 899,
    "status": "在售",
-   "price_note": "华为官网优惠价 RM459，原价 RM899，至 12 月 31 日",
+   "price_note": "华为官网优惠价 RM459 已于 12 月 31 日到期，恢复原价 RM899；目前官网购买页读不到价格",
    "specs": {
     "weight_total_g": 55.7,
     "driver": "10.8mm",
@@ -21127,9 +21090,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "image": "img/earbuds/huawei-freeclip.png",
-   "price_old": 899,
-   "price_date": "2026-12-01",
-   "promo_until": "2026-12-31"
+   "price_date": "2027-01-01"
   },
   {
    "id": "infinix-ai-buds",
@@ -21302,10 +21263,10 @@ window.RADAR_DATA = {
    "brand": "iQOO",
    "model": "Buds Air",
    "launch_my": null,
-   "price_myr": 79,
+   "price_myr": 99,
    "status": "在售",
    "image": "img/earbuds/iqoo-buds-air.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM79，划线价 RM129",
+   "price_note": "vivo 官网现价 RM99（原价 RM129，优惠至 1 月 5 日）",
    "specs": {
     "driver": "12mm, 20 Hz-20000 Hz",
     "codecs": "AAC/SBC",
@@ -21330,8 +21291,8 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 129,
-   "price_date": "2026-12-19",
-   "promo_until": "2026-12-31"
+   "price_date": "2027-01-01",
+   "promo_until": "2027-01-05"
   },
   {
    "id": "iqoo-buds-pro",
@@ -21341,7 +21302,7 @@ window.RADAR_DATA = {
    "launch_my": null,
    "price_myr": 149,
    "status": "在售",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM149，划线价 RM199",
+   "price_note": "vivo 官网现价 RM149（原价 RM199，优惠至 1 月 5 日）",
    "specs": {
     "driver": "10mm, 20 Hz-20000 Hz",
     "codecs": "AAC, SBC, DeepX 4.0 stereo sound",
@@ -21366,7 +21327,7 @@ window.RADAR_DATA = {
    "image": "img/earbuds/iqoo-buds-pro.png",
    "price_old": 199,
    "price_date": "2026-11-21",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-05"
   },
   {
    "id": "nothing-cmf-buds-2",
@@ -23462,10 +23423,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Watch X5 Play",
    "launch_my": "2026-09",
-   "price_myr": 129,
+   "price_myr": 159,
    "status": "在售",
    "image": "img/watch/honor-watch-x5-play.png",
-   "price_note": "官网限时特价（减 RM30）至 12 月 31 日，之后恢复 RM159",
+   "price_note": "荣耀官网优惠已于 12 月 31 日结束，恢复原价 RM159",
    "specs": {
     "display_size_in": 2.01,
     "display_type": "320 x 385, 251 PPI, TFT",
@@ -23491,9 +23452,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 159,
-   "promo_until": "2026-12-31",
-   "price_date": "2026-12-02"
+   "price_date": "2027-01-01"
   },
   {
    "id": "huawei-watch-gt-7",
@@ -23504,7 +23463,7 @@ window.RADAR_DATA = {
    "price_myr": 999,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7.png",
-   "price_note": "华为官网限时价 RM999（原价 RM1,199），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM999（原价 RM1,199），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317, PPI 352",
@@ -23537,7 +23496,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 1199,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-gt-7-pro",
@@ -23548,7 +23507,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-7-pro.png",
-   "price_note": "华为官网限时价 RM1,299（原价 RM1,499），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM1,299（原价 RM1,499），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.47,
     "display_type": "AMOLED, 466 × 466, PPI 317",
@@ -23581,7 +23540,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 1499,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "redmi-watch-6-active",
@@ -23995,7 +23954,7 @@ window.RADAR_DATA = {
    "price_myr": 1299,
    "status": "在售",
    "image": "img/watch/huawei-watch-kids-x1-pro.png",
-   "price_note": "华为官网限时价 RM1,299（原价 RM1,599），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM1,299（原价 RM1,599），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED",
@@ -24026,7 +23985,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 1599,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "vivo-watch-gt-2",
@@ -24184,7 +24143,7 @@ window.RADAR_DATA = {
    "price_myr": 599,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5.png",
-   "price_note": "华为官网限时价至 12 月 31 日：绿色氟橡胶表带版 RM599，其他颜色 RM649（原价 RM799）",
+   "price_note": "华为官网限时价至 1 月 31 日：绿色氟橡胶表带版 RM599，其他颜色 RM649（原价 RM799）",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "480 × 408, AMOLED, PPI 347",
@@ -24214,7 +24173,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 799,
    "price_date": "2026-12-31",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-fit-5-pro",
@@ -24225,7 +24184,7 @@ window.RADAR_DATA = {
    "price_myr": 899,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-5-pro.png",
-   "price_note": "华为官网限时价 RM899（原价 RM1,099），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM899（原价 RM1,099），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.92,
     "display_type": "AMOLED, 480 × 408, PPI 328",
@@ -24258,7 +24217,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 1099,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-ultimate-design-spring-edition",
@@ -24350,7 +24309,7 @@ window.RADAR_DATA = {
    "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-runner-2.png",
-   "price_note": "华为官网限时价 43mm RM1,099（原价 RM1,499），至 12 月 31 日",
+   "price_note": "华为官网限时价 43mm RM1,099（原价 RM1,499），至 1 月 31 日",
    "variants": [
     {
      "label": "43mm",
@@ -24360,7 +24319,7 @@ window.RADAR_DATA = {
       "case_mm": 43
      },
      "price_old": 1499,
-     "promo_until": "2026-12-31"
+     "promo_until": "2027-01-31"
     }
    ],
    "specs": {
@@ -24886,7 +24845,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/honor-watch-5.png",
-   "price_note": "官网限时特价（减 RM100）至 12 月 31 日，之后恢复 RM599",
+   "price_note": "荣耀官网限时特价 RM499（原价 RM599），至 1 月 31 日；另有款式 RM649",
    "specs": {
     "display_size_in": 1.85,
     "display_type": "AMOLED, 450 x 390, 322PPI",
@@ -24920,7 +24879,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-02",
    "price_old": 599,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "honor-watch-fit",
@@ -24928,10 +24887,10 @@ window.RADAR_DATA = {
    "brand": "Honor",
    "model": "Watch Fit",
    "launch_my": null,
-   "price_myr": 319,
+   "price_myr": 399,
    "status": "在售",
    "image": "img/watch/honor-watch-fit.png",
-   "price_note": "官网限时特价（减 RM80）至 12 月 31 日，之后恢复 RM399（硅胶表带）；皮革表带版 RM369",
+   "price_note": "荣耀官网优惠已于 12 月 31 日结束，恢复 RM399（硅胶表带）；另有款式 RM449",
    "specs": {
     "display_size_in": 1.32,
     "display_type": "466 x 466, 352 PPI, AMOLED",
@@ -24956,9 +24915,7 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [],
-   "price_old": 399,
-   "promo_until": "2026-12-31",
-   "price_date": "2026-12-02"
+   "price_date": "2027-01-01"
   },
   {
    "id": "huawei-watch-d2",
@@ -24969,7 +24926,7 @@ window.RADAR_DATA = {
    "price_myr": 1499,
    "status": "在售",
    "image": "img/watch/huawei-watch-d2.png",
-   "price_note": "华为官网限时价 RM1,499（原价 RM1,999），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM1,499（原价 RM1,999），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -24996,7 +24953,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_date": "2026-12-25",
    "price_old": 1999,
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-fit-4",
@@ -25007,7 +24964,7 @@ window.RADAR_DATA = {
    "price_myr": 449,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4.png",
-   "price_note": "华为官网限时价 RM449（原价 RM599，非 NFC 版），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM449（原价 RM599，非 NFC 版），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -25035,7 +24992,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 599,
    "price_date": "2026-12-31",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-fit-4-nfc",
@@ -25046,7 +25003,7 @@ window.RADAR_DATA = {
    "price_myr": 499,
    "status": "在售",
    "image": "img/watch/huawei-watch-fit-4-nfc.png",
-   "price_note": "华为官网限时价 RM499（原价 RM599，NFC 版），至 12 月 31 日",
+   "price_note": "华为官网限时价 RM499（原价 RM599，NFC 版），至 1 月 31 日",
    "specs": {
     "display_size_in": 1.82,
     "display_type": "AMOLED, 480 × 408, PPI 347",
@@ -25073,7 +25030,7 @@ window.RADAR_DATA = {
    "sources": [],
    "price_old": 599,
    "price_date": "2026-12-31",
-   "promo_until": "2026-12-31"
+   "promo_until": "2027-01-31"
   },
   {
    "id": "huawei-watch-fit-4-pro",
@@ -25116,33 +25073,29 @@ window.RADAR_DATA = {
    "brand": "Huawei",
    "model": "WATCH GT 6",
    "launch_my": null,
-   "price_myr": 549,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/watch/huawei-watch-gt-6.png",
-   "price_note": "华为官网限时价至 12 月 31 日：目前只列出 41mm 棕色复合皮表带版 RM599（原价 RM1,099）；41mm 黑色氟橡胶表带版（RM499）与 46mm（RM549）已不在官网商店列出",
+   "price_note": "华为官网优惠已于 12 月 31 日结束，41mm 棕色复合皮表带版恢复原价 RM1,099；46mm 目前未在官网商店列出",
    "variants": [
     {
      "label": "41mm",
-     "price_myr": 599,
-     "price_date": "2026-12-19",
+     "price_myr": 1099,
+     "price_date": "2027-01-01",
      "specs": {
       "case_mm": 41
-     },
-     "price_old": 1099,
-     "promo_until": "2026-12-31"
+     }
     },
     {
      "label": "46mm",
-     "price_myr": 549,
-     "price_date": "2026-12-12",
+     "price_myr": 1099,
+     "price_date": "2027-01-01",
      "specs": {
       "case_mm": 46,
       "display_size_in": 1.47,
       "display_type": "AMOLED, 466 × 466, PPI 317",
       "battery_days": 21
-     },
-     "price_old": 1099,
-     "promo_until": "2026-12-31"
+     }
     }
    ],
    "specs": {
@@ -25419,31 +25372,28 @@ window.RADAR_DATA = {
    "brand": "OPPO",
    "model": "Watch S",
    "launch_my": null,
-   "price_myr": 499,
+   "price_myr": 699,
    "status": "在售",
    "image": "img/watch/oppo-watch-s.png",
-   "price_note": "OPPO 官网现价 RM499（幻影黑、空气银）/ RM599（银光色），划线价均为 RM699，未标明截止日期",
+   "price_note": "OPPO 官网现价 RM699（银光色） / RM699（幻影黑） / RM699（空气银）",
    "variants": [
     {
      "label": "银光色",
      "label_en": "Silver Gleam",
-     "price_myr": 599,
-     "price_date": "2026-12-24",
-     "price_old": 699
+     "price_myr": 699,
+     "price_date": "2027-01-01"
     },
     {
      "label": "幻影黑",
      "label_en": "Phantom Black",
-     "price_myr": 499,
-     "price_date": "2026-12-24",
-     "price_old": 699
+     "price_myr": 699,
+     "price_date": "2027-01-01"
     },
     {
      "label": "空气银",
      "label_en": "Air Silver",
-     "price_myr": 499,
-     "price_date": "2026-12-24",
-     "price_old": 699
+     "price_myr": 699,
+     "price_date": "2027-01-01"
     }
    ],
    "specs": {
@@ -26033,7 +25983,7 @@ window.RADAR_DATA = {
    "price_myr": 699,
    "status": "在售",
    "image": "img/watch/vivo-watch-3.png",
-   "price_note": "vivo 官网 E-Store 限时价 RM699（划线价 RM899）至 12 月 31 日；另有 RM799（划线价 RM999）款式；目前显示缺货",
+   "price_note": "vivo 官网现价 RM699（原价 RM899，优惠至 1 月 31 日）；另有 RM799（原价 RM999）款式；目前显示缺货",
    "specs": {
     "display_size_in": 1.43,
     "display_type": "AMOLED",
@@ -26063,7 +26013,7 @@ window.RADAR_DATA = {
    "ai_features": [],
    "sources": [],
    "price_old": 899,
-   "promo_until": "2026-12-31",
+   "promo_until": "2027-01-31",
    "price_date": "2026-12-16"
   },
   {
@@ -26870,7 +26820,7 @@ window.RADAR_DATA = {
    "price_myr": 2499,
    "status": "在售",
    "image": "img/phone/vivo-v80-5g.png",
-   "price_note": "vivo 官网优惠价至 12 月 31 日：RM2,499（8+128GB） / RM2,799（8+256GB） / RM3,399（8+512GB），划线价 RM2,599 / RM2,899 / RM3,499",
+   "price_note": "vivo 官网现价 RM2,499（8+128GB，原价 RM2,599） / RM2,799（8+256GB，原价 RM2,899） / RM3,399（8+512GB，原价 RM3,499）",
    "specs": {
     "refresh_hz": 144,
     "tele_mp": 50,
@@ -26930,8 +26880,7 @@ window.RADAR_DATA = {
      "storage_gb": 128,
      "price_myr": 2499,
      "price_old": 2599,
-     "price_date": "2026-11-28",
-     "promo_until": "2026-12-31"
+     "price_date": "2026-11-28"
     },
     {
      "label": "8+256GB",
@@ -26939,8 +26888,7 @@ window.RADAR_DATA = {
      "storage_gb": 256,
      "price_myr": 2799,
      "price_old": 2899,
-     "price_date": "2026-11-28",
-     "promo_until": "2026-12-31"
+     "price_date": "2026-11-28"
     },
     {
      "label": "8+512GB",
@@ -26948,8 +26896,7 @@ window.RADAR_DATA = {
      "storage_gb": 512,
      "price_myr": 3399,
      "price_old": 3499,
-     "price_date": "2026-11-28",
-     "promo_until": "2026-12-31"
+     "price_date": "2026-11-28"
     }
    ]
   },
@@ -28489,6 +28436,140 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2027-01-01-huawei-matepad-pro-12-on-sale-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2027-01-01",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/tablets/matepad-pro-12-buy/",
+   "title": "华为 MatePad Pro 12 在大马官网开卖：12+512GB 附键盘 RM5,499",
+   "summary": "官网只列出 12+512GB 柔光版，可直接加入购物车。机身厚 4.7mm、重 454g，电池 10,400mAh；未见官方发布消息。",
+   "device_ids": [
+    "huawei-matepad-pro-12"
+   ]
+  },
+  {
+   "id": "2027-01-01-samsung-s26-ultra-fold8-cut-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2027-01-01",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-s26-ultra/buy/",
+   "title": "三星大马官网新年再降价：Galaxy S26 Ultra RM4,999 起，Z Fold8 RM6,399 起",
+   "summary": "S26 Ultra 比昨天再便宜 RM300，Z Fold8 与 Z Fold8 Ultra（RM7,199 起）再便宜 RM400，S26 FE 256GB 降至 RM2,999。S26+ 256GB 则恢复 RM5,399。官网未标明截止日期。",
+   "device_ids": [
+    "galaxy-s26-ultra",
+    "galaxy-z-fold8",
+    "samsung-galaxy-z-fold8-ultra",
+    "samsung-galaxy-s26-fe",
+    "samsung-galaxy-s26plus"
+   ]
+  },
+  {
+   "id": "2027-01-01-huawei-offers-extended-31-jan-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2027-01-01",
+   "source": "HUAWEI Malaysia",
+   "url": "https://consumer.huawei.com/my/offer/phones/",
+   "title": "华为大马官网年底优惠延长到 1 月 31 日，Mate X7 仍售 RM6,688",
+   "summary": "Pura 90s Pro（RM2,999 起）、nova 16s（RM1,999）、Watch GT 7（RM999）和 FreeClip 2（RM699）等价格不变。Watch GT 6 41mm 的优惠已结束，恢复 RM1,099。",
+   "device_ids": [
+    "huawei-mate-x7",
+    "huawei-pura-90s-pro",
+    "huawei-pura-90s-pro-max",
+    "huawei-nova-16s",
+    "huawei-nova-16s-pro",
+    "huawei-watch-gt-7",
+    "huawei-freeclip-2",
+    "huawei-watch-gt-6"
+   ]
+  },
+  {
+   "id": "2027-01-01-poco-xiaomi-prices-up-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2027-01-01",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/poco/",
+   "title": "小米大马官网年底优惠缩水：POCO F9 Pro 回升到 RM2,899，F8 Pro 回升到 RM2,699",
+   "summary": "多款 POCO 手机比昨天贵 RM20 至 RM300，但大多仍低于原价。Xiaomi 17T 256GB 回升到 RM2,199，Xiaomi Pad 8 128GB 恢复原价 RM1,799。",
+   "device_ids": [
+    "poco-f9-pro",
+    "poco-f8-pro",
+    "poco-f9-ultra",
+    "poco-f8-ultra",
+    "poco-x8-pro-max",
+    "poco-x8-pro",
+    "poco-x8",
+    "poco-x8s",
+    "poco-c95-pro",
+    "xiaomi-17t",
+    "xiaomi-pad-8",
+    "xiaomi-pad-7-pro"
+   ]
+  },
+  {
+   "id": "2027-01-01-oppo-1212-prices-end-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2027-01-01",
+   "source": "OPPO Malaysia",
+   "url": "https://www.oppo.com/my/smartphones/",
+   "title": "OPPO 大马官网 12.12 价格结束：A7 Pro 恢复 RM1,699 起，Watch S 恢复 RM699",
+   "summary": "A7 Pro Max 恢复 RM2,499，Enco Clip2 由 RM599 升到 RM699。Reno16 与 Reno16 F 售价不变，但多个版本的划线原价调低了 RM100 至 RM400。",
+   "device_ids": [
+    "oppo-a7-pro-5g",
+    "oppo-a7-pro-max-5g",
+    "oppo-watch-s",
+    "oppo-enco-clip2-open-earbuds",
+    "oppo-enco-buds3s",
+    "oppo-reno16-5g",
+    "oppo-reno16-f-5g",
+    "oppo-reno16-f-5g-eco-edition"
+   ]
+  },
+  {
+   "id": "2027-01-01-honor-pad-20-rm1799-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "优惠",
+   "date": "2027-01-01",
+   "source": "HONOR Malaysia",
+   "url": "https://www.honor.com/my/tablets/honor-pad-20/buy/",
+   "title": "荣耀 Pad 20 Wi-Fi 版降至 RM1,799，Magic V6 优惠延长到 1 月 31 日",
+   "summary": "Pad 20 Wi-Fi 版减 RM200，到 1 月 31 日。Magic V6（RM6,999 起）、Pad 10 与 Watch 5 的优惠同样延长；Earbuds 5e、X10 Lite 和 Watch X5 Play 已恢复原价。",
+   "device_ids": [
+    "honor-pad-20",
+    "honor-magic-v6",
+    "honor-pad-10",
+    "honor-watch-5",
+    "honor-earbuds-5e",
+    "honor-earbuds-x10-lite",
+    "honor-watch-x5-play"
+   ]
+  },
+  {
+   "id": "2027-01-01-honor-wide-foldable-mwc-2027",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2027-01-01",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+   "title": "荣耀确认首款阔折叠手机将在 MWC 2027 亮相，预计命名 Magic V7",
+   "summary": "荣耀 CEO 李健在微博预告，新机继续与 ARRI 合作。型号名称和上市日期尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "honor-magic-v6"
+   ]
+  },
+  {
    "id": "2026-12-31-huawei-matepad-pro-12-listed-my",
    "region": "MY",
    "category": "tablet",
@@ -28551,6 +28632,37 @@ window.RADAR_DATA = {
    "related_ids": [
     "honor-magic-v6",
     "honor-600"
+   ]
+  },
+  {
+   "id": "2026-12-31-huawei-nova-17-super-edition-teaser",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "上市",
+   "date": "2026-12-31",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/31/huawei-nova-17-super-edition-12100mah-battery-design/",
+   "title": "华为官方预热 nova 17 Super Edition：12,100mAh 电池，1 月初在中国发布",
+   "summary": "海报展示深红色机身与横向后摄模组，主打续航与耐用。是否来马未见说明。",
+   "device_ids": [],
+   "related_ids": [
+    "huawei-nova-16s-pro",
+    "huawei-nova-16s"
+   ]
+  },
+  {
+   "id": "2026-12-31-iphone-20-pro-curved-glass",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "传闻",
+   "date": "2026-12-31",
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
+   "title": "传 iPhone 20 Pro 用特殊弧形玻璃，让屏幕看起来几乎没有边框",
+   "summary": "消息来自爆料人 Ice Universe，指玻璃边缘有类似透镜的折射效果。苹果尚未公布，预计 2027 年发布。",
+   "device_ids": [],
+   "related_ids": [
+    "iphone-18-pro"
    ]
   },
   {
@@ -32612,7 +32724,7 @@ window.RADAR_DATA = {
   "from": "2026-11-28",
   "d": {
    "poco-x8s": {
-    "8+256GB": "2026-11-28=1599 2026-12-02=1499 2026-12-16=1599 2026-12-17=1499"
+    "8+256GB": "2026-11-28=1599 2026-12-02=1499 2026-12-16=1599 2026-12-17=1499 2027-01-01=1599"
    },
    "redmagic-12-pro": {
     "12+256GB": "2026-11-28=4499 2026-12-09=3999 2026-12-26=4499",
@@ -32622,7 +32734,7 @@ window.RADAR_DATA = {
    "iqoo-16": {
     "12+256GB": "2026-12-09=5499",
     "12+512GB": "2026-12-09=5899",
-    "16+512GB": "2026-12-09=6399"
+    "16+512GB": "2026-12-09=6399 2027-01-01=6599"
    },
    "iqoo-16s": {
     "8+256GB": "2026-12-09=2999",
@@ -32643,8 +32755,8 @@ window.RADAR_DATA = {
     "16+512GB": "2026-11-28=6999 2026-12-10=6699"
    },
    "poco-c95-pro": {
-    "6+128GB": "2026-12-01=829 2026-12-02=799 2026-12-16=829 2026-12-17=799",
-    "8+256GB": "2026-12-01=999 2026-12-02=979 2026-12-16=999 2026-12-17=979"
+    "6+128GB": "2026-12-01=829 2026-12-02=799 2026-12-16=829 2026-12-17=799 2027-01-01=829",
+    "8+256GB": "2026-12-01=999 2026-12-02=979 2026-12-16=999 2026-12-17=979 2027-01-01=999"
    },
    "redmi-17c-5g": {
     "4+128GB": "2026-12-01=849"
@@ -32660,27 +32772,36 @@ window.RADAR_DATA = {
     "4+128GB": "2026-11-28=999 2026-12-01=1099 2026-12-02=999"
    },
    "oppo-a7-pro-5g": {
-    "6+256GB": "2026-11-28=1599 2026-12-01=1699 2026-12-02=1599",
-    "8+256GB": "2026-11-28=1799 2026-12-01=1899 2026-12-02=1799"
+    "6+256GB": "2026-11-28=1599 2026-12-01=1699 2026-12-02=1599 2027-01-01=1699",
+    "8+256GB": "2026-11-28=1799 2026-12-01=1899 2026-12-02=1799 2027-01-01=1899"
    },
    "oppo-a7-pro-max-5g": {
-    "8+256GB": "2026-11-28=2299 2026-12-01=2499 2026-12-02=2299"
+    "8+256GB": "2026-11-28=2299 2026-12-01=2499 2026-12-02=2299 2027-01-01=2499"
    },
    "poco-f9-pro": {
-    "12+256GB": "2026-11-28=3299 2026-12-01=2899 2026-12-02=2699 2026-12-16=2899 2026-12-17=2699",
-    "12+512GB": "2026-11-28=3499 2026-12-01=3299 2026-12-02=2999 2026-12-16=3299 2026-12-17=2999"
+    "12+256GB": "2026-11-28=3299 2026-12-01=2899 2026-12-02=2699 2026-12-16=2899 2026-12-17=2699 2027-01-01=2899",
+    "12+512GB": "2026-11-28=3499 2026-12-01=3299 2026-12-02=2999 2026-12-16=3299 2026-12-17=2999 2027-01-01=3299"
    },
    "poco-f9-ultra": {
-    "12+256GB": "2026-12-02=3399 2026-12-16=3599 2026-12-17=3399",
-    "16+512GB": "2026-12-02=3899 2026-12-16=3999 2026-12-17=3899",
-    "16+1TB": "2026-12-02=4599 2026-12-16=4799 2026-12-17=4599"
+    "12+256GB": "2026-12-02=3399 2026-12-16=3599 2026-12-17=3399 2027-01-01=3599",
+    "16+512GB": "2026-12-02=3899 2026-12-16=3999 2026-12-17=3899 2027-01-01=3999",
+    "16+1TB": "2026-12-02=4599 2026-12-16=4799 2026-12-17=4599 2027-01-01=4799"
    },
    "poco-x8": {
-    "8+256GB": "2026-12-01=1559 2026-12-02=1499 2026-12-16=1559 2026-12-17=1499",
-    "12+256GB": "2026-12-01=1749 2026-12-02=1699 2026-12-16=1749 2026-12-17=1699"
+    "8+256GB": "2026-12-01=1559 2026-12-02=1499 2026-12-16=1559 2026-12-17=1499 2027-01-01=1559",
+    "12+256GB": "2026-12-01=1749 2026-12-02=1699 2026-12-16=1749 2026-12-17=1699 2027-01-01=1749"
+   },
+   "samsung-galaxy-s26-fe": {
+    "8+256GB": "2026-11-28=3299 2027-01-01=2999",
+    "8+512GB": "2026-11-28=4099 2027-01-01=3799"
    },
    "vivo-v80-lite-5g": {
     "8+256GB": "2026-11-28=1899 2026-12-01=1999 2026-12-03=1899"
+   },
+   "galaxy-z-fold8": {
+    "12+256GB": "2026-11-28=6799 2027-01-01=6399",
+    "12+512GB": "2026-11-28=7599 2027-01-01=7199",
+    "16+1TB": "2026-11-28=9199 2027-01-01=8799"
    },
    "nubia-neo-5-max": {
     "8+256GB": "2026-12-07=1399",
@@ -32705,6 +32826,10 @@ window.RADAR_DATA = {
    "oppo-reno16-f-5g-eco-edition": {
     "8+128GB": "2026-11-28=1699 2026-12-01=1899 2026-12-02=1699"
    },
+   "samsung-galaxy-z-fold8-ultra": {
+    "12+256GB": "2026-11-28=7599 2027-01-01=7199",
+    "12+512GB": "2026-11-28=8399 2027-01-01=7999"
+   },
    "honor-600-pro-molly-limited-edition": {
     "12+512GB": "2026-12-17=3299 2026-12-20=3999"
    },
@@ -32716,10 +32841,11 @@ window.RADAR_DATA = {
     "12+256GB": "2026-12-25=1799"
    },
    "vivo-y31s-5g": {
-    "6+128GB": "2026-11-28=939 2026-12-05=1199 2026-12-08=1099 2026-12-11=999 2026-12-20=1099"
+    "6+128GB": "2026-11-28=939 2026-12-05=1199 2026-12-08=1099 2026-12-11=999 2026-12-20=1099",
+    "6+256GB": "2026-11-28=1299 2027-01-01=1499"
    },
    "xiaomi-17t": {
-    "12+256GB": "2026-11-28=2199 2026-12-02=2099 2026-12-16=2199 2026-12-17=2099"
+    "12+256GB": "2026-11-28=2199 2026-12-02=2099 2026-12-16=2199 2026-12-17=2099 2027-01-01=2199"
    },
    "infinix-gt-50-pro": {
     "12+256GB": "2026-12-23=1899",
@@ -32734,8 +32860,8 @@ window.RADAR_DATA = {
    },
    "poco-c81-pro": {
     "4+64GB": "2026-12-05=449",
-    "4+128GB": "2026-11-28=599 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679",
-    "4+256GB": "2026-11-28=689 2026-12-01=799 2026-12-02=759 2026-12-16=799 2026-12-17=759"
+    "4+128GB": "2026-11-28=599 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699",
+    "4+256GB": "2026-11-28=689 2026-12-01=799 2026-12-02=759 2026-12-16=799 2026-12-17=759 2027-01-01=799"
    },
    "vivo-x300-ultra": {
     "16+512GB": "2026-11-28=6099 2026-12-01=6799",
@@ -32757,6 +32883,9 @@ window.RADAR_DATA = {
    "realme-c100i": {
     "4+128GB": "2026-12-25=569"
    },
+   "vivo-v70-fe-5g": {
+    "8+512GB": "2026-11-28=1899 2027-01-01=1999"
+   },
    "infinix-note-60-ultra": {
     "12+512GB": "2026-12-23=2999"
    },
@@ -32769,19 +32898,26 @@ window.RADAR_DATA = {
     "12+512GB": "2026-12-07=3499"
    },
    "poco-x8-pro": {
-    "8+256GB": "2026-11-28=1899 2026-12-02=1799 2026-12-16=1899 2026-12-17=1799",
-    "8+512GB": "2026-11-28=2199 2026-12-02=2059 2026-12-16=2199 2026-12-17=2059",
-    "12+512GB": "2026-11-28=2299 2026-12-02=2199 2026-12-16=2299 2026-12-17=2199"
+    "8+256GB": "2026-11-28=1899 2026-12-02=1799 2026-12-16=1899 2026-12-17=1799 2027-01-01=1899",
+    "8+512GB": "2026-11-28=2199 2026-12-02=2059 2026-12-16=2199 2026-12-17=2059 2027-01-01=2199",
+    "12+512GB": "2026-11-28=2299 2026-12-02=2199 2026-12-16=2299 2026-12-17=2199 2027-01-01=2299"
    },
    "poco-x8-pro-max": {
-    "12+256GB": "2026-11-28=2549 2026-12-02=2399 2026-12-16=2549 2026-12-17=2399",
-    "12+512GB": "2026-11-28=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599"
+    "12+256GB": "2026-11-28=2549 2026-12-02=2399 2026-12-16=2549 2026-12-17=2399 2027-01-01=2549",
+    "12+512GB": "2026-11-28=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799"
    },
    "realme-16-pro-5g": {
     "12+512GB": "2026-12-25=2049"
    },
    "realme-note-80": {
     "4+64GB": "2026-12-25=549"
+   },
+   "galaxy-s26-ultra": {
+    "12+256GB": "2026-11-28=5299 2027-01-01=4999",
+    "12+512GB": "2026-11-28=6099 2027-01-01=5799"
+   },
+   "samsung-galaxy-s26plus": {
+    "12+256GB": "2026-11-28=5099 2027-01-01=5399"
    },
    "vivo-y21-5g": {
     "4+128GB": "2026-11-28=899 2026-12-01=999",
@@ -32795,15 +32931,15 @@ window.RADAR_DATA = {
     "16+512GB": "2026-11-28=6688 2026-12-24=8688 2026-12-25=6688"
    },
    "iqoo-15": {
-    "12+256GB": "2026-11-28=3299 2026-12-08=3999 2026-12-29=3799"
+    "12+256GB": "2026-11-28=3299 2026-12-08=3999 2026-12-29=3799 2027-01-01=3999"
    },
    "poco-f8-pro": {
-    "12+256GB": "2026-11-28=2499 2026-12-01=2699 2026-12-02=2399 2026-12-16=2699 2026-12-17=2399",
-    "12+512GB": "2026-11-28=2699 2026-12-01=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599"
+    "12+256GB": "2026-11-28=2499 2026-12-01=2699 2026-12-02=2399 2026-12-16=2699 2026-12-17=2399 2027-01-01=2699",
+    "12+512GB": "2026-11-28=2699 2026-12-01=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799"
    },
    "poco-f8-ultra": {
-    "12+256GB": "2026-11-28=3299 2026-12-01=3199 2026-12-02=2999 2026-12-16=3199 2026-12-17=2999",
-    "16+512GB": "2026-11-28=3599 2026-12-01=3549 2026-12-02=3299 2026-12-16=3549 2026-12-17=3299"
+    "12+256GB": "2026-11-28=3299 2026-12-01=3199 2026-12-02=2999 2026-12-16=3199 2026-12-17=2999 2027-01-01=3199",
+    "16+512GB": "2026-11-28=3599 2026-12-01=3549 2026-12-02=3299 2026-12-16=3549 2026-12-17=3299 2027-01-01=3549"
    },
    "honor-magic-v5": {
     "16+512GB": "2026-11-28=4999 2026-12-01=6999"
@@ -32847,8 +32983,8 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=2499 2026-12-01=3299 2026-12-09=2499 2026-12-16=3299"
    },
    "poco-c71": {
-    "4+64GB": "2026-11-28=579 2026-12-01=659 2026-12-02=629 2026-12-16=659 2026-12-17=629",
-    "4+128GB": "2026-11-28=659 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679"
+    "4+64GB": "2026-11-28=579 2026-12-01=659 2026-12-02=629 2026-12-16=659 2026-12-17=629 2027-01-01=659",
+    "4+128GB": "2026-11-28=659 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699"
    },
    "poco-m7": {
     "6+128GB": "2026-11-28=859 2026-12-01=899",
@@ -32866,6 +33002,9 @@ window.RADAR_DATA = {
    "legion-tab-gen5": {
     "": "2026-11-28=3179 2026-12-01=3279 2026-12-15=3399 2026-12-20=3599"
    },
+   "honor-pad-20": {
+    "6+256GB": "2026-11-28=1999 2027-01-01=1799"
+   },
    "redmagic-astra-2": {
     "12+256GB": "2026-12-04=3899 2026-12-05=3599",
     "16+512GB": "2026-12-04=4699 2026-12-05=4399"
@@ -32881,7 +33020,7 @@ window.RADAR_DATA = {
     "6+128GB": "2026-12-01=849"
    },
    "huawei-matepad-11-5-s-2026": {
-    "12+256GB": "2026-11-28=1999 2026-12-01=2199 2026-12-12=1599"
+    "12+256GB": "2026-11-28=1999 2026-12-01=2199 2026-12-12=1599 2027-01-01=2199"
    },
    "huawei-matepad-mini-papermatte-edition": {
     "12+256GB": "2026-11-28=1999 2026-12-01=2399"
@@ -32897,7 +33036,7 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=2999 2026-12-03=3299"
    },
    "xiaomi-pad-8": {
-    "8+128GB": "2026-11-28=1699 2026-12-01=1799 2026-12-02=1699 2026-12-16=1799 2026-12-17=1699"
+    "8+128GB": "2026-11-28=1699 2026-12-01=1799 2026-12-02=1699 2026-12-16=1799 2026-12-17=1699 2027-01-01=1799"
    },
    "honor-pad-10": {
     "8+256GB · Wi-Fi": "2026-11-28=1699 2026-12-01=1999 2026-12-02=1899",
@@ -32916,7 +33055,8 @@ window.RADAR_DATA = {
     "12+256GB": "2026-11-28=2199 2026-12-01=2499 2026-12-31=2199"
    },
    "huawei-matepad-se-11": {
-    "4+128GB · Wi-Fi": "2026-11-28=999 2026-12-01=949 2026-12-10=899 2026-12-15=949 2026-12-31=899"
+    "4+128GB · Wi-Fi": "2026-11-28=999 2026-12-01=949 2026-12-10=899 2026-12-15=949 2026-12-31=899",
+    "8+128GB · Wi-Fi": "2026-11-28=1199 2027-01-01=1299"
    },
    "huawei-matepad-pro-12": {
     "12+512GB": "2026-12-31=5499"
@@ -32941,17 +33081,17 @@ window.RADAR_DATA = {
     "8+256GB": "2026-11-28=1599 2026-12-02=1499"
    },
    "xiaomi-pad-7-pro": {
-    "8+256GB": "2026-11-28=2499 2026-12-01=2299 2026-12-02=2199 2026-12-16=2299 2026-12-17=2199",
-    "12+512GB": "2026-11-28=2699 2026-12-02=2299 2026-12-16=2599 2026-12-17=2499"
+    "8+256GB": "2026-11-28=2499 2026-12-01=2299 2026-12-02=2199 2026-12-16=2299 2026-12-17=2199 2027-01-01=2299",
+    "12+512GB": "2026-11-28=2699 2026-12-02=2299 2026-12-16=2599 2026-12-17=2499 2027-01-01=2599"
    },
    "xiaomi-pad-mini": {
     "12+512GB": "2026-12-02=2099 2026-12-16=2199"
    },
    "honor-earbuds-5e": {
-    "": "2026-11-28=99 2026-12-01=149 2026-12-02=119"
+    "": "2026-11-28=99 2026-12-01=149 2026-12-02=119 2027-01-01=149"
    },
    "honor-earbuds-x10-play": {
-    "": "2026-11-28=49 2026-12-01=59 2026-12-02=49"
+    "": "2026-11-28=49 2026-12-01=59 2026-12-02=49 2027-01-01=59"
    },
    "huawei-freebuds-se-5-max": {
     "": "2026-12-01=144 2026-12-15=189"
@@ -32966,19 +33106,19 @@ window.RADAR_DATA = {
     "": "2026-11-28=339 2026-12-01=349"
    },
    "oppo-enco-buds3s": {
-    "": "2026-11-28=129 2026-12-01=249 2026-12-02=149 2026-12-09=129 2026-12-16=149 2026-12-17=129 2026-12-19=149 2026-12-24=129"
+    "": "2026-11-28=129 2026-12-01=249 2026-12-02=149 2026-12-09=129 2026-12-16=149 2026-12-17=129 2026-12-19=149 2026-12-24=129 2027-01-01=149"
    },
    "oppo-enco-air5s": {
     "": "2026-12-01=299 2026-12-02=249"
    },
    "honor-earbuds-x10-lite": {
-    "": "2026-11-28=99 2026-12-02=79"
+    "": "2026-11-28=99 2026-12-02=79 2027-01-01=99"
    },
    "nothing-headphone-a": {
     "": "2026-11-28=599 2026-12-01=659"
    },
    "oppo-enco-clip2-open-earbuds": {
-    "": "2026-11-28=699 2026-12-01=799 2026-12-02=599"
+    "": "2026-11-28=699 2026-12-01=799 2026-12-02=599 2027-01-01=699"
    },
    "huawei-freeclip-2": {
     "": "2026-11-28=699 2026-12-24=749 2026-12-25=699"
@@ -32988,6 +33128,9 @@ window.RADAR_DATA = {
    },
    "huawei-freebuds-se-4-anc": {
     "": "2026-11-28=159 2026-12-15=109"
+   },
+   "huawei-freeclip": {
+    "": "2026-11-28=459 2027-01-01=899"
    },
    "infinix-ai-buds": {
     "": "2026-12-25=399"
@@ -33002,7 +33145,7 @@ window.RADAR_DATA = {
     "": "2026-12-25=189"
    },
    "iqoo-buds-air": {
-    "": "2026-11-28=79 2026-12-12=69 2026-12-19=79"
+    "": "2026-11-28=79 2026-12-12=69 2026-12-19=79 2027-01-01=99"
    },
    "nothing-cmf-buds-2": {
     "": "2026-11-28=149 2026-12-02=299"
@@ -33059,7 +33202,7 @@ window.RADAR_DATA = {
     "": "2026-12-01=375"
    },
    "honor-watch-x5-play": {
-    "": "2026-11-28=159 2026-12-02=129"
+    "": "2026-11-28=159 2026-12-02=129 2027-01-01=159"
    },
    "huawei-watch-gt-7": {
     "": "2026-11-28=1099 2026-12-24=1199 2026-12-25=999"
@@ -33108,7 +33251,7 @@ window.RADAR_DATA = {
     "": "2026-11-28=499 2026-12-01=599 2026-12-02=499"
    },
    "honor-watch-fit": {
-    "": "2026-11-28=399 2026-12-02=319"
+    "": "2026-11-28=399 2026-12-02=319 2027-01-01=399"
    },
    "huawei-watch-d2": {
     "": "2026-11-28=1499 2026-12-24=1999 2026-12-25=1499"
@@ -33120,8 +33263,8 @@ window.RADAR_DATA = {
     "": "2026-12-11=499 2026-12-15=549 2026-12-31=499"
    },
    "huawei-watch-gt-6": {
-    "41mm": "2026-12-08=599 2026-12-11=1099 2026-12-12=599 2026-12-13=499 2026-12-19=599",
-    "46mm": "2026-11-28=899 2026-12-08=1099 2026-12-12=549"
+    "41mm": "2026-12-08=599 2026-12-11=1099 2026-12-12=599 2026-12-13=499 2026-12-19=599 2027-01-01=1099",
+    "46mm": "2026-11-28=899 2026-12-08=1099 2026-12-12=549 2027-01-01=1099"
    },
    "infinix-gtwatch-5-pro": {
     "": "2026-11-28=340 2026-12-23=299"
@@ -33130,9 +33273,9 @@ window.RADAR_DATA = {
     "": "2026-12-25=169"
    },
    "oppo-watch-s": {
-    "银光色": "2026-12-03=699 2026-12-09=599 2026-12-16=699 2026-12-24=599",
-    "幻影黑": "2026-12-03=599 2026-12-09=499 2026-12-16=599 2026-12-24=499",
-    "空气银": "2026-12-03=599 2026-12-09=499 2026-12-16=599 2026-12-24=499"
+    "银光色": "2026-12-03=699 2026-12-09=599 2026-12-16=699 2026-12-24=599 2027-01-01=699",
+    "幻影黑": "2026-12-03=599 2026-12-09=499 2026-12-16=599 2026-12-24=499 2027-01-01=699",
+    "空气银": "2026-12-03=599 2026-12-09=499 2026-12-16=599 2026-12-24=499 2027-01-01=699"
    },
    "redmi-watch-5-lite": {
     "": "2026-12-01=199"
