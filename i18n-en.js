@@ -205,7 +205,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM829 (6+128GB, regular RM999) / RM999 (8+256GB, regular RM1,199)"
+   "price_note": "mi.com price now RM799 (6+128GB, regular RM999) / RM979 (8+256GB, regular RM1,199)"
   },
   "redmi-17c-5g": {
    "features": [
@@ -246,7 +246,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com raised the price from 2 Jan: 6+128GB RM1,409 (previously listed at RM1,199), 4+64GB RM1,069 (previously listed at RM999)"
   },
   "vivo-x-fold6": {
    "price_note": "vivo E-Store price now RM8,299 (12+512GB, regular RM8,699)",
@@ -568,7 +569,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM2,899 (12+256GB, regular RM3,299) / RM3,299 (12+512GB, regular RM3,499)"
+   "price_note": "mi.com price now RM2,899 (12+256GB, regular RM3,299) / RM3,099 (12+512GB, regular RM3,499)"
   },
   "poco-f9-ultra": {
    "features": [
@@ -595,7 +596,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM3,599 (12+256GB, regular RM3,799) / RM3,999 (16+512GB, regular RM4,299) / RM4,799 (16+1TB, regular RM5,099)"
+   "price_note": "mi.com price now RM3,499 (12+256GB, regular RM3,799) / RM3,899 (16+512GB, regular RM4,299) / RM4,699 (16+1TB, regular RM5,099)"
   },
   "poco-x8": {
    "features": [
@@ -631,7 +632,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV SÜD 5-star battery · TÜV SÜD 5-star mechanical damage resistance · TÜV SÜD water-resistance endurance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,559 (8+256GB, regular RM1,599) / RM1,749 (12+256GB, regular RM1,799)"
+   "price_note": "mi.com price now RM1,499 (8+256GB, regular RM1,599) / RM1,699 (12+256GB, regular RM1,799)"
   },
   "redmi-note-17": {
    "features": [
@@ -761,7 +762,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com raised the price from 2 Jan: 4+64GB RM679 (previously listed at RM599)"
   },
   "samsung-galaxy-a08": {
    "features": [
@@ -773,7 +775,8 @@ window.RADAR_EN = {
    ],
    "specs": {
     "speakers": "Single speaker · Dolby Atmos"
-   }
+   },
+   "price_note": "Samsung.com raised the price from 2 Jan: 6+128GB RM1,099 (previously listed at RM899)"
   },
   "samsung-galaxy-s26-fe": {
    "features": [
@@ -1768,7 +1771,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly · TÜV Rheinland Intelligent Eye Care"
    },
-   "price_note": "mi.com price now RM2,199 (12+256GB, regular RM2,399) / RM2,499 (12+512GB)"
+   "price_note": "mi.com price now RM2,099 (12+256GB, regular RM2,399) / RM2,499 (12+512GB)"
   },
   "xiaomi-17t-pro": {
    "features": [
@@ -1913,7 +1916,7 @@ window.RADAR_EN = {
     "speakers": "Single speaker",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM449 (4+64GB, regular RM459) / RM699 (4+128GB) / RM799 (4+256GB)"
+   "price_note": "mi.com price now RM449 (4+64GB, regular RM459) / RM649 (4+128GB, regular RM699) / RM759 (4+256GB, regular RM799)"
   },
   "poco-m8s-5g": {
    "features": [
@@ -2327,7 +2330,7 @@ window.RADAR_EN = {
     "cooling": "Vapor chamber",
     "speakers": "Stereo speakers · Dolby Atmos"
    },
-   "price_note": "Samsung.com price now: 8+256GB RM2,299 (new version), 12+256GB RM2,799, 12+512GB RM3,199"
+   "price_note": "Samsung.com raised the price from 2 Jan: 12+512GB RM3,519 (previously listed at RM3,199); 8+256GB RM2,299 and 12+256GB RM2,799 show no price today, so their last known prices are kept"
   },
   "vivo-v70-fe-5g": {
    "features": [
@@ -2648,7 +2651,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,899 (8+256GB, regular RM1,999) / RM2,199 (8+512GB, regular RM2,299) / RM2,299 (12+512GB, regular RM2,499)"
+   "price_note": "mi.com price now RM1,849 (8+256GB, regular RM1,999) / RM2,099 (8+512GB, regular RM2,299) / RM2,299 (12+512GB, regular RM2,499)"
   },
   "poco-x8-pro-max": {
    "features": [
@@ -2686,7 +2689,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers · Dolby Atmos",
     "certs": "SGS 5-star premium performance · TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM2,549 (12+256GB, regular RM2,699) / RM2,799 (12+512GB, regular RM2,999)"
+   "price_note": "mi.com price now RM2,399 (12+256GB, regular RM2,699) / RM2,599 (12+512GB, regular RM2,999)"
   },
   "realme-16-pro-5g": {
    "features": [
@@ -3236,7 +3239,8 @@ window.RADAR_EN = {
     "6x OS upgrades and security updates",
     "Quick Share",
     "Switch effortlessly from iOS"
-   ]
+   ],
+   "price_note": "Samsung.com raised the price from 2 Jan: 8+256GB RM1,699 (previously listed at RM1,399)"
   },
   "iqoo-15": {
    "features": [
@@ -3340,7 +3344,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo speakers · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM2,699 (12+256GB, regular RM2,899) / RM2,799 (12+512GB, regular RM3,099)"
+   "price_note": "mi.com price now RM2,399 (12+256GB, regular RM2,899) / RM2,599 (12+512GB, regular RM3,099)"
   },
   "poco-f8-ultra": {
    "features": [
@@ -3378,7 +3382,7 @@ window.RADAR_EN = {
     "speakers": "Symmetrical stereo + separate woofer · Sound by Bose · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM3,199 (12+256GB, regular RM3,299) / RM3,549 (16+512GB, regular RM3,599)"
+   "price_note": "mi.com price now RM3,199 (12+256GB, regular RM3,299) / RM3,399 (16+512GB, regular RM3,599)"
   },
   "oppo-find-x9-pro": {
    "features": [
@@ -4196,7 +4200,7 @@ window.RADAR_EN = {
    "specs": {
     "speakers": "Single speaker"
    },
-   "price_note": "mi.com price now RM659 (4+64GB) / RM699 (4+128GB)"
+   "price_note": "mi.com price now RM589 (4+64GB, regular RM659) / RM659 (4+128GB, regular RM699)"
   },
   "poco-c85": {
    "features": [
@@ -4905,7 +4909,7 @@ window.RADAR_EN = {
    }
   },
   "yoga-tab-plus-gen2": {
-   "price_note": "Lenovo.com New Year Sale: RM3,699 with eCoupon NYSALE at checkout (with clamshell keyboard and Tab Pen Pro 2), previously RM3,999; reference value RM4,799; no end date stated",
+   "price_note": "Lenovo.com on 2 Jan: RM4,799 (with clamshell keyboard and Tab Pen Pro 2). It was RM3,699 with eCoupon NYSALE, which is no longer shown for this model",
    "features": [
     "Magnetic folio keyboard: create / laptop modes"
    ],
@@ -5161,7 +5165,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "Promo over on mi.com: now RM699 (4+64GB) / RM849 (6+128GB)"
+   "price_note": "mi.com price now RM649 (4+64GB, regular RM699) / RM799 (6+128GB, regular RM849)"
   },
   "tecno-megapad-pro": {
    "specs": {
@@ -5245,7 +5249,7 @@ window.RADAR_EN = {
     "speakers": "Stereo speakers",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "mi.com price now RM599 (4+64GB, struck-through RM649) / RM749 (4+128GB) / RM699 (4+64GB · 4G, struck-through RM749) / RM849 (4+128GB · 4G); cut again on the official store from 17 Dec, no end date shown"
+   "price_note": "mi.com price now RM649 (4+64GB) / RM749 (4+128GB) / RM749 (4+64GB · 4G) / RM849 (4+128GB · 4G)"
   },
   "xiaomi-pad-8-pro": {
    "features": [
@@ -5348,7 +5352,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Flicker Free · TÜV Rheinland Circadian Friendly"
    },
-   "price_note": "mi.com price now RM1,799 (8+128GB) / RM2,099 (8+256GB)"
+   "price_note": "mi.com price now RM1,699 (8+128GB, regular RM1,799) / RM2,099 (8+256GB)"
   },
   "poco-pad-m1": {
    "features": [
@@ -5402,7 +5406,8 @@ window.RADAR_EN = {
     "27W reverse wired charging",
     "Full-size keyboard (sold separately)",
     "Cover with pen holder (sold separately)"
-   ]
+   ],
+   "price_note": "mi.com price now RM1,399 (6+128GB) / RM1,599 (8+256GB) / RM1,799 (8+256GB · 5G)"
   },
   "galaxy-tab-s11": {
    "specs": {
@@ -5903,7 +5908,7 @@ window.RADAR_EN = {
     "speakers": "Quad speakers · Dolby Atmos",
     "certs": "TÜV Rheinland Low Blue Light"
    },
-   "price_note": "From 18 Dec mi.com lists the 8+256GB (Wi-Fi) at RM999 (Graphite Gray still RM1,099), the same as the 4+256GB; no end date shown"
+   "price_note": "mi.com price now RM899 (4+128GB) / RM999 (4+128GB · 4G) / RM999 (4+256GB) / RM1,099 (4+256GB · 4G) / RM999 (8+256GB) / RM1,199 (8+256GB · 4G); the 8+256GB (Wi-Fi) in Graphite Gray is still RM1,099"
   },
   "redmi-pad-pro": {
    "features": [
@@ -11142,6 +11147,38 @@ window.RADAR_EN = {
   "2026-12-31-iphone-20-pro-curved-glass": {
    "title": "iPhone 20 Pro tipped to use specially curved glass that makes the screen look almost borderless",
    "summary": "Leaker Ice Universe points to a lens-like effect at the edges of the glass. Apple has not announced the phone, which is expected in 2027."
+  },
+  "2027-01-02-samsung-galaxy-a-price-up-my": {
+   "title": "Samsung Malaysia raises Galaxy A prices: A07 5G up RM300, A08 now RM1,099",
+   "summary": "The A18 goes to RM1,069 (4+64GB) / RM1,409 (6+128GB), the A07s to RM679 and the A57 512GB to RM3,519. That is RM70 to RM320 more than the store listed yesterday. We saw no explanation from Samsung."
+  },
+  "2027-01-02-poco-prices-cut-again-my": {
+   "title": "POCO phones go back down a day after rising: F8 Pro at RM2,399, X8 Pro Max at RM2,399",
+   "summary": "The F9 Ultra now starts at RM3,499, the X8 at RM1,499 and the C71 at RM589. The Xiaomi 17T 256GB is RM2,099 and the Xiaomi Pad 8 128GB is RM1,699. No end date is shown."
+  },
+  "2027-01-02-redmi-pad-2-promo-ends-my": {
+   "title": "Redmi Pad 2 offers end: Pad 2 back to RM899 and up, Pad 2 Pro back to RM1,399 and up",
+   "summary": "The Redmi Pad 2 4+128GB and the Pad 2 Pro 6+128GB each cost RM100 more, and the Pad 2 9.7 4+64GB is up RM50 to RM649."
+  },
+  "2027-01-02-yoga-tab-plus-gen-2-rm4799-my": {
+   "title": "Lenovo Yoga Tab Plus Gen 2 loses its store eCoupon and goes from RM3,699 back to RM4,799",
+   "summary": "Other models such as the Idea Tab Pro Gen 2 (RM1,999) and Legion Tab Gen 5 (RM3,599) still take the NYSALE eCoupon at the same prices."
+  },
+  "2027-01-02-pixel-11-us-price-rise": {
+   "title": "Google raises US Pixel 11 prices for the new year, by up to $350",
+   "summary": "The increases mostly hit the larger storage versions. The base Pixel 11 stays at $899, while the Pixel 11 Pro and Pro Fold each start $100 higher. We saw no word of a change in Malaysia."
+  },
+  "2027-01-01-galaxy-fit4-21-january": {
+   "title": "Samsung Galaxy Fit4 band tipped for 21 January with a 1.7-inch screen and 237 mAh battery",
+   "summary": "Leaks say the screen and battery are both larger than on the Fit3, with 600 nits peak brightness and up to 15 days of use, still without built-in GPS. Samsung has not announced it."
+  },
+  "2027-01-01-nubia-watch-gt-pro-china": {
+   "title": "nubia Watch GT Pro goes on sale in China with a 1.43-inch AMOLED screen for a promotional 649 yuan",
+   "summary": "It has a 450 mAh battery rated for up to 30 days (12 days in classic mode), Bluetooth calling and IP68 protection. We saw no word on a Malaysian release."
+  },
+  "2027-01-01-oppo-pad-6-f-lite-europe": {
+   "title": "OPPO Pad 6 F Lite Edition reaches the UK, France and Germany with a 12.6-inch screen and 11,000 mAh battery",
+   "summary": "It uses the Helio G200-Ultra, comes only as a 4+128GB Wi-Fi model, and supports 45W charging and a stylus sold separately. We saw no word on a Malaysian release."
   }
  }
 };

@@ -3,7 +3,7 @@
    features = 配置以外的软件 / 系统功能；ai_features = 官方点名的 AI 功能；health = 手表健康功能；variants = 各内存 / 尺寸版本的独立售价；image = 去背机型图；specs.dimming / cooling / speakers / certs = 调光、散热、扬声器、认证（手机与平板）。
    限时优惠：price_myr = 现在实付价，price_old = 原价，promo_until / promo_from = 优惠起止日（马来西亚日期）；过了 promo_until 页面会自动改回原价。 */
 window.RADAR_DATA = {
- "updated": "2027-01-01T04:19:00+08:00",
+ "updated": "2027-01-02T04:18:00+08:00",
  "schedule": "每天更新一次",
  "devices": [
   {
@@ -1202,24 +1202,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C95 Pro",
    "launch_my": "2026-10",
-   "price_myr": 829,
+   "price_myr": 799,
    "status": "在售",
    "image": "img/phone/poco-c95-pro.png",
-   "price_note": "mi.com 官网现价 RM829（6+128GB，原价 RM999） / RM999（8+256GB，原价 RM1,199）",
+   "price_note": "mi.com 官网现价 RM799（6+128GB，原价 RM999） / RM979（8+256GB，原价 RM1,199）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 829,
+     "price_myr": 799,
      "price_old": 999,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 6,
      "storage_gb": 128
     },
     {
      "label": "8+256GB",
-     "price_myr": 999,
+     "price_myr": 979,
      "price_old": 1199,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -1334,16 +1334,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A18",
    "launch_my": "2026-10",
-   "price_myr": 899,
+   "price_myr": 1069,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a18.png",
-   "price_note": "",
+   "price_note": "三星官网 1 月 2 日起调高售价：6+128GB RM1,409（此前官网标价 RM1,199）、4+64GB RM1,069（此前官网标价 RM999）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 1099,
-     "price_old": 1199,
-     "price_date": "2026-10-27",
+     "price_myr": 1409,
+     "price_date": "2027-01-02",
      "ram_gb": 6,
      "storage_gb": 128
     },
@@ -1351,9 +1350,8 @@ window.RADAR_DATA = {
      "label": "4+64GB",
      "ram_gb": 4,
      "storage_gb": 64,
-     "price_myr": 899,
-     "price_old": 999,
-     "price_date": "2026-11-26"
+     "price_myr": 1069,
+     "price_date": "2027-01-02"
     }
    ],
    "specs": {
@@ -1387,7 +1385,8 @@ window.RADAR_DATA = {
     "Google Gemini"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/samsung-galaxy-a18-4g"
+    "https://nanoreview.net/en/phone/samsung-galaxy-a18-4g",
+    "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a18-black-128gb-sm-a185gzklxme/"
    ]
   },
   {
@@ -2187,7 +2186,7 @@ window.RADAR_DATA = {
    "price_myr": 2899,
    "status": "在售",
    "image": "img/phone/poco-f9-pro.png",
-   "price_note": "mi.com 官网现价 RM2,899（12+256GB，原价 RM3,299） / RM3,299（12+512GB，原价 RM3,499）",
+   "price_note": "mi.com 官网现价 RM2,899（12+256GB，原价 RM3,299） / RM3,099（12+512GB，原价 RM3,499）",
    "variants": [
     {
      "label": "12+256GB",
@@ -2199,8 +2198,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "12+512GB",
-     "price_myr": 3299,
-     "price_date": "2027-01-01",
+     "price_myr": 3099,
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 512,
      "price_old": 3499
@@ -2256,31 +2255,31 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F9 Ultra",
    "launch_my": "2026-09",
-   "price_myr": 3599,
+   "price_myr": 3499,
    "status": "在售",
    "image": "img/phone/poco-f9-ultra.png",
-   "price_note": "mi.com 官网现价 RM3,599（12+256GB，原价 RM3,799） / RM3,999（16+512GB，原价 RM4,299） / RM4,799（16+1TB，原价 RM5,099）",
+   "price_note": "mi.com 官网现价 RM3,499（12+256GB，原价 RM3,799） / RM3,899（16+512GB，原价 RM4,299） / RM4,699（16+1TB，原价 RM5,099）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 3599,
-     "price_date": "2027-01-01",
+     "price_myr": 3499,
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 256,
      "price_old": 3799
     },
     {
      "label": "16+512GB",
-     "price_myr": 3999,
-     "price_date": "2027-01-01",
+     "price_myr": 3899,
+     "price_date": "2027-01-02",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 4299
     },
     {
      "label": "16+1TB",
-     "price_myr": 4799,
-     "price_date": "2027-01-01",
+     "price_myr": 4699,
+     "price_date": "2027-01-02",
      "ram_gb": 16,
      "storage_gb": 1024,
      "price_old": 5099
@@ -2340,24 +2339,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8",
    "launch_my": "2026-09",
-   "price_myr": 1559,
+   "price_myr": 1499,
    "status": "在售",
    "image": "img/phone/poco-x8.png",
-   "price_note": "mi.com 官网现价 RM1,559（8+256GB，原价 RM1,599） / RM1,749（12+256GB，原价 RM1,799）",
+   "price_note": "mi.com 官网现价 RM1,499（8+256GB，原价 RM1,599） / RM1,699（12+256GB，原价 RM1,799）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1559,
+     "price_myr": 1499,
      "price_old": 1599,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "12+256GB",
-     "price_myr": 1749,
+     "price_myr": 1699,
      "price_old": 1799,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 256
     }
@@ -2730,15 +2729,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A07s",
    "launch_my": "2026-09",
-   "price_myr": 599,
+   "price_myr": 679,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a07s.png",
-   "price_note": "",
+   "price_note": "三星官网 1 月 2 日起调高售价：4+64GB RM679（此前官网标价 RM599）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 599,
-     "price_date": "2026-10-12",
+     "price_myr": 679,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
      "storage_gb": 64
     }
@@ -2769,7 +2768,8 @@ window.RADAR_DATA = {
    ],
    "ai_features": [],
    "sources": [
-    "https://nanoreview.net/en/phone/samsung-galaxy-a07s-4g"
+    "https://nanoreview.net/en/phone/samsung-galaxy-a07s-4g",
+    "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077fzkdxme/"
    ]
   },
   {
@@ -2778,15 +2778,15 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A08",
    "launch_my": "2026-09",
-   "price_myr": 899,
+   "price_myr": 1099,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a08.png",
-   "price_note": "",
+   "price_note": "三星官网 1 月 2 日起调高售价：6+128GB RM1,099（此前官网标价 RM899）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 899,
-     "price_date": "2026-10-13",
+     "price_myr": 1099,
+     "price_date": "2027-01-02",
      "ram_gb": 6,
      "storage_gb": 128
     }
@@ -2822,7 +2822,8 @@ window.RADAR_DATA = {
     "圈选即搜 (Circle to Search)"
    ],
    "sources": [
-    "https://nanoreview.net/en/phone/samsung-galaxy-a08-4g"
+    "https://nanoreview.net/en/phone/samsung-galaxy-a08-4g",
+    "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a08-green-128gb-sm-a085fzghxme/"
    ]
   },
   {
@@ -5478,16 +5479,16 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Xiaomi 17T",
    "launch_my": "2026-06",
-   "price_myr": 2199,
+   "price_myr": 2099,
    "status": "在售",
    "image": "img/phone/xiaomi-17t.png",
-   "price_note": "mi.com 官网现价 RM2,199（12+256GB，原价 RM2,399） / RM2,499（12+512GB）",
+   "price_note": "mi.com 官网现价 RM2,099（12+256GB，原价 RM2,399） / RM2,499（12+512GB）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2199,
+     "price_myr": 2099,
      "price_old": 2399,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 256
     },
@@ -5960,7 +5961,7 @@ window.RADAR_DATA = {
    "price_myr": 449,
    "status": "在售",
    "image": "img/phone/poco-c81-pro.png",
-   "price_note": "mi.com 官网现价 RM449（4+64GB，原价 RM459） / RM699（4+128GB） / RM799（4+256GB）",
+   "price_note": "mi.com 官网现价 RM449（4+64GB，原价 RM459） / RM649（4+128GB，原价 RM699） / RM759（4+256GB，原价 RM799）",
    "variants": [
     {
      "label": "4+64GB",
@@ -5972,17 +5973,19 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+128GB",
-     "price_myr": 699,
-     "price_date": "2027-01-01",
+     "price_myr": 649,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 699
     },
     {
      "label": "4+256GB",
-     "price_myr": 799,
-     "price_date": "2027-01-01",
+     "price_myr": 759,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 256
+     "storage_gb": 256,
+     "price_old": 799
     }
    ],
    "specs": {
@@ -7219,7 +7222,7 @@ window.RADAR_DATA = {
    "price_myr": 2299,
    "status": "在售",
    "image": "img/phone/samsung-galaxy-a57-5g.png",
-   "price_note": "三星官网现价：8+256GB RM2,299（新增版本）、12+256GB RM2,799、12+512GB RM3,199",
+   "price_note": "三星官网 1 月 2 日起调高售价：12+512GB RM3,519（此前官网标价 RM3,199）；8+256GB RM2,299 与 12+256GB RM2,799 今天未显示价格，为此前价格",
    "variants": [
     {
      "label": "8+256GB",
@@ -7239,8 +7242,8 @@ window.RADAR_DATA = {
      "label": "12+512GB",
      "ram_gb": 12,
      "storage_gb": 512,
-     "price_myr": 3199,
-     "price_date": "2026-11-23"
+     "price_myr": 3519,
+     "price_date": "2027-01-02"
     }
    ],
    "specs": {
@@ -7280,7 +7283,8 @@ window.RADAR_DATA = {
    ],
    "sources": [
     "https://nanoreview.net/en/phone/samsung-galaxy-a57-5g",
-    "https://www.samsung.com/my/smartphones/galaxy-a57/buy/"
+    "https://www.samsung.com/my/smartphones/galaxy-a57/buy/",
+    "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-512gb-sm-a576bdbuxme/"
    ]
   },
   {
@@ -8046,24 +8050,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro",
    "launch_my": "2026-03",
-   "price_myr": 1899,
+   "price_myr": 1849,
    "status": "在售",
    "image": "img/phone/poco-x8-pro.png",
-   "price_note": "mi.com 官网现价 RM1,899（8+256GB，原价 RM1,999） / RM2,199（8+512GB，原价 RM2,299） / RM2,299（12+512GB，原价 RM2,499）",
+   "price_note": "mi.com 官网现价 RM1,849（8+256GB，原价 RM1,999） / RM2,099（8+512GB，原价 RM2,299） / RM2,299（12+512GB，原价 RM2,499）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1899,
+     "price_myr": 1849,
      "price_old": 1999,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 8,
      "storage_gb": 256
     },
     {
      "label": "8+512GB",
-     "price_myr": 2199,
+     "price_myr": 2099,
      "price_old": 2299,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 8,
      "storage_gb": 512
     },
@@ -8138,24 +8142,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "X8 Pro Max",
    "launch_my": "2026-03",
-   "price_myr": 2549,
+   "price_myr": 2399,
    "status": "在售",
    "image": "img/phone/poco-x8-pro-max.png",
-   "price_note": "mi.com 官网现价 RM2,549（12+256GB，原价 RM2,699） / RM2,799（12+512GB，原价 RM2,999）",
+   "price_note": "mi.com 官网现价 RM2,399（12+256GB，原价 RM2,699） / RM2,599（12+512GB，原价 RM2,999）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2549,
+     "price_myr": 2399,
      "price_old": 2699,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2799,
+     "price_myr": 2599,
      "price_old": 2999,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -9884,14 +9888,14 @@ window.RADAR_DATA = {
    "brand": "Samsung",
    "model": "Galaxy A07 5G",
    "launch_my": "2026-01",
-   "price_myr": 1399,
+   "price_myr": 1699,
    "status": "在售",
-   "price_note": "",
+   "price_note": "三星官网 1 月 2 日起调高售价：8+256GB RM1,699（此前官网标价 RM1,399）",
    "variants": [
     {
      "label": "8+256GB",
-     "price_myr": 1399,
-     "price_date": "2026-11-26",
+     "price_myr": 1699,
+     "price_date": "2027-01-02",
      "ram_gb": 8,
      "storage_gb": 256
     }
@@ -9923,7 +9927,9 @@ window.RADAR_DATA = {
     "轻松从 iOS 换机"
    ],
    "ai_features": [],
-   "sources": [],
+   "sources": [
+    "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a07-5g-black-256gb-sm-a076bzkdxme/"
+   ],
    "image": "img/phone/samsung-galaxy-a07-5g.png"
   },
   {
@@ -10195,24 +10201,24 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "F8 Pro",
    "launch_my": "2025-11",
-   "price_myr": 2699,
+   "price_myr": 2399,
    "status": "在售",
    "image": "img/phone/poco-f8-pro.png",
-   "price_note": "mi.com 官网现价 RM2,699（12+256GB，原价 RM2,899） / RM2,799（12+512GB，原价 RM3,099）",
+   "price_note": "mi.com 官网现价 RM2,399（12+256GB，原价 RM2,899） / RM2,599（12+512GB，原价 RM3,099）",
    "variants": [
     {
      "label": "12+256GB",
-     "price_myr": 2699,
+     "price_myr": 2399,
      "price_old": 2899,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 256
     },
     {
      "label": "12+512GB",
-     "price_myr": 2799,
+     "price_myr": 2599,
      "price_old": 3099,
-     "price_date": "2027-01-01",
+     "price_date": "2027-01-02",
      "ram_gb": 12,
      "storage_gb": 512
     }
@@ -10276,7 +10282,7 @@ window.RADAR_DATA = {
    "price_myr": 3199,
    "status": "在售",
    "image": "img/phone/poco-f8-ultra.png",
-   "price_note": "mi.com 官网现价 RM3,199（12+256GB，原价 RM3,299） / RM3,549（16+512GB，原价 RM3,599）",
+   "price_note": "mi.com 官网现价 RM3,199（12+256GB，原价 RM3,299） / RM3,399（16+512GB，原价 RM3,599）",
    "variants": [
     {
      "label": "12+256GB",
@@ -10288,8 +10294,8 @@ window.RADAR_DATA = {
     },
     {
      "label": "16+512GB",
-     "price_myr": 3549,
-     "price_date": "2027-01-01",
+     "price_myr": 3399,
+     "price_date": "2027-01-02",
      "ram_gb": 16,
      "storage_gb": 512,
      "price_old": 3599
@@ -12735,24 +12741,26 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "C71",
    "launch_my": null,
-   "price_myr": 659,
+   "price_myr": 589,
    "status": "在售",
    "image": "img/phone/poco-c71.png",
-   "price_note": "mi.com 官网现价 RM659（4+64GB） / RM699（4+128GB）",
+   "price_note": "mi.com 官网现价 RM589（4+64GB，原价 RM659） / RM659（4+128GB，原价 RM699）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 659,
-     "price_date": "2027-01-01",
+     "price_myr": 589,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 64
+     "storage_gb": 64,
+     "price_old": 659
     },
     {
      "label": "4+128GB",
-     "price_myr": 699,
-     "price_date": "2027-01-01",
+     "price_myr": 659,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 699
     }
    ],
    "specs": {
@@ -14822,9 +14830,9 @@ window.RADAR_DATA = {
    "brand": "Lenovo",
    "model": "Yoga Tab Plus Gen 2",
    "launch_my": "2026-11-03",
-   "price_myr": 3699,
+   "price_myr": 4799,
    "status": "在售",
-   "price_note": "联想官网 New Year Sale：结账用 eCoupon NYSALE 现价 RM3,699（含翻盖键盘与 Tab Pen Pro 2），此前 RM3,999；官网参考价 RM4,799，未注明截止日期",
+   "price_note": "联想官网 1 月 2 日查：现价 RM4,799（含翻盖键盘与 Tab Pen Pro 2）；此前用 eCoupon NYSALE 为 RM3,699，该优惠券已不再显示于此型号",
    "specs": {
     "display_size_in": 13,
     "display_type": "PureSight Pro",
@@ -14856,11 +14864,11 @@ window.RADAR_DATA = {
     "https://nasilemaktech.com/lenovo-tablet-lineup-malaysia-yoga-idea-tab-legion/",
     "https://gadgetmtech.com/lenovo-launches-new-tablet-line-up-in-malaysia",
     "https://nanoreview.net/en/tablet/lenovo-yoga-tab-plus-gen-2",
-    "https://www.lenovo.com/my/en/tablets/"
+    "https://www.lenovo.com/my/en/tablets/",
+    "https://www.lenovo.com/my/en/p/tablets/android-tablets/yoga-tab-series/lenovo-yoga-tab-plus-gen-2/zahx0137my"
    ],
    "image": "img/tablet/yoga-tab-plus-gen2.png",
-   "price_date": "2026-12-20",
-   "price_old": 3999
+   "price_date": "2027-01-02"
   },
   {
    "id": "legion-tab-gen5",
@@ -15598,24 +15606,26 @@ window.RADAR_DATA = {
    "brand": "POCO",
    "model": "Pad C1",
    "launch_my": "2026-05",
-   "price_myr": 699,
+   "price_myr": 649,
    "status": "在售",
    "image": "img/tablet/poco-pad-c1.png",
-   "price_note": "mi.com 优惠结束，现价 RM699（4+64GB）/ RM849（6+128GB）",
+   "price_note": "mi.com 官网现价 RM649（4+64GB，原价 RM699） / RM799（6+128GB，原价 RM849）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 699,
-     "price_date": "2026-12-01",
+     "price_myr": 649,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 64
+     "storage_gb": 64,
+     "price_old": 699
     },
     {
      "label": "6+128GB",
-     "price_myr": 849,
-     "price_date": "2026-12-01",
+     "price_myr": 799,
+     "price_date": "2027-01-02",
      "ram_gb": 6,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 849
     }
    ],
    "specs": {
@@ -15886,18 +15896,17 @@ window.RADAR_DATA = {
    "brand": "Redmi",
    "model": "Pad 2 9.7",
    "launch_my": "2026-04",
-   "price_myr": 599,
+   "price_myr": 649,
    "status": "在售",
    "image": "img/tablet/redmi-pad-2-9-7.png",
-   "price_note": "mi.com 官网现价 RM599（4+64GB，划线价 RM649） / RM749（4+128GB） / RM699（4+64GB · 4G，划线价 RM749） / RM849（4+128GB · 4G）；12 月 17 日起官网再降价，未标明优惠截止日期",
+   "price_note": "mi.com 官网现价 RM649（4+64GB） / RM749（4+128GB） / RM749（4+64GB · 4G） / RM849（4+128GB · 4G）",
    "variants": [
     {
      "label": "4+64GB",
-     "price_myr": 599,
-     "price_date": "2026-12-17",
+     "price_myr": 649,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
-     "storage_gb": 64,
-     "price_old": 649
+     "storage_gb": 64
     },
     {
      "label": "4+128GB",
@@ -15908,15 +15917,14 @@ window.RADAR_DATA = {
     },
     {
      "label": "4+64GB · 4G",
-     "price_myr": 699,
-     "price_date": "2026-12-17",
+     "price_myr": 749,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
      "storage_gb": 64,
      "specs": {
       "weight_g": 401,
       "cellular": true
-     },
-     "price_old": 749
+     }
     },
     {
      "label": "4+128GB · 4G",
@@ -16234,17 +16242,18 @@ window.RADAR_DATA = {
    "brand": "Xiaomi",
    "model": "Pad 8",
    "launch_my": "2026-03",
-   "price_myr": 1799,
+   "price_myr": 1699,
    "status": "在售",
    "image": "img/tablet/xiaomi-pad-8.png",
-   "price_note": "mi.com 官网现价 RM1,799（8+128GB） / RM2,099（8+256GB）",
+   "price_note": "mi.com 官网现价 RM1,699（8+128GB，原价 RM1,799） / RM2,099（8+256GB）",
    "variants": [
     {
      "label": "8+128GB",
-     "price_myr": 1799,
-     "price_date": "2027-01-01",
+     "price_myr": 1699,
+     "price_date": "2027-01-02",
      "ram_gb": 8,
-     "storage_gb": 128
+     "storage_gb": 128,
+     "price_old": 1799
     },
     {
      "label": "8+256GB",
@@ -16439,16 +16448,15 @@ window.RADAR_DATA = {
    "brand": "Redmi",
    "model": "Pad 2 Pro",
    "launch_my": "2025-09-25",
-   "price_myr": 1299,
+   "price_myr": 1399,
    "status": "在售",
    "image": "img/tablet/redmi-pad-2-pro.png",
-   "price_note": "",
+   "price_note": "mi.com 官网现价 RM1,399（6+128GB） / RM1,599（8+256GB） / RM1,799（8+256GB · 5G）",
    "variants": [
     {
      "label": "6+128GB",
-     "price_myr": 1299,
-     "price_old": 1399,
-     "price_date": "2026-10-19",
+     "price_myr": 1399,
+     "price_date": "2027-01-02",
      "ram_gb": 6,
      "storage_gb": 128
     },
@@ -18379,24 +18387,22 @@ window.RADAR_DATA = {
    "brand": "Redmi",
    "model": "Pad 2",
    "launch_my": null,
-   "price_myr": 799,
+   "price_myr": 899,
    "status": "在售",
    "image": "img/tablet/redmi-pad-2.png",
-   "price_note": "mi.com 12 月 18 日起 8+256GB（Wi-Fi）降至 RM999（石墨灰仍标 RM1,099），与 4+256GB 同价；未标明是否限时",
+   "price_note": "mi.com 官网现价 RM899（4+128GB） / RM999（4+128GB · 4G） / RM999（4+256GB） / RM1,099（4+256GB · 4G） / RM999（8+256GB） / RM1,199（8+256GB · 4G）；8+256GB（Wi-Fi）石墨灰仍标 RM1,099",
    "variants": [
     {
      "label": "4+128GB",
-     "price_myr": 799,
-     "price_old": 899,
-     "price_date": "2026-10-05",
+     "price_myr": 899,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
      "storage_gb": 128
     },
     {
      "label": "4+128GB · 4G",
-     "price_myr": 899,
-     "price_old": 999,
-     "price_date": "2026-10-05",
+     "price_myr": 999,
+     "price_date": "2027-01-02",
      "ram_gb": 4,
      "storage_gb": 128,
      "specs": {
@@ -28436,6 +28442,101 @@ window.RADAR_DATA = {
  ],
  "news": [
   {
+   "id": "2027-01-02-samsung-galaxy-a-price-up-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2027-01-02",
+   "source": "Samsung Malaysia",
+   "url": "https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a08-green-128gb-sm-a085fzghxme/",
+   "title": "三星大马官网调高 Galaxy A 系列售价：A07 5G 涨 RM300，A08 涨到 RM1,099",
+   "summary": "A18 涨到 RM1,069（4+64GB）/ RM1,409（6+128GB），A07s RM679，A57 512GB RM3,519，与昨天官网标价相比涨 RM70 至 RM320。未见三星说明原因。",
+   "device_ids": [
+    "samsung-galaxy-a08",
+    "samsung-galaxy-a07-5g",
+    "samsung-galaxy-a18",
+    "samsung-galaxy-a07s",
+    "samsung-galaxy-a57-5g"
+   ]
+  },
+  {
+   "id": "2027-01-02-poco-prices-cut-again-my",
+   "region": "MY",
+   "category": "phone",
+   "kind": "优惠",
+   "date": "2027-01-02",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/poco/",
+   "title": "POCO 手机昨天涨、今天又降：F8 Pro 回到 RM2,399，X8 Pro Max 回到 RM2,399",
+   "summary": "F9 Ultra 降至 RM3,499 起，X8 RM1,499 起，C71 RM589 起。Xiaomi 17T 256GB 为 RM2,099，Xiaomi Pad 8 128GB 为 RM1,699。官网未标明截止日期。",
+   "device_ids": [
+    "poco-f8-pro",
+    "poco-x8-pro-max",
+    "poco-f9-ultra",
+    "poco-f9-pro",
+    "poco-f8-ultra",
+    "poco-x8-pro",
+    "poco-x8",
+    "poco-c95-pro",
+    "poco-c81-pro",
+    "poco-c71",
+    "poco-pad-c1",
+    "xiaomi-17t",
+    "xiaomi-pad-8"
+   ]
+  },
+  {
+   "id": "2027-01-02-redmi-pad-2-promo-ends-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2027-01-02",
+   "source": "Xiaomi Malaysia",
+   "url": "https://www.mi.com/my/product/redmi-pad-2/buy/",
+   "title": "Redmi Pad 2 系列优惠结束：Pad 2 恢复 RM899 起，Pad 2 Pro 恢复 RM1,399 起",
+   "summary": "Redmi Pad 2 4+128GB、Pad 2 Pro 6+128GB 各涨 RM100，Pad 2 9.7 4+64GB 涨 RM50 至 RM649。",
+   "device_ids": [
+    "redmi-pad-2",
+    "redmi-pad-2-pro",
+    "redmi-pad-2-9-7"
+   ]
+  },
+  {
+   "id": "2027-01-02-yoga-tab-plus-gen-2-rm4799-my",
+   "region": "MY",
+   "category": "tablet",
+   "kind": "价格",
+   "date": "2027-01-02",
+   "source": "Lenovo Malaysia",
+   "url": "https://www.lenovo.com/my/en/p/tablets/android-tablets/yoga-tab-series/lenovo-yoga-tab-plus-gen-2/zahx0137my",
+   "title": "联想 Yoga Tab Plus Gen 2 官网优惠券消失，价格由 RM3,699 回到 RM4,799",
+   "summary": "其他型号如 Idea Tab Pro Gen 2（RM1,999）和 Legion Tab Gen 5（RM3,599）仍可用 NYSALE 优惠券，价格不变。",
+   "device_ids": [
+    "yoga-tab-plus-gen2"
+   ],
+   "related_ids": [
+    "lenovo-idea-tab-pro-gen2",
+    "legion-tab-gen5"
+   ]
+  },
+  {
+   "id": "2027-01-02-pixel-11-us-price-rise",
+   "region": "INTL",
+   "category": "phone",
+   "kind": "价格",
+   "date": "2027-01-02",
+   "source": "9to5Google",
+   "url": "https://9to5google.com/2027/01/01/google-raises-pixel-11-prices-to-start-2027/",
+   "title": "Google 新年调高 Pixel 11 系列美国售价，最多加 350 美元",
+   "summary": "涨价主要落在大容量版本，Pixel 11 基本款仍为 899 美元，Pixel 11 Pro 与 Pro Fold 起步价各加 100 美元。未见马来西亚调价消息。",
+   "device_ids": [
+    "pixel-11-pro",
+    "google-pixel-11-pro-fold",
+    "google-pixel-11-pro-xl",
+    "pixel-11"
+   ]
+  },
+  {
    "id": "2027-01-01-huawei-matepad-pro-12-on-sale-my",
    "region": "MY",
    "category": "tablet",
@@ -28568,6 +28669,45 @@ window.RADAR_DATA = {
    "related_ids": [
     "honor-magic-v6"
    ]
+  },
+  {
+   "id": "2027-01-01-galaxy-fit4-21-january",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "传闻",
+   "date": "2027-01-01",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/31/galaxy-fit4-tipped-for-january-21-launch-with-larger-display-bigger-battery/",
+   "title": "传三星 Galaxy Fit4 手环 1 月 21 日发布：1.7 英寸屏、237mAh 电池",
+   "summary": "爆料称屏幕与电池都比 Fit3 大，峰值亮度 600 尼特，续航最长 15 天，仍没有内置 GPS。三星尚未公布。",
+   "device_ids": [],
+   "related_ids": [
+    "samsung-fit3"
+   ]
+  },
+  {
+   "id": "2027-01-01-nubia-watch-gt-pro-china",
+   "region": "INTL",
+   "category": "watch",
+   "kind": "上市",
+   "date": "2027-01-01",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/31/nubia-watch-gt-pro-launches-in-china-with-amoled-display-up-to-30-day-battery-life/",
+   "title": "nubia Watch GT Pro 在中国开卖：1.43 英寸 AMOLED 屏，优惠价 649 元",
+   "summary": "配 450mAh 电池，标称最长续航 30 天（经典模式 12 天），支持蓝牙通话与 IP68 防护。是否来马未见说明。",
+   "device_ids": []
+  },
+  {
+   "id": "2027-01-01-oppo-pad-6-f-lite-europe",
+   "region": "INTL",
+   "category": "tablet",
+   "kind": "上市",
+   "date": "2027-01-01",
+   "source": "Gizmochina",
+   "url": "https://www.gizmochina.com/2026/12/31/oppo-pad-6-f-lite-edition-expands-across-europe-with-12-6-inch-display-11000mah-battery/",
+   "title": "OPPO Pad 6 F Lite Edition 登陆英法德：12.6 英寸屏、11,000mAh 电池",
+   "summary": "采用 Helio G200-Ultra，只有 4+128GB Wi-Fi 版，支持 45W 充电和手写笔（另售）。是否来马未见说明。",
+   "device_ids": []
   },
   {
    "id": "2026-12-31-huawei-matepad-pro-12-listed-my",
@@ -32755,11 +32895,15 @@ window.RADAR_DATA = {
     "16+512GB": "2026-11-28=6999 2026-12-10=6699"
    },
    "poco-c95-pro": {
-    "6+128GB": "2026-12-01=829 2026-12-02=799 2026-12-16=829 2026-12-17=799 2027-01-01=829",
-    "8+256GB": "2026-12-01=999 2026-12-02=979 2026-12-16=999 2026-12-17=979 2027-01-01=999"
+    "6+128GB": "2026-12-01=829 2026-12-02=799 2026-12-16=829 2026-12-17=799 2027-01-01=829 2027-01-02=799",
+    "8+256GB": "2026-12-01=999 2026-12-02=979 2026-12-16=999 2026-12-17=979 2027-01-01=999 2027-01-02=979"
    },
    "redmi-17c-5g": {
     "4+128GB": "2026-12-01=849"
+   },
+   "samsung-galaxy-a18": {
+    "6+128GB": "2026-11-28=1099 2027-01-02=1409",
+    "4+64GB": "2026-11-28=899 2027-01-02=1069"
    },
    "vivo-x-fold6": {
     "12+512GB": "2026-11-28=8299 2026-12-01=8699 2026-12-29=8299"
@@ -32780,16 +32924,22 @@ window.RADAR_DATA = {
    },
    "poco-f9-pro": {
     "12+256GB": "2026-11-28=3299 2026-12-01=2899 2026-12-02=2699 2026-12-16=2899 2026-12-17=2699 2027-01-01=2899",
-    "12+512GB": "2026-11-28=3499 2026-12-01=3299 2026-12-02=2999 2026-12-16=3299 2026-12-17=2999 2027-01-01=3299"
+    "12+512GB": "2026-11-28=3499 2026-12-01=3299 2026-12-02=2999 2026-12-16=3299 2026-12-17=2999 2027-01-01=3299 2027-01-02=3099"
    },
    "poco-f9-ultra": {
-    "12+256GB": "2026-12-02=3399 2026-12-16=3599 2026-12-17=3399 2027-01-01=3599",
-    "16+512GB": "2026-12-02=3899 2026-12-16=3999 2026-12-17=3899 2027-01-01=3999",
-    "16+1TB": "2026-12-02=4599 2026-12-16=4799 2026-12-17=4599 2027-01-01=4799"
+    "12+256GB": "2026-12-02=3399 2026-12-16=3599 2026-12-17=3399 2027-01-01=3599 2027-01-02=3499",
+    "16+512GB": "2026-12-02=3899 2026-12-16=3999 2026-12-17=3899 2027-01-01=3999 2027-01-02=3899",
+    "16+1TB": "2026-12-02=4599 2026-12-16=4799 2026-12-17=4599 2027-01-01=4799 2027-01-02=4699"
    },
    "poco-x8": {
-    "8+256GB": "2026-12-01=1559 2026-12-02=1499 2026-12-16=1559 2026-12-17=1499 2027-01-01=1559",
-    "12+256GB": "2026-12-01=1749 2026-12-02=1699 2026-12-16=1749 2026-12-17=1699 2027-01-01=1749"
+    "8+256GB": "2026-12-01=1559 2026-12-02=1499 2026-12-16=1559 2026-12-17=1499 2027-01-01=1559 2027-01-02=1499",
+    "12+256GB": "2026-12-01=1749 2026-12-02=1699 2026-12-16=1749 2026-12-17=1699 2027-01-01=1749 2027-01-02=1699"
+   },
+   "samsung-galaxy-a07s": {
+    "4+64GB": "2026-11-28=599 2027-01-02=679"
+   },
+   "samsung-galaxy-a08": {
+    "6+128GB": "2026-11-28=899 2027-01-02=1099"
    },
    "samsung-galaxy-s26-fe": {
     "8+256GB": "2026-11-28=3299 2027-01-01=2999",
@@ -32845,7 +32995,7 @@ window.RADAR_DATA = {
     "6+256GB": "2026-11-28=1299 2027-01-01=1499"
    },
    "xiaomi-17t": {
-    "12+256GB": "2026-11-28=2199 2026-12-02=2099 2026-12-16=2199 2026-12-17=2099 2027-01-01=2199"
+    "12+256GB": "2026-11-28=2199 2026-12-02=2099 2026-12-16=2199 2026-12-17=2099 2027-01-01=2199 2027-01-02=2099"
    },
    "infinix-gt-50-pro": {
     "12+256GB": "2026-12-23=1899",
@@ -32860,8 +33010,8 @@ window.RADAR_DATA = {
    },
    "poco-c81-pro": {
     "4+64GB": "2026-12-05=449",
-    "4+128GB": "2026-11-28=599 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699",
-    "4+256GB": "2026-11-28=689 2026-12-01=799 2026-12-02=759 2026-12-16=799 2026-12-17=759 2027-01-01=799"
+    "4+128GB": "2026-11-28=599 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699 2027-01-02=649",
+    "4+256GB": "2026-11-28=689 2026-12-01=799 2026-12-02=759 2026-12-16=799 2026-12-17=759 2027-01-01=799 2027-01-02=759"
    },
    "vivo-x300-ultra": {
     "16+512GB": "2026-11-28=6099 2026-12-01=6799",
@@ -32883,6 +33033,9 @@ window.RADAR_DATA = {
    "realme-c100i": {
     "4+128GB": "2026-12-25=569"
    },
+   "samsung-galaxy-a57-5g": {
+    "12+512GB": "2026-11-28=3199 2027-01-02=3519"
+   },
    "vivo-v70-fe-5g": {
     "8+512GB": "2026-11-28=1899 2027-01-01=1999"
    },
@@ -32898,13 +33051,13 @@ window.RADAR_DATA = {
     "12+512GB": "2026-12-07=3499"
    },
    "poco-x8-pro": {
-    "8+256GB": "2026-11-28=1899 2026-12-02=1799 2026-12-16=1899 2026-12-17=1799 2027-01-01=1899",
-    "8+512GB": "2026-11-28=2199 2026-12-02=2059 2026-12-16=2199 2026-12-17=2059 2027-01-01=2199",
+    "8+256GB": "2026-11-28=1899 2026-12-02=1799 2026-12-16=1899 2026-12-17=1799 2027-01-01=1899 2027-01-02=1849",
+    "8+512GB": "2026-11-28=2199 2026-12-02=2059 2026-12-16=2199 2026-12-17=2059 2027-01-01=2199 2027-01-02=2099",
     "12+512GB": "2026-11-28=2299 2026-12-02=2199 2026-12-16=2299 2026-12-17=2199 2027-01-01=2299"
    },
    "poco-x8-pro-max": {
-    "12+256GB": "2026-11-28=2549 2026-12-02=2399 2026-12-16=2549 2026-12-17=2399 2027-01-01=2549",
-    "12+512GB": "2026-11-28=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799"
+    "12+256GB": "2026-11-28=2549 2026-12-02=2399 2026-12-16=2549 2026-12-17=2399 2027-01-01=2549 2027-01-02=2399",
+    "12+512GB": "2026-11-28=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799 2027-01-02=2599"
    },
    "realme-16-pro-5g": {
     "12+512GB": "2026-12-25=2049"
@@ -32930,16 +33083,19 @@ window.RADAR_DATA = {
    "huawei-mate-x7": {
     "16+512GB": "2026-11-28=6688 2026-12-24=8688 2026-12-25=6688"
    },
+   "samsung-galaxy-a07-5g": {
+    "8+256GB": "2026-11-28=1399 2027-01-02=1699"
+   },
    "iqoo-15": {
     "12+256GB": "2026-11-28=3299 2026-12-08=3999 2026-12-29=3799 2027-01-01=3999"
    },
    "poco-f8-pro": {
-    "12+256GB": "2026-11-28=2499 2026-12-01=2699 2026-12-02=2399 2026-12-16=2699 2026-12-17=2399 2027-01-01=2699",
-    "12+512GB": "2026-11-28=2699 2026-12-01=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799"
+    "12+256GB": "2026-11-28=2499 2026-12-01=2699 2026-12-02=2399 2026-12-16=2699 2026-12-17=2399 2027-01-01=2699 2027-01-02=2399",
+    "12+512GB": "2026-11-28=2699 2026-12-01=2799 2026-12-02=2599 2026-12-16=2799 2026-12-17=2599 2027-01-01=2799 2027-01-02=2599"
    },
    "poco-f8-ultra": {
     "12+256GB": "2026-11-28=3299 2026-12-01=3199 2026-12-02=2999 2026-12-16=3199 2026-12-17=2999 2027-01-01=3199",
-    "16+512GB": "2026-11-28=3599 2026-12-01=3549 2026-12-02=3299 2026-12-16=3549 2026-12-17=3299 2027-01-01=3549"
+    "16+512GB": "2026-11-28=3599 2026-12-01=3549 2026-12-02=3299 2026-12-16=3549 2026-12-17=3299 2027-01-01=3549 2027-01-02=3399"
    },
    "honor-magic-v5": {
     "16+512GB": "2026-11-28=4999 2026-12-01=6999"
@@ -32983,8 +33139,8 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=2499 2026-12-01=3299 2026-12-09=2499 2026-12-16=3299"
    },
    "poco-c71": {
-    "4+64GB": "2026-11-28=579 2026-12-01=659 2026-12-02=629 2026-12-16=659 2026-12-17=629 2027-01-01=659",
-    "4+128GB": "2026-11-28=659 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699"
+    "4+64GB": "2026-11-28=579 2026-12-01=659 2026-12-02=629 2026-12-16=659 2026-12-17=629 2027-01-01=659 2027-01-02=589",
+    "4+128GB": "2026-11-28=659 2026-12-01=699 2026-12-02=679 2026-12-16=699 2026-12-17=679 2027-01-01=699 2027-01-02=659"
    },
    "poco-m7": {
     "6+128GB": "2026-11-28=859 2026-12-01=899",
@@ -32997,7 +33153,7 @@ window.RADAR_DATA = {
     "16+512GB": "2026-12-13=4999 2026-12-20=5999"
    },
    "yoga-tab-plus-gen2": {
-    "": "2026-12-01=3699 2026-12-15=3999 2026-12-20=3699"
+    "": "2026-12-01=3699 2026-12-15=3999 2026-12-20=3699 2027-01-02=4799"
    },
    "legion-tab-gen5": {
     "": "2026-11-28=3179 2026-12-01=3279 2026-12-15=3399 2026-12-20=3599"
@@ -33016,8 +33172,8 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=4999 2026-12-24=5999 2026-12-25=4999 2026-12-31=5499"
    },
    "poco-pad-c1": {
-    "4+64GB": "2026-11-28=579 2026-12-01=699",
-    "6+128GB": "2026-12-01=849"
+    "4+64GB": "2026-11-28=579 2026-12-01=699 2027-01-02=649",
+    "6+128GB": "2026-12-01=849 2027-01-02=799"
    },
    "huawei-matepad-11-5-s-2026": {
     "12+256GB": "2026-11-28=1999 2026-12-01=2199 2026-12-12=1599 2027-01-01=2199"
@@ -33026,9 +33182,9 @@ window.RADAR_DATA = {
     "12+256GB": "2026-11-28=1999 2026-12-01=2399"
    },
    "redmi-pad-2-9-7": {
-    "4+64GB": "2026-12-02=599 2026-12-16=649 2026-12-17=599",
+    "4+64GB": "2026-12-02=599 2026-12-16=649 2026-12-17=599 2027-01-02=649",
     "4+128GB": "2026-12-02=749",
-    "4+64GB · 4G": "2026-12-02=699 2026-12-16=749 2026-12-17=699",
+    "4+64GB · 4G": "2026-12-02=699 2026-12-16=749 2026-12-17=699 2027-01-02=749",
     "4+128GB · 4G": "2026-12-02=849"
    },
    "xiaomi-pad-8-pro": {
@@ -33036,7 +33192,10 @@ window.RADAR_DATA = {
     "12+512GB": "2026-11-28=2999 2026-12-03=3299"
    },
    "xiaomi-pad-8": {
-    "8+128GB": "2026-11-28=1699 2026-12-01=1799 2026-12-02=1699 2026-12-16=1799 2026-12-17=1699 2027-01-01=1799"
+    "8+128GB": "2026-11-28=1699 2026-12-01=1799 2026-12-02=1699 2026-12-16=1799 2026-12-17=1699 2027-01-01=1799 2027-01-02=1699"
+   },
+   "redmi-pad-2-pro": {
+    "6+128GB": "2026-11-28=1299 2027-01-02=1399"
    },
    "honor-pad-10": {
     "8+256GB · Wi-Fi": "2026-11-28=1699 2026-12-01=1999 2026-12-02=1899",
@@ -33075,6 +33234,8 @@ window.RADAR_DATA = {
     "8+256GB": "2026-11-28=1599 2026-12-01=1999 2026-12-02=1599"
    },
    "redmi-pad-2": {
+    "4+128GB": "2026-11-28=799 2027-01-02=899",
+    "4+128GB · 4G": "2026-11-28=899 2027-01-02=999",
     "8+256GB": "2026-12-18=999"
    },
    "xiaomi-pad-7": {
